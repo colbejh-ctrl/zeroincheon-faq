@@ -36,4 +36,14 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+# 중국 검색·AI 크롤러
+User-agent: Baiduspider
+Allow: /
+User-agent: Baiduspider-render
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+
 Sitemap: https://colbejh-ctrl.github.io/zeroincheon-faq/sitemap.xml

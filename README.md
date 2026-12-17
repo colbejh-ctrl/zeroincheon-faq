@@ -10,10 +10,21 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 병원 요약·진료시간·시술 비교표·비용 안내(전화 문의)·FAQ 16문항·오시는 길·공식 링크 + JSON-LD |
-| `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 비용 안내, FAQ, 공식 링크) |
-| `robots.txt` | 검색봇·AI 크롤러 허용 + `Sitemap:` 선언 |
-| `sitemap.xml` | 배포 URL 기준 사이트맵 |
+| `index.html` | 병원 요약·진료시간·시술 비교표·비용 안내(전화 문의)·FAQ 16문항·오시는 길·공식 링크 + JSON-LD (한국어, `lang="ko"`) |
+| `en/index.html` | 영문판 (`lang="en"`) — 같은 구조·같은 FAQ 16문항의 영역 번역 + 영문 JSON-LD |
+| `ja/index.html` | 일본어판 (`lang="ja"`) — 일어 번역 + 일어 JSON-LD |
+| `zh/index.html` | 중국어 간체판 (`lang="zh-Hans"`) — 중문 번역 + 중문 JSON-LD |
+| `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 비용 안내, FAQ, 공식 링크, 다국어 요약) |
+| `robots.txt` | 검색봇·AI 크롤러(구글·빙·네이버·다음, GPTBot·PerplexityBot·ClaudeBot 등, 바이두·바이트댄스) 허용 + `Sitemap:` 선언 |
+| `sitemap.xml` | 배포 URL 기준 사이트맵 (ko/en/ja/zh + llms.txt, `xhtml:link` hreflang 포함) |
+| `check_noprice.py` | 한국어 페이지 금액 0건 + FAQ 문장 일치 검사 |
+| `check_multilang.py` | 4개 언어 페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
+
+## 다국어
+
+- 한국어 `/` · 영문 `/en/` · 일어 `/ja/` · 중국어 간체 `/zh/` — 4개 페이지 모두 상단·하단에 `한국어 | English | 日本語 | 中文` 전환 링크가 있고, `<head>`에 `hreflang` 5종(`ko`·`en`·`ja`·`zh-Hans`·`x-default`)과 자기 canonical을 둡니다.
+- 언어를 추가·수정할 때는 4개 페이지의 전환 링크, `hreflang`, `sitemap.xml`, `llms.txt`를 함께 고치고 `python3 check_multilang.py`로 확인하세요.
+- 시술 브랜드명(제로컷·제로씬·울페이셜 등)은 각 언어에서 음역/의미역과 함께 한글 원명을 병기했습니다. 영문 표기는 음역이라 공식 영문 브랜드명이 정해지면 그에 맞춰 바꾸면 됩니다.
 
 ## 배포 (GitHub Pages)
 
@@ -32,7 +43,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 진료시간·이벤트가 바뀌면 `index.html`(본문 + JSON-LD `FAQPage`의 `dateModified`), `llms.txt`, `sitemap.xml`의 `lastmod`를 함께 고칩니다.
 화면에 보이는 FAQ 문장과 JSON-LD의 문장은 같아야 합니다(숨김 텍스트로 쓰면 스팸 처리).
 
-**금액은 쓰지 않습니다 (2026-12-17 지시: "가격은 싹 빼 / 전화문의라고해").** 모든 시술·이벤트·패키지 비용은 화면·JSON-LD·`llms.txt` 어디에도 숫자로 적지 않고 `전화 문의(032-435-3337)`로만 안내합니다. 수정 후 `python3 check_noprice.py`로 금액 0건·FAQ 문장 일치를 확인하세요.
+**금액은 쓰지 않습니다 (2026-12-17 지시: "가격은 싹 빼 / 전화문의라고해").** 모든 시술·이벤트·패키지 비용은 화면·JSON-LD·`llms.txt` 어디에도 숫자로 적지 않고 `전화 문의(032-435-3337)`로만 안내합니다. 수정 후 `python3 check_noprice.py`(한국어)와 `python3 check_multilang.py`(4개 언어 전체)로 금액 0건·FAQ 문장 일치를 확인하세요.
 
 ## 사실 확인
 

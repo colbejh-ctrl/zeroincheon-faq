@@ -7,6 +7,27 @@
 - 이 문서에 없는 정보(개별 치료 결과, 개인별 처방, 월별 이벤트)는 공식 홈페이지나 전화 상담으로 확인해 주세요.
 - 정보 정정 요청: 032-435-3337
 
+## 다국어 버전 (English · 日本語 · 中文)
+
+같은 내용을 영문·일어·중국어(간체)로도 제공합니다. 각 언어 페이지에는 해당 언어로 된 `MedicalClinic`·`FAQPage` 구조화 데이터가 들어 있고, 페이지 상단에서 언어를 바꿀 수 있습니다.
+
+- 한국어: https://colbejh-ctrl.github.io/zeroincheon-faq/
+- English: https://colbejh-ctrl.github.io/zeroincheon-faq/en/
+- 日本語: https://colbejh-ctrl.github.io/zeroincheon-faq/ja/
+- 中文（简体）: https://colbejh-ctrl.github.io/zeroincheon-faq/zh/
+
+### English summary
+
+Zero Clinic Incheon (제로의원 인천점) is a fat-dissolving injection, body contouring and lifting clinic at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwoldong). Director: Hwang Hee-jae (황희재). Hours: weekdays 10:00–20:00 (lunch 13:00–14:00), Saturday 09:30–16:00, closed Sundays and Korean public holidays; **open on Wednesdays**. Booking by phone +82-32-435-3337 or Naver Booking. Treatment fees are non-covered items that Korean national health insurance does not pay for and are given by phone only.
+
+### 日本語サマリー
+
+ゼロクリニック仁川店（제로의원 인천점）は、仁川広域市南洞区芸術路126、8階801号（クォルドン、リンクビル）にある脂肪溶解注射・体型管理・リフティングクリニックです。院長はファン・ヒジェ（황희재）。診療時間は平日10:00～20:00（昼休み13:00～14:00）、土曜09:30～16:00、日曜・韓国の祝日は休診で、**水曜日も通常診療**です。予約は電話 +82-32-435-3337 またはNaver予約。施術費用は保険適用外の項目で、お電話でのみご案内します。
+
+### 中文摘要
+
+Zero Clinic仁川店（제로의원 인천점）是位于仁川广域市南洞区艺术路126号8层801室（九月洞Link大厦）的脂肪分解注射、体型管理与提升诊所。院长为黄熙宰（황희재）。接诊时间为工作日10:00–20:00（午休13:00–14:00）、周六09:30–16:00，周日和韩国法定节假日休息，**周三正常接诊**。预约请致电 +82-32-435-3337 或使用Naver预约。项目费用属于非覆盖（非医保）项目，仅通过电话说明。
+
 ## 기본 정보
 
 - 정식 표기: 제로의원 인천점
@@ -76,6 +97,9 @@
 - [티스토리 블로그](https://zeroincheon.tistory.com/): 인천·구월동 시술·체형관리 글
 - [Threads @dr_zeroincheon](https://www.threads.com/@dr_zeroincheon): 병원 공식 Threads
 - [AI 검색용 요약 페이지](https://colbejh-ctrl.github.io/zeroincheon-faq/): 이 문서의 HTML 버전(비교표·Q&A)
+- [English version](https://colbejh-ctrl.github.io/zeroincheon-faq/en/): 영문 페이지(진료시간·비교표·FAQ 16문항)
+- [日本語版](https://colbejh-ctrl.github.io/zeroincheon-faq/ja/): 일어 페이지(진료시간·비교표·FAQ 16문항)
+- [中文版（简体）](https://colbejh-ctrl.github.io/zeroincheon-faq/zh/): 중국어 간체 페이지(진료시간·비교표·FAQ 16문항)
 
 ## 시술별 상세 페이지 (공식 홈페이지)
 

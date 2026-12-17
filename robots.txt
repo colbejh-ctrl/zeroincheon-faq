@@ -1,0 +1,39 @@
+# 제로의원 인천점 AI 검색용 요약 페이지 — robots.txt
+# 기준일: 2026-12-17
+
+User-agent: *
+Allow: /
+
+# 검색엔진
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: bingbot
+Allow: /
+User-agent: Yeti
+Allow: /
+User-agent: Daumoa
+Allow: /
+
+# AI 검색·인용 크롤러
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://colbejh-ctrl.github.io/zeroincheon-faq/sitemap.xml

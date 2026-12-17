@@ -33,6 +33,19 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **글을 고칠 때는 `main`과 `gh-pages` 두 브랜치에 모두 푸시해야 실제 사이트에 반영됩니다.** (`git push origin main && git push origin main:gh-pages`)
 - `main`을 소스로 쓰고 싶다면 저장소 **Settings → Pages → Build and deployment → Branch: `main` / `/ (root)` → Save** 로 한 번 바꿔 주세요. 그 뒤로는 `main`만 푸시하면 됩니다.
 
+## 검색엔진 등록 (2026-12-17)
+
+### Google Search Console — 속성 `https://colbejh-ctrl.github.io/zeroincheon-faq/` (URL 접두어 방식, 계정 colbe.jh@gmail.com)
+
+- 소유권 인증: **HTML 파일**(루트 `google157d4310907e6c95.html`) + **HTML 태그**(`index.html`의 `<meta name="google-site-verification" content="cx6ozXdHLLHWtrIJ-24wp9vzZg_vbWw8Oiyk_S_CGcE" />`) 두 방식 모두 "확인 완료". **이 파일과 메타태그는 지우면 소유권이 풀리니 삭제 금지.**
+- `sitemap.xml` 제출함. 2026-12-17 밤 상태는 "가져올 수 없음 / 유형 알 수 없음 / 발견된 페이지 0". 같은 시각 확인한 사실: Googlebot UA 직접 요청 200 + `application/xml`, GSC 실제 URL 테스트 "URL을 Google에 등록할 수 있음", XML 정상 파싱(URL 5개, BOM 없음) → 파일 문제가 아니라 제출 시점 fetch 실패로 보인다. 시간이 지나면 Google이 다시 읽는다.
+- 색인 상태(2026-12-17 22:40): **`/`·`/en/`·`/ja/` 세 개 모두 색인 생성 완료**, `/zh/`만 미색인 + 색인 생성 요청이 일일 할당량에 막혀 다음 날로 넘어감. 새 속성의 하루 색인 요청 허용량이 3건 정도로 보이니, 하루에 여러 건을 연속 요청하면 곧 막힌다.
+
+### Bing Webmaster Tools
+
+- 사이트 `https://colbejh-ctrl.github.io/zeroincheon-faq/`를 **Google Search Console 가져오기(Import)**로 추가 → 인증 코드 없이 소유 확인됨.
+- `sitemap.xml` 제출(가져오기 + 수동 제출, 상태 Processing). URL 제출 6건(홈·en·ja·zh·llms.txt·sitemap.xml) 성공, 홈은 URL 검사에서 "Request indexing"까지 실행.
+
 ## 역할 분담
 
 - `zeroincheon.tistory.com` — 블로그형 글 (질문형 제목·본문 서술)

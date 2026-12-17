@@ -15,6 +15,13 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `robots.txt` | 검색봇·AI 크롤러 허용 + `Sitemap:` 선언 |
 | `sitemap.xml` | 배포 URL 기준 사이트맵 |
 
+## 배포 (GitHub Pages)
+
+- 공개 주소: https://colbejh-ctrl.github.io/zeroincheon-faq/
+- GitHub Pages 소스: **`gh-pages` 브랜치 / (root)** — 연결된 GitHub 앱에 Pages 설정 변경 권한이 없어 API로 `main`으로 바꾸지 못했고, `gh-pages` 브랜치를 푸시해 Pages가 만들어졌습니다. `main`과 내용은 같습니다.
+- **글을 고칠 때는 `main`과 `gh-pages` 두 브랜치에 모두 푸시해야 실제 사이트에 반영됩니다.** (`git push origin main && git push origin main:gh-pages`)
+- `main`을 소스로 쓰고 싶다면 저장소 **Settings → Pages → Build and deployment → Branch: `main` / `/ (root)` → Save** 로 한 번 바꿔 주세요. 그 뒤로는 `main`만 푸시하면 됩니다.
+
 ## 역할 분담
 
 - `zeroincheon.tistory.com` — 블로그형 글 (질문형 제목·본문 서술)

@@ -10,8 +10,8 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 병원 요약·진료시간·시술 비교표·가격 기준·FAQ 16문항·오시는 길·공식 링크 + JSON-LD |
-| `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 가격, FAQ, 공식 링크) |
+| `index.html` | 병원 요약·진료시간·시술 비교표·비용 안내(전화 문의)·FAQ 16문항·오시는 길·공식 링크 + JSON-LD |
+| `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 비용 안내, FAQ, 공식 링크) |
 | `robots.txt` | 검색봇·AI 크롤러 허용 + `Sitemap:` 선언 |
 | `sitemap.xml` | 배포 URL 기준 사이트맵 |
 
@@ -29,8 +29,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 ## 갱신할 때
 
-진료시간·가격·이벤트가 바뀌면 `index.html`(본문 + JSON-LD `FAQPage`의 `dateModified`), `llms.txt`, `sitemap.xml`의 `lastmod`를 함께 고칩니다.
+진료시간·이벤트가 바뀌면 `index.html`(본문 + JSON-LD `FAQPage`의 `dateModified`), `llms.txt`, `sitemap.xml`의 `lastmod`를 함께 고칩니다.
 화면에 보이는 FAQ 문장과 JSON-LD의 문장은 같아야 합니다(숨김 텍스트로 쓰면 스팸 처리).
+
+**금액은 쓰지 않습니다 (2026-12-17 지시: "가격은 싹 빼 / 전화문의라고해").** 모든 시술·이벤트·패키지 비용은 화면·JSON-LD·`llms.txt` 어디에도 숫자로 적지 않고 `전화 문의(032-435-3337)`로만 안내합니다. 수정 후 `python3 check_noprice.py`로 금액 0건·FAQ 문장 일치를 확인하세요.
 
 ## 사실 확인
 

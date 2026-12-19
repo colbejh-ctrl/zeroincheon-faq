@@ -66,6 +66,11 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - Bing Webmaster Tools: URL Submission으로 시술 16개 URL 전부 제출 성공("Success: 16 URLs submitted", 잔여 할당량 84/100). `sitemap.xml` 재제출(Last submit 12/19, Status Processing).
 - 같은 날 루트(`projects/github-pages-root`) `rss.xml`에 시술 16건 항목, `index.html`에 시술 링크 추가·배포.
 
+### 2026-12-19 아랍어(RTL) 5페이지 반영
+
+- Bing Webmaster Tools: 아랍어 5개 URL(`/ar/` 허브 + `/ar/treatments/{fat-dissolving,onda-lifting,obesity-medication,contour-injection}/`) URL Submission 성공("Success: 5 URLs submitted Successfully", 잔여 할당량 79/100), `sitemap.xml` 재제출(Last submit 12/19, Status Processing, 발견 URL 21→다음 크롤 반영 예정).
+- Google Search Console: `sitemap.xml` 재제출("사이트맵이 제출됨", 상태 "가져올 수 없음/발견 0" 그대로). URL 검사에서 아랍어 5개 URL 모두 **색인 생성 요청 성공("색인 생성 요청됨")** — 일일 할당량 초과 없음. (12-19 낮 배치에서 남은 시술 15개 URL은 2026-12-20 10:00 예약 실행 `🔍-깃허브-시술별-페이지-구글-색인`이 이어감.)
+
 ### Bing Webmaster Tools
 
 - 사이트 `https://colbejh-ctrl.github.io/zeroincheon-faq/`를 **Google Search Console 가져오기(Import)**로 추가 → 인증 코드 없이 소유 확인됨.

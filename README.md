@@ -59,6 +59,12 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - `sitemap.xml` 제출함. 2026-12-17 밤 상태는 "가져올 수 없음 / 유형 알 수 없음 / 발견된 페이지 0". 같은 시각 확인한 사실: Googlebot UA 직접 요청 200 + `application/xml`, GSC 실제 URL 테스트 "URL을 Google에 등록할 수 있음", XML 정상 파싱(URL 5개, BOM 없음) → 파일 문제가 아니라 제출 시점 fetch 실패로 보인다. 시간이 지나면 Google이 다시 읽는다.
 - 색인 상태(2026-12-17 22:40): **`/`·`/en/`·`/ja/` 세 개 모두 색인 생성 완료**, `/zh/`만 미색인 + 색인 생성 요청이 일일 할당량에 막혀 다음 날로 넘어감. 새 속성의 하루 색인 요청 허용량이 3건 정도로 보이니, 하루에 여러 건을 연속 요청하면 곧 막힌다.
 
+### 2026-12-19 시술별 상세 16페이지 반영
+
+- Google Search Console: `sitemap.xml` 재제출(2026-12-19, 상태는 "가져올 수 없음 / 발견된 페이지 0" 그대로). URL 검사에서 `treatments/fat-dissolving/` **색인 생성 요청 성공("색인 생성 요청됨")**. 이어 영문 페이지 요청은 "일일 할당량 초과"로 막혀 나머지 15페이지는 다음 날(할당량 리셋 후) 요청이 필요하다.
+- Bing Webmaster Tools: URL Submission으로 시술 16개 URL 전부 제출 성공("Success: 16 URLs submitted", 잔여 할당량 84/100). `sitemap.xml` 재제출(Last submit 12/19, Status Processing).
+- 같은 날 루트(`projects/github-pages-root`) `rss.xml`에 시술 16건 항목, `index.html`에 시술 링크 추가·배포.
+
 ### Bing Webmaster Tools
 
 - 사이트 `https://colbejh-ctrl.github.io/zeroincheon-faq/`를 **Google Search Console 가져오기(Import)**로 추가 → 인증 코드 없이 소유 확인됨.

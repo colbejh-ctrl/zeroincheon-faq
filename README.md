@@ -14,11 +14,15 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `en/index.html` | 영문판 (`lang="en"`) — 같은 구조·같은 FAQ 16문항의 영역 번역 + 영문 JSON-LD |
 | `ja/index.html` | 일본어판 (`lang="ja"`) — 일어 번역 + 일어 JSON-LD |
 | `zh/index.html` | 중국어 간체판 (`lang="zh-Hans"`) — 중문 번역 + 중문 JSON-LD |
+| `treatments/<slug>/index.html` | 시술별 상세 페이지(한국어) — `fat-dissolving`(지방분해주사), `onda-lifting`(온다리프팅 3mm·7mm), `obesity-medication`(비만치료제 위고비·마운자로·에페), `contour-injection`(얼굴 윤곽주사) |
+| `en/treatments/<slug>/index.html` · `ja/...` · `zh/...` | 같은 4개 시술의 영문·일어·중문 간체판 (4개 시술 × 4개국어 = 16페이지). 각 페이지에 `MedicalClinic` + `MedicalProcedure` + `FAQPage` + `BreadcrumbList` JSON-LD, 4개국어 `hreflang`, Q&A 4~5문항 |
 | `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 비용 안내, FAQ, 공식 링크, 다국어 요약) |
 | `robots.txt` | 검색봇·AI 크롤러(구글·빙·네이버·다음, GPTBot·PerplexityBot·ClaudeBot 등, 바이두·바이트댄스) 허용 + `Sitemap:` 선언 |
 | `sitemap.xml` | 배포 URL 기준 사이트맵 (ko/en/ja/zh + llms.txt, `xhtml:link` hreflang 포함) |
 | `check_noprice.py` | 한국어 페이지 금액 0건 + FAQ 문장 일치 검사 |
-| `check_multilang.py` | 4개 언어 페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
+| `check_multilang.py` | 허브 4페이지 + 시술별 상세 16페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
+| `build_treatments.py` | 시술별 상세 16페이지를 `treatments_content/`의 내용 데이터로부터 재생성하는 스크립트(허브 CSS·언어별 문구를 그대로 사용). 문구 수정 후 `python3 build_treatments.py` → `python3 check_multilang.py` |
+| `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`) |
 
 ## 다국어
 
@@ -27,7 +31,20 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 시술 브랜드명(제로컷·제로씬·울페이셜 등)은 각 언어에서 음역/의미역과 함께 한글 원명을 병기했습니다. 영문 표기는 음역이라 공식 영문 브랜드명이 정해지면 그에 맞춰 바꾸면 됩니다.
 - **2026-12-17 '한국' 키워드 보강**: 외국인이 보는 페이지라는 점을 살려 인천·구월동보다 **한국(Korea)** 맥락을 title·description·h1·핵심 요약·FAQ·JSON-LD에 넣었습니다. 언어별 표현은 `한국 다이어트 의원·한국 지방분해주사`(ko) / `Korea diet clinic, South Korea fat-dissolving injection, diet clinic in Korea, weight loss clinic South Korea`(en) / `韓国 ダイエットクリニック, 韓国 脂肪溶解注射, 韓国 オンダリフティング, 韓国 美容クリニック`(ja) / `韩国减肥医院, 韩国溶脂针, 韩国脂肪分解注射, 韩国医美减肥诊所, 仁川韩国减肥`(zh) 이고, `llms.txt`에 언어별 키워드 목록을 따로 두었습니다. 인천은 주소·오시는 길(인천국제공항에서 차로 약 1시간) 맥락으로 유지합니다.
 
+## 시술별 상세 페이지 (2026-12-19 추가)
+
+- 4개 핵심 시술을 4개국어로 각각 한 페이지씩, 레포 16페이지를 추가했습니다: `treatments/<slug>/`(한국어) · `en/treatments/<slug>/` · `ja/treatments/<slug>/` · `zh/treatments/<slug>/`.
+  - `fat-dissolving` 지방분해주사 — 부위별 피하지방 접근, 제로컷·제로씬·조각주사, 시술 간격·부기 회복, 체중 감량과의 역할 차이
+  - `onda-lifting` 온다리프팅 3mm·7mm — 극초단파 2.45GHz, 3mm(진피)·7mm(피하지방) 깊이 차이와 대상 유형
+  - `obesity-medication` 비만치료제(위고비·마운자로·에페) — 전문의약품 처방 기준, 시작 전 확인 사항, 국소 시술과의 병행 기준
+  - `contour-injection` 얼굴 윤곽주사 — 이중턱·턱선 허가 범위, 지방·근육·처짐 해부학적 구분, 시술 전후 체크사항
+- 각 페이지에는 `canonical`, 같은 시술 4개국어 `hreflang`(ko·en·ja·zh-Hans·x-default=한국어), `MedicalClinic` + `MedicalProcedure` + `FAQPage` + `BreadcrumbList` JSON-LD, Q&A 5문항(화면 문장 = JSON-LD 문장), 같은 언어의 다른 시술·허브 링크가 들어 있습니다. 허브 4페이지에는 `#treatments` 섹션으로 4개 시술 링크를 추가했습니다.
+- 외국어 페이지(`en`·`ja`·`zh`)는 제목·메타·H1·eyebrow·FAQ에 `Korea` / `韓国` / `韩国` 키워드를 넣고, 위치는 인천국제공항 접근성(차로 약 1시간)과 함께 안내합니다.
+- 금액 표기는 0건이며 모든 비용은 `032-435-3337` / `+82-32-435-3337` 전화 문의로 안내합니다. 금지 표현 8종(김남백, 수요일 휴진, 지방흡입·吸脂·liposuction, 원장 직접 상담, 최저가, 반영구, 100% 보장, reserve1) 0건을 `check_multilang.py`로 검사합니다.
+- 문구를 고칠 때는 `treatments_content/{ko,en,ja,zh}.py`를 수정한 뒤 `python3 build_treatments.py`로 16페이지를 재생성하고 `python3 check_multilang.py`로 확인하세요. (허브 CSS·언어별 공통 문구를 그대로 가져다 씁니다.)
+
 ## 배포 (GitHub Pages)
+
 
 - 공개 주소: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - GitHub Pages 소스: **`gh-pages` 브랜치 / (root)** — 연결된 GitHub 앱에 Pages 설정 변경 권한이 없어 API로 `main`으로 바꾸지 못했고, `gh-pages` 브랜치를 푸시해 Pages가 만들어졌습니다. `main`과 내용은 같습니다.
@@ -54,7 +71,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 ## 갱신할 때
 
-진료시간·이벤트가 바뀌면 `index.html`(본문 + JSON-LD `FAQPage`의 `dateModified`), `llms.txt`, `sitemap.xml`의 `lastmod`를 함께 고칩니다.
+진료시간·이벤트가 바뀌면 `index.html`(본문 + JSON-LD `FAQPage`의 `dateModified`), `en/`·`ja/`·`zh/`, `llms.txt`, `sitemap.xml`의 `lastmod`, 시술 16페이지(`treatments_content/` → `build_treatments.py`)를 함께 고칩니다. `projects/github-pages-root/rss.xml`·`index.html`에도 시술 링크가 있습니다.
 화면에 보이는 FAQ 문장과 JSON-LD의 문장은 같아야 합니다(숨김 텍스트로 쓰면 스팸 처리).
 
 **금액은 쓰지 않습니다 (2026-12-17 지시: "가격은 싹 빼 / 전화문의라고해").** 모든 시술·이벤트·패키지 비용은 화면·JSON-LD·`llms.txt` 어디에도 숫자로 적지 않고 `전화 문의(032-435-3337)`로만 안내합니다. 수정 후 `python3 check_noprice.py`(한국어)와 `python3 check_multilang.py`(4개 언어 전체)로 금액 0건·FAQ 문장 일치를 확인하세요.

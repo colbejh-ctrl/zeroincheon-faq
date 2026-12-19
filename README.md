@@ -14,19 +14,20 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `en/index.html` | 영문판 (`lang="en"`) — 같은 구조·같은 FAQ 16문항의 영역 번역 + 영문 JSON-LD |
 | `ja/index.html` | 일본어판 (`lang="ja"`) — 일어 번역 + 일어 JSON-LD |
 | `zh/index.html` | 중국어 간체판 (`lang="zh-Hans"`) — 중문 번역 + 중문 JSON-LD |
+| `ar/index.html` | 아랍어판 (`lang="ar" dir="rtl"`) — RTL 레이아웃·Noto Sans Arabic, **여의사(여성 대표원장 황희재·طبيبة مختصة / دكتورة) 강조** 섹션·히어로·FAQ 17문항 + 아랍어 JSON-LD |
 | `treatments/<slug>/index.html` | 시술별 상세 페이지(한국어) — `fat-dissolving`(지방분해주사), `onda-lifting`(온다리프팅 3mm·7mm), `obesity-medication`(비만치료제 위고비·마운자로·에페), `contour-injection`(얼굴 윤곽주사) |
-| `en/treatments/<slug>/index.html` · `ja/...` · `zh/...` | 같은 4개 시술의 영문·일어·중문 간체판 (4개 시술 × 4개국어 = 16페이지). 각 페이지에 `MedicalClinic` + `MedicalProcedure` + `FAQPage` + `BreadcrumbList` JSON-LD, 4개국어 `hreflang`, Q&A 4~5문항 |
+| `en/treatments/<slug>/index.html` · `ja/...` · `zh/...` · `ar/...` | 같은 4개 시술의 영문·일어·중문 간체·아랍어(RTL)판 (4개 시술 × 5개국어 = 20페이지). 각 페이지에 `MedicalClinic` + `MedicalProcedure` + `FAQPage` + `BreadcrumbList` JSON-LD, 5개국어 `hreflang`, Q&A 5문항, 아랍어 페이지는 히어로에 여의사 강조 배너(`doc-highlight`) |
 | `llms.txt` | AI 크롤러용 마크다운 요약 (병원 정보, 시술, 비용 안내, FAQ, 공식 링크, 다국어 요약) |
 | `robots.txt` | 검색봇·AI 크롤러(구글·빙·네이버·다음, GPTBot·PerplexityBot·ClaudeBot 등, 바이두·바이트댄스) 허용 + `Sitemap:` 선언 |
 | `sitemap.xml` | 배포 URL 기준 사이트맵 (ko/en/ja/zh + llms.txt, `xhtml:link` hreflang 포함) |
 | `check_noprice.py` | 한국어 페이지 금액 0건 + FAQ 문장 일치 검사 |
 | `check_multilang.py` | 허브 4페이지 + 시술별 상세 16페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
 | `build_treatments.py` | 시술별 상세 16페이지를 `treatments_content/`의 내용 데이터로부터 재생성하는 스크립트(허브 CSS·언어별 문구를 그대로 사용). 문구 수정 후 `python3 build_treatments.py` → `python3 check_multilang.py` |
-| `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`) |
+| `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`·`ar.py`) |
 
 ## 다국어
 
-- 한국어 `/` · 영문 `/en/` · 일어 `/ja/` · 중국어 간체 `/zh/` — 4개 페이지 모두 상단·하단에 `한국어 | English | 日本語 | 中文` 전환 링크가 있고, `<head>`에 `hreflang` 5종(`ko`·`en`·`ja`·`zh-Hans`·`x-default`)과 자기 canonical을 둡니다.
+- 한국어 `/` · 영문 `/en/` · 일어 `/ja/` · 중국어 간체 `/zh/` · 아랍어 `/ar/`(RTL, 2026-12-19 추가) — 5개 페이지 모두 상단·하단에 `한국어 | English | 日本語 | 中文 | العربية` 전환 링크가 있고, `<head>`에 `hreflang` 6종(`ko`·`en`·`ja`·`zh-Hans`·`ar`·`x-default`)과 자기 canonical을 둡니다.
 - 언어를 추가·수정할 때는 4개 페이지의 전환 링크, `hreflang`, `sitemap.xml`, `llms.txt`를 함께 고치고 `python3 check_multilang.py`로 확인하세요.
 - 시술 브랜드명(제로컷·제로씬·울페이셜 등)은 각 언어에서 음역/의미역과 함께 한글 원명을 병기했습니다. 영문 표기는 음역이라 공식 영문 브랜드명이 정해지면 그에 맞춰 바꾸면 됩니다.
 - **2026-12-17 '한국' 키워드 보강**: 외국인이 보는 페이지라는 점을 살려 인천·구월동보다 **한국(Korea)** 맥락을 title·description·h1·핵심 요약·FAQ·JSON-LD에 넣었습니다. 언어별 표현은 `한국 다이어트 의원·한국 지방분해주사`(ko) / `Korea diet clinic, South Korea fat-dissolving injection, diet clinic in Korea, weight loss clinic South Korea`(en) / `韓国 ダイエットクリニック, 韓国 脂肪溶解注射, 韓国 オンダリフティング, 韓国 美容クリニック`(ja) / `韩国减肥医院, 韩国溶脂针, 韩国脂肪分解注射, 韩国医美减肥诊所, 仁川韩国减肥`(zh) 이고, `llms.txt`에 언어별 키워드 목록을 따로 두었습니다. 인천은 주소·오시는 길(인천국제공항에서 차로 약 1시간) 맥락으로 유지합니다.
@@ -88,3 +89,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 주소: 인천광역시 남동구 예술로 126, 8층 801호 (구월동 링크빌딩)
 - 전화: 032-435-3337
 - 진료시간: 평일 10:00~20:00(점심 13:00~14:00) / 토요일 09:30~16:00 / 일요일·공휴일 휴진 / 수요일 정상 진료
+
+## 아랍어(RTL) 5페이지 (2026-12-19 추가 — "깃허브 아랍어 추가 여의사 꼭 강조해서 써줘")
+
+- `ar/index.html`(허브) + `ar/treatments/{fat-dissolving,onda-lifting,obesity-medication,contour-injection}/index.html`(시술 4) = 5페이지. 모두 `<html lang="ar" dir="rtl">`, `Noto Sans Arabic` 웹폰트(@import), RTL용 논리 속성(`padding-inline-start`, `margin-inline-start`, `text-align:right`).
+- **여의사 강조**: 허브 히어로(`doc-highlight`)·핵심 요약 첫 항목·전용 섹션 `#doctor`(طبيبة مختصة — الدكتورة هوانغ هي-جاي)·FAQ 1번 문항 등에 여성 대표원장 황희재(طبيبة مختصة / دكتورة)의 직접 진료·상담, 프라이빗 여성 친화 상담을 강조. 시술 4페이지는 히어로 `doc-highlight` 배너(`doctor_note`)·요약 첫 항목·FAQ 답변에 반영. JSON-LD `employee`에 jobTitle·gender: Female.
+- 금지 표현 8종 + 아랍어 지방흡입 표현 `شفط الدهون` 0건(대신 حقن إذابة الدهون الموضعية 표현 사용), 금액 0건. `check_multilang.py`가 허브 5 + 시술 20페이지·sitemap 26 URL을 검사.
+- `sitemap.xml` 26 URL(허브 5 + 시술 20 + llms.txt), 각 URL에 `xhtml:link hreflang="ar"`, `llms.txt` 아랍어 요약·키워드·링크, `robots.txt` 주석에 아랍어 5 URL, 루트 `projects/github-pages-root/index.html`·`rss.xml`에도 아랍어 링크·항목 추가.

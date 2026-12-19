@@ -5,7 +5,7 @@ COMMON = {
     "html_lang": "ja",
     "lang_label": "日本語",
     "og_locale": "ja_JP",
-    "og_alt": ["ko_KR", "en_US", "zh_CN"],
+    "og_alt": ["ko_KR", "en_US", "zh_CN", "ar_AR"],
     "author": "ゼロクリニック仁川店",
     "site_name": "ゼロクリニック仁川店 施術Q&amp;A",
     "aria_lang": "言語",

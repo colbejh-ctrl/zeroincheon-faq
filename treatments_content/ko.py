@@ -5,7 +5,7 @@ COMMON = {
     "html_lang": "ko",
     "lang_label": "한국어",
     "og_locale": "ko_KR",
-    "og_alt": ["en_US", "ja_JP", "zh_CN"],
+    "og_alt": ["en_US", "ja_JP", "zh_CN", "ar_AR"],
     "author": "제로의원 인천점",
     "site_name": "제로의원 인천점 시술 Q&amp;A",
     "aria_lang": "언어 선택",

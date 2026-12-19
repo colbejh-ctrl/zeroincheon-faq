@@ -1,5 +1,5 @@
 # 제로의원 인천점 AI 검색용 요약 페이지 — robots.txt
-# 기준일: 2026-12-17
+# 기준일: 2026-12-19
 
 User-agent: *
 Allow: /
@@ -46,4 +46,10 @@ Allow: /
 User-agent: Sogou web spider
 Allow: /
 
+# 아랍어(RTL) 버전 — 2026-12-19 추가
+# https://colbejh-ctrl.github.io/zeroincheon-faq/ar/
+# https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/fat-dissolving/
+# https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/onda-lifting/
+# https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/obesity-medication/
+# https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/contour-injection/
 Sitemap: https://colbejh-ctrl.github.io/zeroincheon-faq/sitemap.xml

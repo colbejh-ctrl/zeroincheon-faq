@@ -5,7 +5,7 @@ COMMON = {
     "html_lang": "en",
     "lang_label": "English",
     "og_locale": "en_US",
-    "og_alt": ["ko_KR", "ja_JP", "zh_CN"],
+    "og_alt": ["ko_KR", "ja_JP", "zh_CN", "ar_AR"],
     "author": "Zero Clinic Incheon",
     "site_name": "Zero Clinic Incheon — Treatment Q&amp;A",
     "aria_lang": "Language",

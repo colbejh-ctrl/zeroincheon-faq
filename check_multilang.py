@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""제로의원 인천점 FAQ 다국어(ko/en/ja/zh) + 시술별 상세 페이지 검증 스크립트.
+"""제로의원 인천점 FAQ 다국어(ko/en/ja/zh/ar) + 시술별 상세 페이지 검증 스크립트.
 
 검사 항목
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
- 2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
- 3) 허브 4페이지: hreflang 5종 + canonical + html lang + 언어 전환 링크 4개(상·하단)
- 4) 허브 4페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (16문항)
- 5) 시술별 상세 16페이지(4개 시술 × 4개국어): canonical, 같은 시술 4개국어 hreflang, html lang,
+ 2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂/شفط الدهون 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
+ 3) 허브 5페이지: hreflang 6종 + canonical + html lang(ar는 dir="rtl") + 언어 전환 링크 5개(상·하단)
+ 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (16~17문항)
+ 5) 시술별 상세 20페이지(4개 시술 × 5개국어): canonical, 같은 시술 5개국어 hreflang, html lang,
     언어 전환 링크 8개 이상, JSON-LD(MedicalClinic + MedicalProcedure + FAQPage), FAQ 4~5문항 LD↔화면 일치
- 6) sitemap.xml / llms.txt 에 허브·시술 16페이지 URL 반영 (hreflang 포함)
+ 6) sitemap.xml / llms.txt 에 허브·시술 20페이지 URL 반영 (hreflang 포함)
  7) robots.txt 중국 크롤러
 """
 import json
@@ -27,10 +27,11 @@ PAGES = [
     ("en", ROOT / "en" / "index.html", "en", BASE + "en/"),
     ("ja", ROOT / "ja" / "index.html", "ja", BASE + "ja/"),
     ("zh", ROOT / "zh" / "index.html", "zh-Hans", BASE + "zh/"),
+    ("ar", ROOT / "ar" / "index.html", "ar", BASE + "ar/"),
 ]
 
 SLUGS = ["fat-dissolving", "onda-lifting", "obesity-medication", "contour-injection"]
-LANGS = [("ko", "ko", ""), ("en", "en", "en/"), ("ja", "ja", "ja/"), ("zh", "zh-Hans", "zh/")]
+LANGS = [("ko", "ko", ""), ("en", "en", "en/"), ("ja", "ja", "ja/"), ("zh", "zh-Hans", "zh/"), ("ar", "ar", "ar/")]
 
 
 def treatment_url(slug, prefix):
@@ -62,6 +63,7 @@ FORBIDDEN = [
     ("liposuction(영문)", re.compile(r"liposuction|lipoplasty|fat suction", re.I)),
     ("脂肪吸引(일문)", re.compile(r"脂肪吸引")),
     ("吸脂/抽脂(중문)", re.compile(r"吸脂|抽脂")),
+    ("شفط الدهون(아랍어 지방흡입)", re.compile(r"شفط\s*الدهون")),
     ("원장 직접 상담", re.compile(r"원장\s*직접\s*상담")),
     ("director direct consultation(영문)", re.compile(r"direct(?:ly)? (?:with|to) (?:the )?(?:director|doctor)", re.I)),
     ("院長直接/院长直接", re.compile(r"院長直接|院长直接")),
@@ -189,7 +191,7 @@ def main():
         problems.append(msg)
         print("  !! " + msg)
 
-    print("=== 1) 금액 패턴 스캔 (허브 4 + 시술 16 + llms.txt) ===")
+    print("=== 1) 금액 패턴 스캔 (허브 5 + 시술 20 + llms.txt) ===")
     amount_hits = []
     scan_amounts((ROOT / "llms.txt").read_text(encoding="utf-8"), "llms.txt", amount_hits)
     for key, path, lang, url in PAGES:
@@ -252,15 +254,20 @@ def main():
         if not can or can.group(1) != url:
             fail(f"{key}: canonical 불일치 ({can.group(1) if can else '없음'})")
         for hl, expect in (("ko", BASE), ("en", BASE + "en/"), ("ja", BASE + "ja/"),
-                           ("zh-Hans", BASE + "zh/"), ("x-default", BASE)):
+                           ("zh-Hans", BASE + "zh/"), ("ar", BASE + "ar/"), ("x-default", BASE)):
             got = re.findall(r'<link rel="alternate" hreflang="' + re.escape(hl) + r'" href="([^"]+)"', html)
             if len(got) != 1 or got[0] != expect:
                 fail(f"{key}: hreflang {hl} 불일치 ({got})")
-        switcher = re.findall(r'hreflang="(ko|en|ja|zh-Hans)"[^>]*>', html)
-        if len(switcher) < 8:
-            fail(f"{key}: 언어 전환 링크 부족 ({len(switcher)}개, 상단·하단 각 4개 필요)")
+        switcher = re.findall(r'hreflang="(ko|en|ja|zh-Hans|ar)"[^>]*>', html)
+        if len(switcher) < 10:
+            fail(f"{key}: 언어 전환 링크 부족 ({len(switcher)}개, 상단·하단 각 5개 필요)")
         else:
             print(f"  {key}: 언어 전환 링크 {len(switcher)}개 OK")
+        if lang == "ar":
+            if not re.search(r'<html[^>]*\bdir="rtl"', html):
+                fail(f"{key}: dir=\"rtl\" 누락")
+            else:
+                print(f"  {key}: dir=rtl OK")
         for slug in SLUGS:
             if f'href="treatments/{slug}/"' not in html:
                 fail(f"{key}: 시술 상세 링크 누락 (treatments/{slug}/)")
@@ -268,9 +275,9 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 16, 16)
+        check_faq(html, key, problems, fail, 16, 17)
 
-    print("\n=== 4b) 시술 상세 16페이지: canonical / hreflang / JSON-LD / FAQ ===")
+    print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:
         if not path.exists():
             continue
@@ -290,9 +297,11 @@ def main():
         got = re.findall(r'<link rel="alternate" hreflang="x-default" href="([^"]+)"', html)
         if len(got) != 1 or got[0] != treatment_url(slug, ""):
             fail(f"{key}: hreflang x-default 불일치 ({got})")
-        switcher = re.findall(r'hreflang="(ko|en|ja|zh-Hans)"[^>]*>', html)
-        if len(switcher) < 8:
-            fail(f"{key}: 언어 전환 링크 부족 ({len(switcher)}개, 상단·하단 각 4개 필요)")
+        switcher = re.findall(r'hreflang="(ko|en|ja|zh-Hans|ar)"[^>]*>', html)
+        if len(switcher) < 10:
+            fail(f"{key}: 언어 전환 링크 부족 ({len(switcher)}개, 상단·하단 각 5개 필요)")
+        if lang == "ar" and not re.search(r'<html[^>]*\bdir="rtl"', html):
+            fail(f"{key}: dir=\"rtl\" 누락")
         types = check_faq(html, key, problems, fail, 4, 5)
         if "MedicalProcedure" not in types:
             fail(f"{key}: MedicalProcedure JSON-LD 누락")
@@ -315,7 +324,7 @@ def main():
         xns = "{http://www.w3.org/1999/xhtml}"
         locs = [e.text for e in root.iter(ns + "loc")]
         print(f"  sitemap URL {len(locs)}건")
-        for u in [BASE, BASE + "en/", BASE + "ja/", BASE + "zh/", BASE + "llms.txt"]:
+        for u in [BASE, BASE + "en/", BASE + "ja/", BASE + "zh/", BASE + "ar/", BASE + "llms.txt"]:
             if u not in locs:
                 fail(f"sitemap 에 {u} 없음")
         for slug in SLUGS:
@@ -342,7 +351,7 @@ def main():
     except ET.ParseError as e:
         fail(f"sitemap.xml 파싱 실패: {e}")
     llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
-    for u in (BASE + "en/", BASE + "ja/", BASE + "zh/"):
+    for u in (BASE + "en/", BASE + "ja/", BASE + "zh/", BASE + "ar/"):
         if u not in llms:
             fail(f"llms.txt 에 {u} 없음")
     for slug in SLUGS:
@@ -351,7 +360,7 @@ def main():
             if u not in llms:
                 fail(f"llms.txt 에 {u} 없음")
     if "llms.txt" in llms and all(treatment_url(s, p) in llms for s in SLUGS for _, _, p in LANGS):
-        print("  llms.txt 시술 16 URL OK")
+        print("  llms.txt 시술 20 URL OK")
 
     print("\n=== 6) robots.txt 중국 크롤러 ===")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
@@ -365,7 +374,7 @@ def main():
     if problems:
         print(f"FAIL — 문제 {len(problems)}건")
         return 1
-    print("PASS — 금액 0건, 금지 표현 0건, 허브·시술 16페이지 hreflang·canonical OK, "
+    print("PASS — 금액 0건, 금지 표현 0건, 허브·시술 20페이지 hreflang·canonical OK, "
           "FAQ 문장 100% 일치, sitemap·llms.txt 반영")
     return 0
 

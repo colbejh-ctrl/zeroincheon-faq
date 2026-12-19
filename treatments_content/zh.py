@@ -5,7 +5,7 @@ COMMON = {
     "html_lang": "zh-Hans",
     "lang_label": "中文",
     "og_locale": "zh_CN",
-    "og_alt": ["ko_KR", "en_US", "ja_JP"],
+    "og_alt": ["ko_KR", "en_US", "ja_JP", "ar_AR"],
     "author": "Zero Clinic仁川店",
     "site_name": "Zero Clinic仁川店 项目问答",
     "aria_lang": "语言",

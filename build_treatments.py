@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the 16 multilingual treatment detail pages for zeroincheon-faq.
+"""Build the 20 multilingual treatment detail pages for zeroincheon-faq.
 
-Reads content from treatments_content/{ko,en,ja,zh}.py and the CSS from the four
+Reads content from treatments_content/{ko,en,ja,zh,ar}.py and the CSS from the
 hub pages, then writes [lang/]treatments/<slug>/index.html inside this repo.
+Arabic (ar) pages are RTL (<html lang="ar" dir="rtl">).
 Usage: python3 build_treatments.py
 """
 import html
@@ -21,17 +22,20 @@ import ko as content_ko  # noqa: E402
 import en as content_en  # noqa: E402
 import ja as content_ja  # noqa: E402
 import zh as content_zh  # noqa: E402
+import ar as content_ar  # noqa: E402
 
 CONTENT = {
     "ko": content_ko,
     "en": content_en,
     "ja": content_ja,
     "zh": content_zh,
+    "ar": content_ar,
 }
-PREFIX = {"ko": "", "en": "en/", "ja": "ja/", "zh": "zh/"}
+PREFIX = {"ko": "", "en": "en/", "ja": "ja/", "zh": "zh/", "ar": "ar/"}
 SLUGS = ["fat-dissolving", "onda-lifting", "obesity-medication", "contour-injection"]
-LANGS = ["ko", "en", "ja", "zh"]
-HREFLANG = {"ko": "ko", "en": "en", "ja": "ja", "zh": "zh-Hans"}
+LANGS = ["ko", "en", "ja", "zh", "ar"]
+HREFLANG = {"ko": "ko", "en": "en", "ja": "ja", "zh": "zh-Hans", "ar": "ar"}
+RTL = {"ar"}
 
 
 def url_for(lang, slug):
@@ -251,9 +255,11 @@ def build_page(lang, slug):
     clinic_blocks_html = render_blocks(common["clinic_blocks"])
 
     footer_small = common["footer_small"].replace("{hub_link}", f"<a href=\"{hub}\">{common['hub_name']}</a>")
+    dir_attr = ' dir="rtl"' if lang in RTL else ""
+    doctor_html = (f"\n    <div class=\"doc-highlight\">{page['doctor_note']}</div>" if page.get("doctor_note") else "")
 
     out = f"""<!DOCTYPE html>
-<html lang="{html_lang}">
+<html lang="{html_lang}"{dir_attr}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -289,7 +295,7 @@ def build_page(lang, slug):
     <p style="margin:0 0 10px;font-size:13px"><a href="{hub}" style="color:#dbeaf6;border-bottom:0">{common['back_to_hub']}</a></p>
     <span class="eyebrow">{page['eyebrow']}</span>
     <h1>{page['h1']}</h1>
-    <p class="lead">{page['lead']}</p>
+    <p class="lead">{page['lead']}</p>{doctor_html}
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://booking.naver.com/booking/13/bizes/1294886/items/6403393" target="_blank" rel="noopener">{common['btn_booking']}</a>
       <a class="btn btn-ghost" href="tel:+82324353337">{common['btn_call']}</a>

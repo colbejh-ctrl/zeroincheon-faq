@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
-LASTMOD = "2026-12-19"
+LASTMOD = "2026-12-21"
 
 PAGES = [
     ("ko", ROOT / "index.html", "ko", BASE),
@@ -275,7 +275,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 16, 17)
+        check_faq(html, key, problems, fail, 16, 24)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:

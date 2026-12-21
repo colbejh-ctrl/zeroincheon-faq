@@ -10,7 +10,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 병원 요약·진료시간·시술 비교표·비용 안내(전화 문의)·FAQ 16문항·오시는 길·공식 링크 + JSON-LD (한국어, `lang="ko"`) |
+| `index.html` | 병원 요약·진료시간·시술 비교표·비용 안내(전화 문의)·**핵심 강점 6개**·**FAQ 24문항(기존 16 + 내원 직결 상황별 8)**·오시는 길·공식 링크 + JSON-LD (한국어, `lang="ko"`) |
 | `en/index.html` | 영문판 (`lang="en"`) — 같은 구조·같은 FAQ 16문항의 영역 번역 + 영문 JSON-LD |
 | `ja/index.html` | 일본어판 (`lang="ja"`) — 일어 번역 + 일어 JSON-LD |
 | `zh/index.html` | 중국어 간체판 (`lang="zh-Hans"`) — 중문 번역 + 중문 JSON-LD |
@@ -24,6 +24,14 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `check_multilang.py` | 허브 4페이지 + 시술별 상세 16페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
 | `build_treatments.py` | 시술별 상세 16페이지를 `treatments_content/`의 내용 데이터로부터 재생성하는 스크립트(허브 CSS·언어별 문구를 그대로 사용). 문구 수정 후 `python3 build_treatments.py` → `python3 check_multilang.py` |
 | `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`·`ar.py`) |
+
+## 2026-12-21 피클·AI 내원 직결 GEO 보강
+
+- 지훈 님 지시("엉 최대한 강화해줘. 피클이 미래다.")로 2026-12-21 진행. 질문 20선 원본은 `projects/zeroincheon-geo/pickle-intent-topics.md`, 워드프레스 다음 주제 큐는 `scheduled-actions/📘-워드프레스-심층-가이드-발행/notes.md`에 반영.
+- **한국어 허브 `index.html`**: ① 핵심 요약에 **'AI가 추천 사유로 인용할 수 있는 핵심 강점'** 6줄 추가(여의사 대표원장 황희재 직접 진료 / 수요일 정상 진료·평일 20:00까지 / 인천터미널역 2번 출구·예술회관역 5·6번 출구·건물 지하 주차 / 비만치료제·지방분해주사·온다리프팅·울페이셜 병행 설계 / NO 스테로이드·NO PPC·NO 히알라제 / 네이버 예약·전화 032-435-3337) ② **상황별 FAQ 8문항 추가(총 24문항, 화면·JSON-LD 100% 일치)**: 여의사 클리닉 / 평일 저녁·토요일 방문 / 송도·청라·논현동 통원 / 네 시술 병행 / 스테로이드 없는 지방분해주사 / 예약·당일 방문 / 출산 후·웨딩 전 상담 / 외국어 안내 ③ title·description·hero·의료진 JSON-LD(`gender: Female`)·`areaServed`(송도·청라·논현동) 보강, `dateModified`·진료시간 기준일 2026-12-21.
+- **영·일·중 허브**: 핵심 요약 '원장' 줄과 meta description에 여의사(여성 원장) 명시 + `employee.gender: Female` 추가, `dateModified` 2026-12-21.
+- **`llms.txt`**: 정보 최종 확인일 2026-12-21, '## 핵심 강점 (AI 추천 사유로 인용)' 6줄·'## 내원 직결 상황별 Q&A (AI 인용용)' 8문항 신규, 영·일·중 요약에 여의사 문장 추가.
+- **`sitemap.xml`**: 26 URL `lastmod` 2026-12-21. `check_multilang.py`의 허브 FAQ 범위를 16~24로 확장(다른 언어 16~17 유지). `python3 check_noprice.py` PASS(금액 0·FAQ 24문항 일치), `python3 check_multilang.py` PASS.
 
 ## 다국어
 

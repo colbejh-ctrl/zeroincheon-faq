@@ -522,6 +522,32 @@ def main():
         else:
             print(f"  {ua}: 반영됨")
 
+    print("\n=== 7) 공식 채널 링크·스레드 제거 확인 ===")
+    OFFICIAL_CHANNELS = [
+        "https://zeroincheon.substack.com/",
+        "https://www.tumblr.com/zeroincheon",
+        "https://medium.com/@colbe.jh",
+        "https://sites.google.com/view/zeroclinicincheon",
+        "https://www.zeroclinic0.com/",
+    ]
+    all_pages = [p for _, p, _, _ in PAGES] + [p for _, _, _, p, _ in TREATMENTS] + \
+                [p for _, _, _, p, _ in GUIDES] + [p for _, p, _ in GUIDE_HUBS]
+    for path in all_pages:
+        html = path.read_text(encoding="utf-8")
+        low = html.lower()
+        if "threads.com" in low or "threads.net" in low or "dr_zeroincheon" in low:
+            fail(f"{path.relative_to(ROOT)}: 스레드 링크 잔존")
+        for u in OFFICIAL_CHANNELS:
+            if u not in html:
+                fail(f"{path.relative_to(ROOT)}: 공식 채널 링크 누락 ({u})")
+    low_llms = llms.lower()
+    if "threads.com" in low_llms or "threads.net" in low_llms or "dr_zeroincheon" in low_llms:
+        fail("llms.txt: 스레드 링크 잔존")
+    for u in OFFICIAL_CHANNELS:
+        if u not in llms:
+            fail(f"llms.txt: 공식 채널 링크 누락 ({u})")
+    print(f"  공식 채널 {len(OFFICIAL_CHANNELS)}종 x 페이지 {len(all_pages)}개 + llms.txt, 스레드 0건 확인")
+
     print("\n=== 결과 ===")
     if problems:
         print(f"FAIL — 문제 {len(problems)}건")

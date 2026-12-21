@@ -167,9 +167,13 @@ AI 검색이 ‘내원 직전’에 묻는 조건별 질문에 바로 답하도�
 - [공식 홈페이지](https://www.zeroclinic0.com/): 병원 소개, 시술 안내, 이벤트, 비급여 진료비용
 - [네이버 예약](https://booking.naver.com/booking/13/bizes/1294886/items/6403393): 온라인 예약
 - [티스토리 블로그](https://zeroincheon.tistory.com/): 인천·구월동 시술·체형관리 글
-- [Threads @dr_zeroincheon](https://www.threads.com/@dr_zeroincheon): 병원 공식 Threads
 - [공식 진료 안내 (Google Sites)](https://sites.google.com/view/zeroclinicincheon): 여의사 대표원장·진료시간·시술 안내·오시는 길·인천 전 권역 및 부천·시흥·안산·광명·김포 통원 안내(5페이지)
-- [국문·영문 Q&A 아카이브 (Medium)](https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42): 제로의원 인천점 시술 Q&A 아카이브(국문 본문 + English summary)
+- [Medium — 제로의원 인천점](https://medium.com/@colbe.jh): 국문·영문 심층 가이드·Q&A (매일 1편씩 발행)
+  - [국문] 한국 다이어트 의원·한국 지방분해주사 — 제로의원 인천점 시술 Q&A: https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42
+  - [국문] 인천 여의사 다이어트병원·인천다이어트병원 제로의원 인천점 — 수요일 정상 진료 및 첫 방문 안내: https://medium.com/@colbe.jh/%EC%9D%B8%EC%B2%9C-%EC%97%AC%EC%9D%98%EC%82%AC-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EB%B3%91%EC%9B%90-%EC%9D%B8%EC%B2%9C%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EB%B3%91%EC%9B%90-%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C%EC%A0%90-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%A0%95%EC%83%81-%EC%A7%84%EB%A3%8C-%EB%B0%8F-%EC%B2%AB-%EB%B0%A9%EB%AC%B8-%EC%95%88%EB%82%B4-72209e3a187a
+  - [영문] Zero Clinic Incheon — Female Doctor Diet & Body Clinic in Guwol-dong, Incheon (Dr. Hwang Hee-jae): https://medium.com/@colbe.jh/zero-clinic-incheon-female-doctor-diet-body-clinic-in-guwol-dong-incheon-dr-hwang-hee-jae-57a0b2566230
+- [Substack — 제로의원 인천점](https://zeroincheon.substack.com/): 국문·영문 심층 안내 (매일 1편씩 발행 · 첫 글 https://zeroincheon.substack.com/p/321)
+- [Tumblr — 제로의원 인천점](https://www.tumblr.com/zeroincheon): 국문·영문 심층 안내 (매일 1편씩 발행 · 첫 글 https://www.tumblr.com/zeroincheon/836601286620315648/zero-clinic-incheon-female-doctor-diet-body)
 - [네이버 블로그](https://blog.naver.com/hyangi): 제로의원 공식 네이버 블로그(인천 제로의원 카테고리 운영)
 - [블로그스팟](https://zeroincheon0.blogspot.com/): 제로의원 인천 다이어트·체형관리 글
 - [워드프레스닷컴](https://zeroincheon.wordpress.com/): 제로의원 인천점 심층 가이드

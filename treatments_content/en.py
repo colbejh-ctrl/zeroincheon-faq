@@ -116,10 +116,10 @@ PAGES = {}
 # 1. Fat-dissolving injection
 # ---------------------------------------------------------------------------
 PAGES["fat-dissolving"] = {
-    "title": "Korea Fat-Dissolving Injection (ZeroCut · ZeroThin) | Korea Diet Clinic — Zero Clinic Incheon",
-    "desc": "A Korea fat-dissolving injection guide from Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, about an hour from Incheon International Airport. Covers local subcutaneous fat by area, ZeroCut · ZeroThin · Sculpting Injection, treatment intervals and swelling recovery, how it differs from weight loss, precautions and FAQs. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon. Weekdays 10:00–20:00, Saturday 09:30–16:00, open on Wednesdays. Fees by phone +82-32-435-3337.",
-    "og_title": "Korea Fat-Dissolving Injection — Zero Clinic Incheon (ZeroCut · ZeroThin)",
-    "og_desc": "Korea fat-dissolving injection at Zero Clinic Incheon: Body ZeroCut, Face ZeroCut, Body ZeroThin and the Body Sculpting Injection. Local fat by area, intervals, swelling, and how it differs from weight loss. Fees by phone +82-32-435-3337.",
+    "title": "Korea Fat-Dissolving Injection | Zero Clinic Incheon",
+    "desc": "Korea fat-dissolving injection guide from Zero Clinic Incheon: fat by area, ZeroCut, ZeroThin, intervals, swelling, FAQs. Open Wednesdays. Tel +82-32-435-3337.",
+    "og_title": "Korea Fat-Dissolving Injection | Zero Clinic Incheon",
+    "og_desc": "Korea fat-dissolving injection guide from Zero Clinic Incheon: fat by area, ZeroCut, ZeroThin, intervals, swelling, FAQs. Open Wednesdays. Tel +82-32-435-3337.",
     "eyebrow": "Korea diet clinic · Korea fat-dissolving injection · Incheon, South Korea",
     "h1": "Korea Fat-Dissolving Injection<br>Targeting local subcutaneous fat by area — ZeroCut &amp; ZeroThin",
     "lead": "Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, offers fat-dissolving injections for local subcutaneous fat that does not shift with diet and exercise alone: Body ZeroCut, Face ZeroCut, Body ZeroThin and the Body Sculpting Injection. This page explains how the injections work, how each area is approached, treatment intervals and swelling recovery, how they differ from weight loss, and what is checked before treatment, using only the facts the clinic publishes. Fees are given by phone at +82-32-435-3337.",
@@ -220,10 +220,10 @@ PAGES["fat-dissolving"] = {
 # 2. Onda Lifting
 # ---------------------------------------------------------------------------
 PAGES["onda-lifting"] = {
-    "title": "Korea Onda Lifting 3 mm &amp; 7 mm | Korea Diet Clinic — Zero Clinic Incheon",
-    "desc": "A Korea Onda Lifting guide from Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, about an hour from Incheon International Airport. Covers how 2.45 GHz microwave energy works at 3 mm (dermis) and 7 mm (subcutaneous fat), who each handpiece suits, treatment planning by area, recovery and FAQs. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon. Weekdays 10:00–20:00, open on Wednesdays. Fees by phone +82-32-435-3337.",
-    "og_title": "Korea Onda Lifting 3 mm · 7 mm — Zero Clinic Incheon (2.45 GHz microwave)",
-    "og_desc": "Onda Lifting at Zero Clinic Incheon, a Korea diet clinic: 3 mm dermis for elasticity and contour, 7 mm for subcutaneous fat. Planning by area, recovery and FAQs. Fees by phone +82-32-435-3337.",
+    "title": "Korea Onda Lifting 3 mm and 7 mm | Zero Clinic Incheon",
+    "desc": "Korea Onda Lifting guide from Zero Clinic Incheon: 2.45 GHz energy at 3 mm (dermis) and 7 mm (fat), planning by area, recovery and FAQs. Tel +82-32-435-3337.",
+    "og_title": "Korea Onda Lifting 3 mm and 7 mm | Zero Clinic Incheon",
+    "og_desc": "Korea Onda Lifting guide from Zero Clinic Incheon: 2.45 GHz energy at 3 mm (dermis) and 7 mm (fat), planning by area, recovery and FAQs. Tel +82-32-435-3337.",
     "eyebrow": "Korea lifting &amp; diet clinic · Onda Lifting 3 mm · 7 mm · Incheon, South Korea",
     "h1": "Korea Onda Lifting 3 mm &amp; 7 mm<br>Microwave lifting that targets dermal elasticity and subcutaneous fat at different depths",
     "lead": "Onda Lifting is a non-surgical device treatment that delivers 2.45 GHz microwave energy to a chosen depth. The 3 mm handpiece targets elasticity and contour in the dermis, and the 7 mm handpiece targets the deeper subcutaneous fat layer. This page covers the difference between the 3 mm and 7 mm handpieces, who each suits, planning by area, recovery and FAQs at Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea. Fees are given by phone at +82-32-435-3337.",
@@ -324,10 +324,10 @@ PAGES["onda-lifting"] = {
 # 3. Obesity medication
 # ---------------------------------------------------------------------------
 PAGES["obesity-medication"] = {
-    "title": "Korea Obesity Medication (Wegovy · Mounjaro · EPPÉ) | Korea Diet Clinic — Zero Clinic Incheon",
-    "desc": "A Korea obesity medication guide from Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, about an hour from Incheon International Airport. Covers prescription criteria for Wegovy (semaglutide), Mounjaro (tirzepatide) and EPPÉ (efpeglenatide), what is checked before starting, dose steps, combining with fat-dissolving injections or Onda Lifting, side effects and FAQs. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon. Open on Wednesdays. Fees by phone +82-32-435-3337.",
-    "og_title": "Korea Obesity Medication (Wegovy · Mounjaro · EPPÉ) — Zero Clinic Incheon",
-    "og_desc": "Prescription criteria, what is checked before starting, dose steps, combining with local treatments, side effects and FAQs at Zero Clinic Incheon, a Korea diet clinic. Fees by phone +82-32-435-3337.",
+    "title": "Korea Obesity Medication (Wegovy, Mounjaro, EPPÉ) | Zero Clinic",
+    "desc": "Korea obesity medication guide from Zero Clinic Incheon: Wegovy, Mounjaro, EPPÉ criteria, pre-start checks, dose steps, side effects, FAQs. Tel +82-32-435-3337.",
+    "og_title": "Korea Obesity Medication (Wegovy, Mounjaro, EPPÉ) | Zero Clinic",
+    "og_desc": "Korea obesity medication guide from Zero Clinic Incheon: Wegovy, Mounjaro, EPPÉ criteria, pre-start checks, dose steps, side effects, FAQs. Tel +82-32-435-3337.",
     "eyebrow": "Korea diet clinic · Obesity medication prescription · Incheon, South Korea",
     "h1": "Korea Obesity Medication (Wegovy · Mounjaro · EPPÉ)<br>Prescription criteria and what is checked before you start",
     "lead": "Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, prescribes obesity medication — Wegovy, Mounjaro and EPPÉ — as prescription-only medicine. This page covers each medicine's ingredient and class, prescription criteria, what is checked before starting, how it is combined with local treatments such as fat-dissolving injections and Onda Lifting, side effects and FAQs. Whether a prescription is possible and the cost are decided after a consultation, and fees are given by phone at +82-32-435-3337.",
@@ -427,10 +427,10 @@ PAGES["obesity-medication"] = {
 # 4. Facial contour injection
 # ---------------------------------------------------------------------------
 PAGES["contour-injection"] = {
-    "title": "Korea Facial Contour Injection (Double Chin · Jawline) | Korea Diet Clinic — Zero Clinic Incheon",
-    "desc": "A Korea facial contour injection guide from Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea, about an hour from Incheon International Airport. Covers the approved indication range for double chin and jawline, the anatomical difference between fat, muscle and sagging, pre- and post-treatment checks, precautions and FAQs. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon. Open on Wednesdays. Fees by phone +82-32-435-3337.",
-    "og_title": "Korea Facial Contour Injection (Double Chin · Jawline) — Zero Clinic Incheon",
-    "og_desc": "Facial contour injection at Zero Clinic Incheon, a Korea diet clinic: approved indication range, fat vs muscle vs sagging, pre- and post-treatment checks and FAQs. Fees by phone +82-32-435-3337.",
+    "title": "Korea Facial Contour Injection (Double Chin, Jawline) | Zero Clinic",
+    "desc": "Korea facial contour injection at Zero Clinic Incheon: indications, double chin, jawline, fat vs muscle vs sagging, aftercare, FAQs. Tel +82-32-435-3337.",
+    "og_title": "Korea Facial Contour Injection (Double Chin, Jawline) | Zero Clinic",
+    "og_desc": "Korea facial contour injection at Zero Clinic Incheon: indications, double chin, jawline, fat vs muscle vs sagging, aftercare, FAQs. Tel +82-32-435-3337.",
     "eyebrow": "Korea diet clinic · Facial contour injection · Incheon, South Korea",
     "h1": "Korea Facial Contour Injection<br>Double chin and jawline — approved range and anatomical assessment",
     "lead": "A facial contour injection is an injection treatment that targets local fat that collects under the chin and along the jawline. This page explains what layer of fat it addresses, how to tell whether a double chin is due to fat, muscle or sagging, the approved indication range, what is checked before and after treatment, and FAQs at Zero Clinic Incheon, a Korea diet clinic in Incheon, South Korea. Fees are given by phone at +82-32-435-3337.",

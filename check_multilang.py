@@ -447,9 +447,11 @@ def main():
         xns = "{http://www.w3.org/1999/xhtml}"
         locs = [e.text for e in root.iter(ns + "loc")]
         print(f"  sitemap URL {len(locs)}건")
-        for u in [BASE, BASE + "en/", BASE + "ja/", BASE + "zh/", BASE + "ar/", BASE + "llms.txt"]:
+        for u in [BASE, BASE + "en/", BASE + "ja/", BASE + "zh/", BASE + "ar/"]:
             if u not in locs:
                 fail(f"sitemap 에 {u} 없음")
+        if any(loc.endswith("llms.txt") for loc in locs):
+            fail("sitemap 에 llms.txt 항목이 남아 있음 (제외 대상)")
         for slug in SLUGS:
             for l2, hl, prefix in LANGS:
                 u = treatment_url(slug, prefix)

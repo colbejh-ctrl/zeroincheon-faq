@@ -372,10 +372,4 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/guides/songdo-cheongna-nonhyeon/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://colbejh-ctrl.github.io/zeroincheon-faq/guides/songdo-cheongna-nonhyeon/"/>
   </url>
-  <url>
-    <loc>https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>

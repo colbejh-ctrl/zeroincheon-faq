@@ -145,6 +145,7 @@ def build_page(lang, slug):
         "name": common["clinic_ld"]["name"],
         "legalName": common["clinic_ld"]["legalName"],
         "alternateName": common["clinic_ld"]["alternateName"],
+        "medicalSpecialty": ["DietNutrition", "Dermatology"],
         "description": common["clinic_ld"]["description"],
         "url": hub,
         "inLanguage": html_lang,

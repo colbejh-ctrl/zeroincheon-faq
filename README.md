@@ -239,3 +239,12 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **여의사 강조**: 허브 히어로(`doc-highlight`)·핵심 요약 첫 항목·전용 섹션 `#doctor`(طبيبة مختصة — الدكتورة هوانغ هي-جاي)·FAQ 1번 문항 등에 여성 대표원장 황희재(طبيبة مختصة / دكتورة)의 직접 진료·상담, 프라이빗 여성 친화 상담을 강조. 시술 4페이지는 히어로 `doc-highlight` 배너(`doctor_note`)·요약 첫 항목·FAQ 답변에 반영. JSON-LD `employee`에 jobTitle·gender: Female.
 - 금지 표현 8종 + 아랍어 지방흡입 표현 `شفط الدهون` 0건(대신 حقن إذابة الدهون الموضعية 표현 사용), 금액 0건. `check_multilang.py`가 허브 5 + 시술 20페이지·sitemap 26 URL을 검사.
 - `sitemap.xml` 26 URL(허브 5 + 시술 20 + llms.txt), 각 URL에 `xhtml:link hreflang="ar"`, `llms.txt` 아랍어 요약·키워드·링크, `robots.txt` 주석에 아랍어 5 URL, 루트 `projects/github-pages-root/index.html`·`rss.xml`에도 아랍어 링크·항목 추가.
+
+## SEO·GEO·AEO 개선 (2026-12-22)
+
+- **title·meta description 압축**: 33개 HTML 페이지 전수 점검. 우선 4곳 — `/en/guides/songdo-cheongna-nonhyeon/` title 164→63자·desc 873→158자, `/ar/` desc 600→160자(title 99→63자), `/en/` desc 454→156자(title 78→68자), `/` desc 271→156자. 모든 페이지 `title` ≤70자, `description` 120~160자로 정리하고 `og:title`·`og:description`·`twitter:title`·`twitter:description`을 압축한 `title`·`description`과 일치시킴(시술 20·가이드 6·허브 5·가이드 목록 2 전부).
+- **이미지 작업 제외**: 지시대로 `og:image`·`twitter:image`는 추가하지 않음(0건).
+- **MedicalClinic 구조화 데이터**: 전체 31개 `MedicalClinic` 노드에 `"medicalSpecialty": ["DietNutrition", "Dermatology"]`(Schema.org `MedicalSpecialty` 열거형 표준값) 추가. 다국어 메인(`/en/`·`/ja/`·`/zh/`·`/ar/`) `sameAs`에 있던 자기 도메인 URL을 제거해 전 페이지 17개로 통일. 스레드 링크는 복원하지 않음(0건).
+- **가이드 허브 2곳(`/guides/`·`/en/guides/`)**: `twitter:card=summary`·`twitter:title`·`twitter:description` 추가, `CollectionPage` JSON-LD(`mainEntity` `ItemList`로 하위 가이드 3개 URL 연결)와 `BreadcrumbList` JSON-LD 추가.
+- **스키마·사이트맵 정리**: 한국어 메인 `alternateName`에서 일반 검색어 3개(인천다이어트병원·여의사다이어트병원·인천 여의사 다이어트병원)를 제거하고 상호명·영문명 4개만 유지(키워드는 본문·description에 유지). `sitemap.xml`에서 `llms.txt` 항목 제거(URL 33건, `llms.txt` 파일은 루트에 유지). `check_multilang.py`의 sitemap 검사에 `llms.txt` 제외 확인 추가.
+- 검증: `python3 check_multilang.py` PASS, `python3 check_noprice.py` PASS, JSON-LD 문법 오류 0건, 금지 표현 0건.

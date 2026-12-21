@@ -247,9 +247,9 @@ COMMON = {
 FEMALE_DOCTOR = {
     "ko": {
         "title": "인천 구월동 여의사 다이어트 클리닉 | 제로의원 인천점 — 여성 대표원장 황희재 직접 진료",
-        "desc": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉을 찾는다면 제로의원 인천점(제로클리닉 인천구월)입니다. 여성 대표원장 황희재(여의사)가 진료와 상담을 맡고, 지방분해주사·온다리프팅 3mm·7mm·울페이셜·비만치료제를 비수술 중심으로 운영합니다. 인천 남동구 예술로 126, 8층 801호. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00. 전화 032-435-3337.",
-        "og_title": "인천 구월동 여의사 다이어트 클리닉 — 제로의원 인천점 (여성 대표원장 황희재)",
-        "og_desc": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉. 여성 대표원장 황희재가 진료와 상담을 맡습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00. 전화 032-435-3337.",
+        "desc": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉, 제로의원 인천점입니다. 여성 대표원장 황희재가 진료와 상담을 맡고 지방분해주사·온다리프팅·울페이셜·비만치료제를 운영합니다. 수요일 정상 진료. 전화 032-435-3337.",
+        "og_title": "인천 구월동 여의사 다이어트 클리닉 | 제로의원 인천점 — 여성 대표원장 황희재 직접 진료",
+        "og_desc": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉, 제로의원 인천점입니다. 여성 대표원장 황희재가 진료와 상담을 맡고 지방분해주사·온다리프팅·울페이셜·비만치료제를 운영합니다. 수요일 정상 진료. 전화 032-435-3337.",
         "eyebrow": "여의사 직접 진료 · 인천 구월동 · 제로의원 인천점",
         "h1": "인천 구월동 여의사 다이어트·체형 클리닉<br>여성 대표원장 황희재가 직접 진료합니다",
         "lead": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉을 찾고 있다면, 제로의원 인천점(제로클리닉 인천구월)은 여성 대표원장 황희재(여의사)가 진료와 상담을 맡는 곳입니다. 인천 남동구 예술로 126, 8층 801호(구월동 링크빌딩)에 있으며, 지방분해주사(바디 제로컷·페이스 제로컷·바디 제로씬·바디 조각주사), 온다리프팅 3mm·7mm, 울페이셜, 비만치료제(위고비·마운자로·에페) 처방을 비수술 중심으로 운영합니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
@@ -344,10 +344,10 @@ FEMALE_DOCTOR = {
         ],
     },
     "en": {
-        "title": "Female Doctor Diet & Body Clinic in Incheon Guwol-dong | Zero Clinic Incheon — Dr. Hwang Hee-jae",
-        "desc": "Looking for a diet and body clinic in Guwol-dong, Incheon where a female doctor leads treatment? Zero Clinic Incheon (제로의원 인천점) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. Non-surgical fat-dissolving injections, Onda Lifting 3 mm·7 mm, UlFacial and obesity medication prescriptions. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon. Weekdays 10:00–20:00, open Wednesdays, Saturday 09:30–16:00. Tel +82-32-435-3337.",
-        "og_title": "Female Doctor Diet & Body Clinic in Incheon Guwol-dong — Zero Clinic Incheon",
-        "og_desc": "A diet and body clinic in Guwol-dong, Incheon, led by female director Dr. Hwang Hee-jae. Weekdays 10:00–20:00, open Wednesdays, Saturday 09:30–16:00. Tel +82-32-435-3337.",
+        "title": "Female Doctor Diet and Body Clinic in Incheon | Zero Clinic Incheon",
+        "desc": "Female-doctor diet clinic in Guwol-dong, Incheon led by Dr. Hwang Hee-jae. Fat-dissolving injection and Onda Lifting. Open Wednesdays. Tel +82-32-435-3337.",
+        "og_title": "Female Doctor Diet and Body Clinic in Incheon | Zero Clinic Incheon",
+        "og_desc": "Female-doctor diet clinic in Guwol-dong, Incheon led by Dr. Hwang Hee-jae. Fat-dissolving injection and Onda Lifting. Open Wednesdays. Tel +82-32-435-3337.",
         "eyebrow": "Female doctor · Guwol-dong, Incheon · Zero Clinic Incheon",
         "h1": "Diet & body clinic in Guwol-dong, Incheon<br>led by our female medical director, Dr. Hwang Hee-jae",
         "lead": "If you are looking for a diet and body clinic in Guwol-dong, Incheon where a female doctor leads treatment, Zero Clinic Incheon (제로의원 인천점) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. The clinic is at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong) and offers non-surgical fat-dissolving injections (Body ZeroCut, Face ZeroCut, Body ZeroThin, Body Sculpting Injection), Onda Lifting 3 mm·7 mm, UlFacial, and obesity medication prescriptions (Wegovy, Mounjaro, EPPÉ). Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
@@ -450,9 +450,9 @@ FEMALE_DOCTOR = {
 HOURS = {
     "ko": {
         "title": "인천 수요일·야간·토요일 진료 다이어트 클리닉 | 제로의원 인천점 — 평일 20시·수요일 정상 진료·토요일 점심시간 없이",
-        "desc": "인천 구월동 제로의원 인천점 진료시간 안내입니다. 수요일도 평일과 같이 10:00~20:00(점심 13:00~14:00) 정상 진료하고, 평일은 20:00까지, 토요일은 09:30~16:00 점심시간 없이 진료합니다. 일요일·공휴일은 휴진입니다. 인천 남동구 예술로 126, 8층 801호, 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권. 예약은 전화 032-435-3337 또는 네이버 예약.",
-        "og_title": "인천 수요일·야간·토요일 진료 — 제로의원 인천점 진료시간 안내",
-        "og_desc": "수요일 정상 진료(10:00~20:00) · 평일 20:00까지 · 토요일 09:30~16:00 점심시간 없이 진료. 인천 구월동 제로의원 인천점. 전화 032-435-3337.",
+        "desc": "인천 구월동 제로의원 인천점 진료시간 안내입니다. 수요일도 평일과 같이 10:00~20:00 정상 진료하고 평일은 20:00까지, 토요일은 09:30~16:00 점심시간 없이 진료합니다. 일요일·공휴일 휴진. 예약 032-435-3337.",
+        "og_title": "인천 수요일·야간·토요일 진료 다이어트 클리닉 | 제로의원 인천점 — 평일 20시·수요일 정상 진료·토요일 점심시간 없이",
+        "og_desc": "인천 구월동 제로의원 인천점 진료시간 안내입니다. 수요일도 평일과 같이 10:00~20:00 정상 진료하고 평일은 20:00까지, 토요일은 09:30~16:00 점심시간 없이 진료합니다. 일요일·공휴일 휴진. 예약 032-435-3337.",
         "eyebrow": "수요일 정상 진료 · 평일 20:00까지 · 토요일 점심시간 없이",
         "h1": "수요일 정상 진료 · 평일 20:00까지 · 토요일 점심시간 없이<br>제로의원 인천점 진료시간 안내",
         "lead": "제로의원 인천점(제로클리닉 인천구월)은 수요일에도 평일과 똑같이 10:00~20:00 정상 진료합니다. 평일(월~금)은 20:00까지, 토요일은 09:30~16:00 점심시간 없이 연속으로 진료하며, 일요일과 공휴일은 휴진입니다. 퇴근 후 저녁 방문이나 주말 방문을 계획하고 있다면 아래 시간표와 예약 방법을 확인해 주세요.",
@@ -567,10 +567,10 @@ HOURS = {
         ],
     },
     "en": {
-        "title": "Wednesday, Evening & Saturday Clinic Hours in Incheon | Zero Clinic Incheon — Open Wednesdays, Weekdays until 20:00, Saturday 09:30–16:00",
-        "desc": "Opening hours of Zero Clinic Incheon in Guwol-dong, Incheon. Open on Wednesdays as usual 10:00–20:00 (lunch 13:00–14:00), weekdays until 20:00, and Saturday 09:30–16:00 without a lunch break. Closed Sundays and Korean public holidays. 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon — near Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6. Book by phone +82-32-435-3337 or Naver Booking.",
-        "og_title": "Wednesday, Evening & Saturday Hours — Zero Clinic Incheon",
-        "og_desc": "Open Wednesdays 10:00–20:00 · weekdays until 20:00 · Saturday 09:30–16:00 without a lunch break. Incheon Guwol-dong. Tel +82-32-435-3337.",
+        "title": "Clinic Hours in Incheon: Wednesday, Evening and Saturday | Zero Clinic",
+        "desc": "Open Wednesdays 10:00–20:00, weekdays until 20:00, Saturday 09:30–16:00 without lunch break. Closed Sundays, holidays. Zero Clinic Incheon. Tel +82-32-435-3337.",
+        "og_title": "Clinic Hours in Incheon: Wednesday, Evening and Saturday | Zero Clinic",
+        "og_desc": "Open Wednesdays 10:00–20:00, weekdays until 20:00, Saturday 09:30–16:00 without lunch break. Closed Sundays, holidays. Zero Clinic Incheon. Tel +82-32-435-3337.",
         "eyebrow": "Open Wednesdays · weekdays until 20:00 · Saturday without a lunch break",
         "h1": "Open Wednesdays · weekdays until 20:00 · Saturday without a lunch break<br>Zero Clinic Incheon opening hours",
         "lead": "Zero Clinic Incheon (제로의원 인천점) is open on Wednesdays with the same weekday hours, 10:00–20:00. Weekdays run until 20:00, Saturday is 09:30–16:00 continuously with no lunch break, and the clinic is closed on Sundays and Korean public holidays. If you are planning an after-work evening visit or a weekend visit, check the timetable and booking options below.",
@@ -905,10 +905,10 @@ COMMUTE_AREAS_EN = [
 
 COMMUTE = {
     "ko": {
-        "title": "인천 전 권역·서울 전역·수도권 인접 도시에서 통원하는 인천 구월동 클리닉 | 제로의원 인천점 — 인천터미널역·예술회관역·지하 무료 주차",
-        "desc": "인천 구월동 제로의원 인천점 통원 안내입니다. 송도·청라·논현동·구월·간석·만수·서창·동춘·옥련·부평·계양·주안·검단 등 인천 전 권역, 서울 전역(강남·잠실·여의도·서울역·시청·홍대·신촌·신도림·구로·김포공항·용산·노원 등), 경기도 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서 인천1호선·수인분당선·공항철도·광역버스·자가용 동선과 소요 시간을 정리했습니다. 인천 1호선 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권, 건물 지하 무료 주차. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00. 전화 032-435-3337.",
-        "og_title": "인천 전 권역·서울 전역·수도권 인접 도시에서 통원 — 제로의원 인천점",
-        "og_desc": "송도·청라·논현동, 서울(강남·잠실·여의도·서울역·홍대·신도림·구로·김포공항), 경기도(부천·시흥·안산·광명·김포·파주·의정부·고양·안양·군포·의왕·과천·수원·화성·성남·용인 등)에서 인천 구월동 제로의원 인천점으로 오는 지하철·광역버스·자가용 동선과 소요 시간. 인천터미널역 2번 출구·예술회관역 5·6번 출구, 건물 지하 무료 주차.",
+        "title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천점 — 인천터미널역 2번 출구·지하 무료 주차",
+        "desc": "제로의원 인천점 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 건물 지하 무료 주차. 전화 032-435-3337.",
+        "og_title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천점 — 인천터미널역 2번 출구·지하 무료 주차",
+        "og_desc": "제로의원 인천점 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 건물 지하 무료 주차. 전화 032-435-3337.",
         "eyebrow": "인천 전 권역 · 서울 전역 · 수도권 인접 도시 통원",
         "h1": "인천 전 권역·서울·수도권 인접 도시에서 통원하는 인천 구월동 클리닉<br>인천터미널역 2번 출구·예술회관역 5·6번 출구·지하 무료 주차",
         "lead": "제로의원 인천점(제로클리닉 인천구월)은 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서 도보권에 있고 건물 지하 주차장(무료)을 이용할 수 있어, 송도·청라·논현동은 물론 인천 전 권역(남동구 구월·간석·만수·서창, 연수구 동춘·옥련, 부평, 계양, 미추홀 주안, 서구 검단), 서울 전역(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 노원·도봉, 왕십리, 건대, 목동), 경기도 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서도 통원할 수 있습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
@@ -1152,10 +1152,10 @@ COMMUTE = {
         ],
     },
     "en": {
-        "title": "Getting to Zero Clinic Incheon from anywhere in Incheon, Seoul & nearby Gyeonggi cities | Incheon Bus Terminal Stn Exit 2 · Arts Center Stn Exits 5·6 · Free Parking",
-        "desc": "How to reach Zero Clinic Incheon in Guwol-dong from Songdo, Cheongna, Nonhyeon-dong, Guwol, Ganseok, Mansu, Seochang, Dongchun, Ongnyeon, Bupyeong, Gyeyang, Juan and Geomdan across Incheon; from Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk, Mok-dong); and from Gyeonggi cities — Siheung, Ansan, Bucheon, Gwangmyeong, Gimpo, Paju, Uijeongbu, Goyang, Namyangju, Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin, Hanam, Gwangju, Osan and Pyeongtaek — by Incheon Metro Line 1, Suin-Bundang Line, Airport Railroad, wide-area buses or car. Near Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, with free underground parking. Weekdays 10:00–20:00, open Wednesdays, Saturday 09:30–16:00. Tel +82-32-435-3337.",
-        "og_title": "Getting to Zero Clinic Incheon — from Incheon, Seoul & nearby Gyeonggi cities",
-        "og_desc": "Transit and driving routes and travel times from Songdo, Cheongna, Nonhyeon, Seoul (Gangnam, Jamsil, Yeouido, Seoul Station, Hongdae, Sindorim, Guro, Gimpo Airport) and Gyeonggi cities (Bucheon, Siheung, Ansan, Gwangmyeong, Gimpo, Paju, Uijeongbu, Goyang, Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin and more) to Zero Clinic Incheon in Guwol-dong. Exit 2 of Incheon Bus Terminal Stn, Exits 5·6 of Arts Center Stn, free underground parking.",
+        "title": "Getting to Zero Clinic Incheon from Incheon, Seoul and Gyeonggi",
+        "desc": "How to reach Zero Clinic Incheon from Songdo, Cheongna, Nonhyeon-dong, Seoul and Gyeonggi by metro, bus or car; parking and travel times. Tel +82-32-435-3337.",
+        "og_title": "Getting to Zero Clinic Incheon from Incheon, Seoul and Gyeonggi",
+        "og_desc": "How to reach Zero Clinic Incheon from Songdo, Cheongna, Nonhyeon-dong, Seoul and Gyeonggi by metro, bus or car; parking and travel times. Tel +82-32-435-3337.",
         "eyebrow": "Incheon · Seoul · Nearby Gyeonggi cities",
         "h1": "Getting to our Guwol-dong clinic from across Incheon, Seoul and nearby Gyeonggi cities<br>Incheon Bus Terminal Stn Exit 2 · Arts Center Stn Exits 5·6 · free underground parking",
         "lead": "Zero Clinic Incheon (제로의원 인천점) is within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, with free underground parking in the building. Patients travel to it from Songdo, Cheongna and Nonhyeon-dong, from across Incheon (Guwol, Ganseok, Mansu and Seochang in Namdong-gu; Dongchun and Ongnyeon in Yeonsu-gu; Bupyeong; Gyeyang; Juan in Michuhol-gu; Geomdan in Seo-gu), from across Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk and Mok-dong), and from nearby Gyeonggi cities — Siheung (Jeongwang, Baegot, Eungye), Ansan (Jungang, Gojan), Bucheon (Jung-dong, Sang-dong, Bucheon Station, Sosa), Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station, Gwangmyeong Sageori), Gimpo, Paju (Unjeong, Geumchon), Uijeongbu, Goyang (Ilsan, Daegok), Namyangju (Byeollae), Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyo), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji, Giheung), Hanam (Misa), Gwangju, Osan and Pyeongtaek. Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
@@ -1429,6 +1429,7 @@ def build_page(lang, slug, page):
         "name": common["clinic_ld"]["name"],
         "legalName": common["clinic_ld"]["legalName"],
         "alternateName": common["clinic_ld"]["alternateName"],
+        "medicalSpecialty": ["DietNutrition", "Dermatology"],
         "description": common["clinic_ld"]["description"],
         "url": hub,
         "inLanguage": html_lang,
@@ -1663,7 +1664,7 @@ def build_guides_index(lang):
     titles = {
         "ko": {
             "title": "조건별 내원 가이드 | 제로의원 인천점 — 여의사·진료시간·통원 안내",
-            "desc": "제로의원 인천점(인천 구월동)의 조건별 내원 가이드 3종입니다. 여의사 대표원장 황희재 직접 진료, 수요일 정상 진료·평일 20시·토요일 점심시간 없이 진료, 인천 전 권역과 서울 전역·수도권 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·안양·군포·의왕·과천·수원·화성·성남·용인 등)에서의 통원 안내를 정리했습니다.",
+            "desc": "제로의원 인천점(인천 구월동)의 조건별 내원 가이드 3종. 여의사 대표원장 황희재 직접 진료, 수요일 정상 진료·평일 20시·토요일 점심시간 없는 진료시간, 인천 전 권역과 서울·수도권 인접 도시에서 오는 길을 안내합니다.",
             "eyebrow": "조건별 내원 가이드",
             "h1": "상황별로 바로 찾는 제로의원 인천점 내원 가이드",
             "lead": "여의사 진료, 수요일·야간·토요일 진료시간, 송도·청라·논현동과 인천 전 권역·수도권 인접 지역에서 오는 길을 각각 한 페이지로 정리했습니다.",
@@ -1679,8 +1680,8 @@ def build_guides_index(lang):
             "channels": "공식 홈페이지: <a href='https://www.zeroclinic0.com/' target='_blank' rel='noopener'>www.zeroclinic0.com</a> · 공식 진료 안내: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · 국문·영문 안내: <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>",
         },
         "en": {
-            "title": "Situation Guides | Zero Clinic Incheon — Female Doctor, Hours & Getting Here",
-            "desc": "Three situation guides for Zero Clinic Incheon in Guwol-dong, Incheon: female medical director Dr. Hwang Hee-jae, Wednesday/evening/Saturday hours, and getting here from across Incheon, Seoul and nearby Gyeonggi cities (Bucheon, Siheung, Ansan, Gwangmyeong, Gimpo, Paju, Uijeongbu, Goyang, Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin and more).",
+            "title": "Situation Guides | Zero Clinic Incheon — Female Doctor and Hours",
+            "desc": "Three guides for Zero Clinic Incheon: female director Dr. Hwang Hee-jae, Wednesday and evening hours, and getting here from Incheon, Seoul and Gyeonggi.",
             "eyebrow": "Situation guides",
             "h1": "Zero Clinic Incheon guides by situation",
             "lead": "Three pages covering the female doctor, opening hours (Wednesdays, evenings, Saturdays) and getting here from Songdo, Cheongna, Nonhyeon-dong, across Incheon and nearby Gyeonggi cities.",
@@ -1703,6 +1704,42 @@ def build_guides_index(lang):
     alt_href = titles["other_url"]
     alt_hreflang = HREFLANG[alt_lang]
     alt_attr = f" hreflang=\"{alt_hreflang}\" lang=\"{COMMON[alt_lang]['html_lang']}\""
+    items_ld = [
+        {
+            "@type": "ListItem",
+            "position": i,
+            "url": BASE + PREFIX[lang] + href,
+            "name": t,
+        }
+        for i, (href, t, d) in enumerate(titles["items"], 1)
+    ]
+    collection_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": url + "#collection",
+        "url": url,
+        "name": titles["title"],
+        "description": titles["desc"],
+        "inLanguage": html_lang,
+        "dateModified": LASTMOD,
+        "isPartOf": {"@type": "WebSite", "url": BASE, "name": common["hub_name"]},
+        "about": {"@id": hub + "#clinic"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(items_ld),
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "itemListElement": items_ld,
+        },
+    }
+    guides_crumb_name = "조건별 내원 가이드" if lang == "ko" else "Situation guides"
+    guides_breadcrumb_ld = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": common["hub_name"], "item": hub},
+            {"@type": "ListItem", "position": 2, "name": guides_crumb_name, "item": url},
+        ],
+    }
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
@@ -1722,7 +1759,12 @@ def build_guides_index(lang):
 <meta property="og:description" content="{titles['desc']}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{common['og_locale']}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{titles['title']}">
+<meta name="twitter:description" content="{titles['desc']}">
 {css}
+{jsonld(collection_ld)}
+{jsonld(guides_breadcrumb_ld)}
 </head>
 <body>
 

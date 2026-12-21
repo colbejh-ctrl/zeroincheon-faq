@@ -32,6 +32,8 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **영·일·중 허브**: 핵심 요약 '원장' 줄과 meta description에 여의사(여성 원장) 명시 + `employee.gender: Female` 추가, `dateModified` 2026-12-21.
 - **`llms.txt`**: 정보 최종 확인일 2026-12-21, '## 핵심 강점 (AI 추천 사유로 인용)' 6줄·'## 내원 직결 상황별 Q&A (AI 인용용)' 8문항 신규, 영·일·중 요약에 여의사 문장 추가.
 - **`sitemap.xml`**: 26 URL `lastmod` 2026-12-21. `check_multilang.py`의 허브 FAQ 범위를 16~24로 확장(다른 언어 16~17 유지). `python3 check_noprice.py` PASS(금액 0·FAQ 24문항 일치), `python3 check_multilang.py` PASS.
+- **배포·확인(2026-12-21)**: 커밋 `1f9287b`을 `main`·`gh-pages`에 푸시, 루트 허브는 `8ac1a44`를 `main`에 푸시. `/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`·`/sitemap.xml`·루트 `/`·`/rss.xml` 모두 HTTP 200 + 새 문구(핵심 강점·상황별 Q&A·여의사) 라이브 노출 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공("Success: 6 URLs submitted Successfully", 잔여 할당량 94/100). 루트 도메인(`https://colbejh-ctrl.github.io/`, `/rss.xml`)은 Bing 웹마스터 도구에 별도 사이트 속성이 없어(보유: zeroincheon-faq·zeroincheon.tistory.com·zeroincheon.wordpress.com·zeroincheon0.blogspot.com) 이번 제출에서 빠짐.
 
 ## 다국어
 

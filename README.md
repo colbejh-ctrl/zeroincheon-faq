@@ -48,6 +48,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 모든 가이드 페이지에 `MedicalClinic`·`FAQPage`·`BreadcrumbList`·`WebPage` JSON-LD, 한국어·English `hreflang`·언어 전환 링크, 화면과 100% 일치하는 FAQ가 들어 있다. 금액 0건, 금지 표현 8종 0건.
 - `sitemap.xml` 34 URL(기존 26 + 가이드 목록 2 + 가이드 6), `llms.txt`에 가이드 6 URL·통원 지역 키워드 추가, 허브 `index.html`·`en/index.html`에 "조건별 내원 가이드" 섹션 추가, 루트 허브(`projects/github-pages-root/index.html`)와 `rss.xml`에도 가이드 링크·항목 6건 추가.
 - `check_multilang.py` 4c 섹션을 추가해 가이드 6페이지·가이드 목록 2페이지의 canonical·hreflang·언어 전환·FAQ 일치·JSON-LD 블록·sitemap·llms.txt와 통원 가이드의 필수 지명 33개 반영을 검사한다. `python3 check_noprice.py` PASS, `python3 check_multilang.py` PASS.
+- **배포·확인(2026-12-21)**: 커밋 `33ae030`을 `main`·`gh-pages`에 푸시, 루트 허브·RSS는 `4fa181b`를 푸시. 가이드 목록 2 + 가이드 6 + 허브·sitemap·llms.txt·루트 `/`·`/rss.xml` 모두 HTTP 200을 확인했고, 통원 통합 가이드 라이브 본문에 철산(25)·하안(21)·소하(21)·광명역(21) 등 지명이 노출되는 것을 확인했다.
+- **Bing Webmaster Tools(2026-12-21)**: URL Submission으로 가이드 8개 URL(가이드 목록 ko/en + 가이드 6) 제출 성공("Success: 8 URLs submitted Succesfully", 잔여 86). `sitemap.xml` 재제출 성공(Processing).
+- **Google Search Console(2026-12-21)**: 속성 화면은 정상이나 URL 검사 > 색인 생성 요청이 "일일 할당량을 초과"로 막혀 있다(내일 재시도 필요).
+- **네이버 서치어드바이저(2026-12-21)**: `searchadvisor.naver.com` 로그인 시도 시 `nid.naver.com` 캡차("영수증에서 구매한 물건은 몇 개")에서 막혀 사이트 목록 확인·워드프레스 RSS 제출을 하지 못했다. 로그인 페이지를 열어 두고 지훈 님 직접 로그인(핸드오버)을 기다리는 상태이며, 자세한 내용은 해당 핸드오프 보고에 남겼다.
 
 ## 다국어
 

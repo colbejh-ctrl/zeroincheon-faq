@@ -25,7 +25,19 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `build_treatments.py` | 시술별 상세 16페이지를 `treatments_content/`의 내용 데이터로부터 재생성하는 스크립트(허브 CSS·언어별 문구를 그대로 사용). 문구 수정 후 `python3 build_treatments.py` → `python3 check_multilang.py` |
 | `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`·`ar.py`) |
 | `build_guides.py` | 조건별 랜딩 가이드 6페이지(한·영) + 가이드 목록 2페이지를 생성하는 스크립트. 문구 수정 후 `python3 build_guides.py` → `python3 check_multilang.py` |
-| `guides/` · `en/guides/` | 조건별 내원 가이드(한국어·English): `female-doctor`(여의사 대표원장 직접 진료), `hours-wednesday-night`(수요일·평일 20시·토요일 점심시간 없이), `songdo-cheongna-nonhyeon`(인천 전 권역·수도권 인접 지역 통원) + 가이드 목록 `index.html` |
+| `guides/` · `en/guides/` | 조건별 내원 가이드(한국어·English): `female-doctor`(여의사 대표원장 직접 진료), `hours-wednesday-night`(수요일·평일 20시·토요일 점심시간 없이), `songdo-cheongna-nonhyeon`(인천 전 권역·서울 전역·수도권 인접 도시 통원) + 가이드 목록 `index.html` |
+
+## 2026-12-21 서울 전역·김포·파주·의정부·경기 인접 도시 통원 가이드 확장
+
+지훈 님 지시("서울 전역·김포·파주·의정부 오시는 길 추가" → "인천 인근 도시 전부 다 정리해줘")로 통원 가이드와 허브 5개국어·`llms.txt`의 오시는 길 안내를 수도권 전역으로 확장했다.
+
+- **통원 가이드(`guides/songdo-cheongna-nonhyeon/` · 영문판)**: 기존 인천 전 권역 + 시흥·안산·부천·광명·김포에 이어 새 섹션 3개를 추가했다. ① **서울 전역**(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 목동, 왕십리, 건대, 노원), ② **경기 북부**(파주 운정중앙·금촌, 고양 대곡·일산, 의정부, 남양주 별내), ③ **경기 남부·동부**(안양·범계, 군포 산본, 의왕, 과천, 수원·광교중앙, 화성 동탄, 성남 판교·야탑·모란, 용인 수지구청·기흥, 하남 미사, 경기광주, 오산, 평택). 각 지역 대중교통 동선·소요 시간(2026-12-22 11:00 도착 기준 Google Maps 조회) + 자가용 소요 시간(같은 시각 기준 TMAP)을 표와 정리 문단으로 담았다. 예: 강남역 약 77분, 잠실역 1801번 광역버스 약 76분, 여의도역 약 67분, 서울역 약 69분, 홍대입구역 약 66분, 김포공항역 약 49분, 김포 구래역 약 81분, 파주 운정중앙역 약 87분, 의정부역 약 124분, 고양 대곡역 약 65분, 안양역 약 69분, 범계역 8839번 약 41분, 수원역 약 78분, 판교역 약 103분, 용인 기흥역 약 101분.
+- **허브 5개국어 `#location`**: `/`·`/en/`·`/ja/`·`/zh/`·`/ar/` 오시는 길 섹션에 "서울·수도권에서 오시는 길" 카드 추가(서울 주요 거점 + 김포·파주·의정부·고양·안양·수원·성남·용인 등 경기 인접 도시, 대표 소요 시간, 상세 가이드 링크). 허브의 조건별 가이드 링크 문구도 "인천 전 권역·서울 전역·수도권 인접 도시"로 갱신.
+- **`llms.txt`**: `## 오시는 길`에 서울 전역·경기도 인접 도시별 동선과 소요 시간을 추가하고, 검색 키워드·통원 가이드 설명·통원 지역 키워드에 서울·경기 인접 도시를 반영.
+- **검증**: `check_multilang.py`의 필수 지명 목록을 79개(한·영)로 확장, `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·허브 5·시술 20·가이드 6페이지 hreflang/canonical OK·FAQ 100% 일치·지명 79개 반영·sitemap/llms 반영). 가이드 FAQ는 12문항(허용 상한)으로 유지.
+- **배포·확인(2026-12-21)**: 커밋 `85d645e`를 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`. 수정 14개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`·`/guides/`·`/en/guides/`·가이드 6페이지) 전부 HTTP 200 + 라이브 HTML에서 서울 전역·경기 북부·경기 남부 섹션과 5개국어 허브 카드 반영 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정된 14개 URL 제출 성공(“Success: 14 URLs submitted Succesfully”, Today at 17:02, 잔여 할당량 50/100·오늘 제출 50). 스크린샷 `downloads/bing_zeroincheon_faq_seoul_gyeonggi_submitted_20261221.png`.
+- **향후 발행 규칙 반영**: `projects/tistory-migration/공통_정보블록.html`(통원 권역 줄 추가), `projects/tistory-migration/notes.md`(통원 접근성 권역 표기 규칙), `scheduled-actions/📝-티스토리-인천점-글-순차-이관/action.md`, `scheduled-actions/📘-워드프레스-심층-가이드-발행/action.md`·`notes.md`에 서울 전역·경기도 인접 도시 권역을 추가.
 
 ## 2026-12-21 시술 비교표 '대표 구성' 열 일괄 삭제
 

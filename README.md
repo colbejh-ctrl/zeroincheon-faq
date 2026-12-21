@@ -15,6 +15,8 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **`llms.txt`**: 상단 요약·한국어 검색 키워드·`함께 검색되는 이름`·`진료시간`(여의사 진료 요일)·`핵심 강점`·`자주 묻는 질문`(여의사 진료 요일)·`내원 직결 상황별 Q&A` 2문항에 같은 문구와 키워드를 반영.
 - **검증**: `check_multilang.py`의 허브 FAQ 허용 범위를 16~25로 확장. `python3 check_noprice.py` PASS(금액 0건·FAQ 25문항 100% 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 100% 일치·sitemap/llms 반영).
 - **키워드 등장(전 → 후)**: `index.html` `인천다이어트병원` 0→15, `여의사다이어트병원` 0→17, `인천 여의사 다이어트병원` 0→12, `여의사` 16→55 / `llms.txt` `인천다이어트병원` 0→5, `여의사다이어트병원` 0→5, `인천 여의사 다이어트병원` 0→6, `여의사` 0→36.
+- **배포·확인(2026-12-21)**: 커밋 `1859c4c`를 `main`·`gh-pages`에 푸시(GitHub Pages 빌드 `built`, 08:20 UTC). `/`·`/llms.txt` 둘 다 HTTP 200 + 라이브 본문에서 `인천다이어트병원`(15/5)·`여의사다이어트병원`(17/5)·`인천 여의사 다이어트병원`(12/6)·`여의사 진료 요일`(4/4) 노출, 새 `<title>` 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정된 2개 URL(`/`·`/llms.txt`) 제출 성공("Success: 2 URLs submitted Succesfully", Today at 17:20, 잔여 할당량 48/100·오늘 제출 52). 스크린샷 `downloads/bing_zeroincheon_faq_dietclinic_keywords_submitted_20261221.png`.
 
 ## 파일
 

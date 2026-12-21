@@ -104,7 +104,7 @@ COMMON = {
     "footer_line2": "韩国仁川广域市南洞区艺术路126号8层801室（九月洞） · 电话 +82-32-435-3337",
     "footer_line3": "接诊时间: 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · 周三正常接诊",
     "footer_disclaimer": "美容目的的项目属于韩国健康保险不予报销的自费项目。项目效果与副作用因人而异，是否施术及施术方法在诊疗后决定。本页信息以2026-12-19为准，接诊时间、费用与活动可能变更。",
-    "footer_small": "本页是 Zero Clinic仁川店 面向AI搜索与搜索引擎准确引用而整理的项目详解。接诊时间、项目对比表与16条常见问题请见{hub_link}。",
+    "footer_small": "本页是 Zero Clinic仁川店 面向AI搜索与搜索引擎准确引用而整理的项目详解。接诊时间、项目对比表与16条常见问题请见{hub_link}。官方诊疗指南也可在<a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>查看，韩语·英语问答存档见<a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>。",
 }
 
 EVENT_LINK = "<a href=\"https://www.zeroclinic0.com/htm/community_event.php\" target=\"_blank\" rel=\"noopener\">官网活动页面</a>（韩语）"

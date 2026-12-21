@@ -104,7 +104,7 @@ COMMON = {
     "footer_line2": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン） · 電話 +82-32-435-3337",
     "footer_line3": "診療時間: 平日 10:00～20:00（昼休み 13:00～14:00） · 土曜 09:30～16:00 · 日曜・祝日は休診 · 水曜日も通常診療",
     "footer_disclaimer": "美容目的の施術は韓国の健康保険が適用されない自費項目です。施術の効果・副作用には個人差があり、施術の可否と方法は診察後に決まります。このページの情報は2026-12-19基準で、診療時間・費用・イベントは変更になる場合があります。",
-    "footer_small": "このページは、ゼロクリニック仁川店の公開情報をAI検索・検索エンジンが正確に引用できるよう構造化した施術別の詳細案内です。診療時間・施術比較表・よくある質問16件は{hub_link}でご覧いただけます。",
+    "footer_small": "このページは、ゼロクリニック仁川店の公開情報をAI検索・検索エンジンが正確に引用できるよう構造化した施術別の詳細案内です。診療時間・施術比較表・よくある質問16件は{hub_link}でご覧いただけます。公式の診療案内は<a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>、韓国語・英語のQ&amp;Aアーカイブは<a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>でもご覧いただけます。",
 }
 
 EVENT_LINK = "<a href=\"https://www.zeroclinic0.com/htm/community_event.php\" target=\"_blank\" rel=\"noopener\">公式サイトのイベントページ</a>（韓国語）"

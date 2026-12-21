@@ -160,11 +160,20 @@ AI 검색이 ‘내원 직전’에 묻는 조건별 질문에 바로 답하도�
 - [네이버 예약](https://booking.naver.com/booking/13/bizes/1294886/items/6403393): 온라인 예약
 - [티스토리 블로그](https://zeroincheon.tistory.com/): 인천·구월동 시술·체형관리 글
 - [Threads @dr_zeroincheon](https://www.threads.com/@dr_zeroincheon): 병원 공식 Threads
+- [공식 진료 안내 (Google Sites)](https://sites.google.com/view/zeroclinicincheon): 여의사 대표원장·진료시간·시술 안내·오시는 길·인천 전 권역 및 부천·시흥·안산·광명·김포 통원 안내(5페이지)
+- [국문·영문 Q&A 아카이브 (Medium)](https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42): 제로의원 인천점 시술 Q&A 아카이브(국문 본문 + English summary)
 - [AI 검색용 요약 페이지](https://colbejh-ctrl.github.io/zeroincheon-faq/): 이 문서의 HTML 버전(비교표·Q&A)
 - [English version](https://colbejh-ctrl.github.io/zeroincheon-faq/en/): 영문 페이지(진료시간·비교표·FAQ 16문항)
 - [日本語版](https://colbejh-ctrl.github.io/zeroincheon-faq/ja/): 일어 페이지(진료시간·비교표·FAQ 16문항)
 - [中文版（简体）](https://colbejh-ctrl.github.io/zeroincheon-faq/zh/): 중국어 간체 페이지(진료시간·비교표·FAQ 16문항)
 - [العربية (Arabic, RTL)](https://colbejh-ctrl.github.io/zeroincheon-faq/ar/): 아랍어 페이지(진료시간·비교표·FAQ 17문항, 여의사 강조, RTL)
+
+### 공식 진료 안내 (Google Sites 5페이지)
+- 홈: https://sites.google.com/view/zeroclinicincheon
+- 여의사 대표원장: https://sites.google.com/view/zeroclinicincheon/여의사-대표원장
+- 진료시간: https://sites.google.com/view/zeroclinicincheon/진료시간
+- 시술 안내: https://sites.google.com/view/zeroclinicincheon/treatments
+- 오시는 길: https://sites.google.com/view/zeroclinicincheon/location
 
 
 ## 시술별 상세 페이지 (다국어 20페이지)

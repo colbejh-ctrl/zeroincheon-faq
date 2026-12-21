@@ -27,6 +27,16 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `build_guides.py` | 조건별 랜딩 가이드 6페이지(한·영) + 가이드 목록 2페이지를 생성하는 스크립트. 문구 수정 후 `python3 build_guides.py` → `python3 check_multilang.py` |
 | `guides/` · `en/guides/` | 조건별 내원 가이드(한국어·English): `female-doctor`(여의사 대표원장 직접 진료), `hours-wednesday-night`(수요일·평일 20시·토요일 점심시간 없이), `songdo-cheongna-nonhyeon`(인천 전 권역·수도권 인접 지역 통원) + 가이드 목록 `index.html` |
 
+## 2026-12-21 Google Sites·Medium 백링크 연결
+
+신규 공식 창구 2곳을 기존 GitHub Pages의 모든 페이지와 연결해 검색·AI 크롤러 발견 경로를 열었다(지훈 님 지시 “워드프레스 말고 다른 창구도 이용하자” → 백링크 연결).
+
+- **Google Sites 공식 진료 안내**: https://sites.google.com/view/zeroclinicincheon (5페이지 — 홈·여의사 대표원장·진료시간·시술 안내 `treatments`·오시는 길 `location`). 여의사 대표원장·진료시간·시술·오시는 길·인천 전 권역(송도·청라·논현·부평·연수·계양·주안)·부천·시흥·안산·광명·김포 통원 안내.
+- **Medium 국문·영문 Q&A 아카이브**: https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42 (국문 본문 + English summary).
+- **반영 위치**: 허브 5페이지(ko·en·ja·zh·ar) 08/09 섹션 `공식 링크`·푸터 설명·JSON-LD `sameAs` / 시술별 상세 20페이지·조건별 가이드 6페이지·가이드 목록 2페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / `llms.txt` `## 공식 링크`와 Google Sites 5페이지 목록 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천점 채널` 칩.
+- **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 일치·sitemap/llms 반영). 금지 표현 8종·가격 표기 0건.
+- **배포·제출**: (아래 푸시·Bing 제출 결과로 갱신)
+
 ## 2026-12-21 피클·AI 내원 직결 GEO 보강
 
 - 지훈 님 지시("엉 최대한 강화해줘. 피클이 미래다.")로 2026-12-21 진행. 질문 20선 원본은 `projects/zeroincheon-geo/pickle-intent-topics.md`, 워드프레스 다음 주제 큐는 `scheduled-actions/📘-워드프레스-심층-가이드-발행/notes.md`에 반영.

@@ -125,7 +125,7 @@ COMMON = {
         "btn_hub": "시술 Q&amp;A 허브",
         "updated": "정보 기준일 2026-12-21 · 진료시간과 소요 시간은 변경될 수 있으니 방문 전 전화 확인을 권합니다.",
         "hub_name": "제로의원 인천점 시술 Q&amp;A",
-        "footer_small": "이 페이지는 제로의원 인천점의 공개 정보를 AI 검색과 검색엔진이 정확히 인용할 수 있도록 구조화한 조건별 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천점 시술 Q&amp;A 허브</a>에서 볼 수 있습니다.",
+        "footer_small": "이 페이지는 제로의원 인천점의 공개 정보를 AI 검색과 검색엔진이 정확히 인용할 수 있도록 구조화한 조건별 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천점 시술 Q&amp;A 허브</a>에서 볼 수 있습니다. 공식 진료 안내는 <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, 국문·영문 Q&amp;A 아카이브는 <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>에서도 볼 수 있습니다.",
         "footer_info": [
             "<strong>제로의원 인천점</strong> · 대표원장 황희재 · 사업자등록번호 402-37-67799",
             "한국 인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
@@ -189,7 +189,7 @@ COMMON = {
         "btn_hub": "Treatment Q&amp;A hub",
         "updated": "Information as of 2026-12-21. Hours and travel times can change — please call before visiting.",
         "hub_name": "Zero Clinic Incheon Treatment Q&amp;A",
-        "footer_small": "This page is a situation guide built from Zero Clinic Incheon's public information so that AI search and search engines can cite it accurately. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>.",
+        "footer_small": "This page is a situation guide built from Zero Clinic Incheon's public information so that AI search and search engines can cite it accurately. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English Q&amp;A archive is on <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>.",
         "footer_info": [
             "<strong>Zero Clinic Incheon</strong> · Director Hwang Hee-jae · Business registration No. 402-37-67799",
             "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong) · Tel +82-32-435-3337",
@@ -1152,6 +1152,8 @@ def build_page(lang, slug, page):
             "https://booking.naver.com/booking/13/bizes/1294886/items/6403393",
             "https://zeroincheon.tistory.com/",
             "https://www.threads.com/@dr_zeroincheon",
+            "https://sites.google.com/view/zeroclinicincheon",
+            "https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42",
         ],
     }
     faq_ld = {
@@ -1366,6 +1368,7 @@ def build_guides_index(lang):
             "other": "English guides",
             "other_url": guide_hub_url("en"),
             "footer": "정보 기준일 2026-12-21 · 인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
+            "channels": "공식 진료 안내: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · 국문·영문 Q&amp;A 아카이브: <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>",
         },
         "en": {
             "title": "Situation Guides | Zero Clinic Incheon — Female Doctor, Hours & Getting Here",
@@ -1382,6 +1385,7 @@ def build_guides_index(lang):
             "other": "한국어 가이드",
             "other_url": guide_hub_url("ko"),
             "footer": "Information as of 2026-12-21 · 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon · Tel +82-32-435-3337",
+            "channels": "Official care guide: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · Korean–English Q&amp;A archive: <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>",
         },
     }[lang]
     cards = "\n".join(
@@ -1434,6 +1438,7 @@ def build_guides_index(lang):
 {cards}
     </div>
     <p class="updated">{titles['footer']}</p>
+    <p class="small">{titles['channels']}</p>
     <p class="small"><a href="{alt_href}"{alt_attr}>{titles['other']}</a></p>
   </section>
 </main>

@@ -104,7 +104,7 @@ COMMON = {
     "footer_line2": "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Guwoldong) · Phone +82-32-435-3337",
     "footer_line3": "Hours: weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 · closed Sundays and public holidays · open on Wednesdays",
     "footer_disclaimer": "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. The effects and side effects of treatment differ from person to person, and whether and how to treat is decided after a consultation. The information on this page is as of 2026-12-19; opening hours, fees and events can change.",
-    "footer_small": "This page is a treatment detail page of Zero Clinic Incheon, structured so that AI search and search engines can cite it accurately. Opening hours, the treatment comparison table and the 16 FAQs are on the {hub_link}.",
+    "footer_small": "This page is a treatment detail page of Zero Clinic Incheon, structured so that AI search and search engines can cite it accurately. Opening hours, the treatment comparison table and the 16 FAQs are on the {hub_link}. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English Q&amp;A archive is on <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>.",
 }
 
 EVENT_LINK = "<a href=\"https://www.zeroclinic0.com/htm/community_event.php\" target=\"_blank\" rel=\"noopener\">events page of the official website</a> (Korean)"

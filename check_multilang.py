@@ -44,6 +44,36 @@ TREATMENTS = [
     for lang, html_lang, prefix in LANGS
 ]
 
+GUIDE_SLUGS = ["female-doctor", "hours-wednesday-night", "songdo-cheongna-nonhyeon"]
+GUIDE_LANGS = [("ko", "ko", ""), ("en", "en", "en/")]
+
+
+def guide_url(slug, prefix):
+    return BASE + prefix + "guides/" + slug + "/"
+
+
+GUIDES = [
+    (slug, lang, html_lang, ROOT / prefix / "guides" / slug / "index.html", guide_url(slug, prefix))
+    for slug in GUIDE_SLUGS
+    for lang, html_lang, prefix in GUIDE_LANGS
+]
+GUIDE_HUBS = [
+    ("ko", ROOT / "guides" / "index.html", BASE + "guides/"),
+    ("en", ROOT / "en" / "guides" / "index.html", BASE + "en/guides/"),
+]
+
+# 통원 가이드(3번째 페이지)에 반드시 들어가야 하는 지명 (임지훈 님 지시: 인천 전 권역 + 시외 인접 지역 + 부천 + 광명)
+COMMUTE_REQUIRED_KO = [
+    "구월", "간석", "만수", "서창", "송도", "동춘", "옥련", "부평", "계양", "주안", "청라", "검단", "논현",
+    "시흥", "정왕", "배곧", "은계", "안산", "중앙", "고잔", "부천", "중동", "상동", "소사",
+    "광명", "철산", "하안", "소하", "광명역", "김포", "인천터미널역", "예술회관역", "지하 주차장(무료)",
+]
+COMMUTE_REQUIRED_EN = [
+    "Guwol", "Ganseok", "Mansu", "Seochang", "Songdo", "Dongchun", "Ongnyeon", "Bupyeong", "Gyeyang", "Juan", "Cheongna", "Geomdan", "Nonhyeon",
+    "Siheung", "Jeongwang", "Baegot", "Eungye", "Ansan", "Jungang", "Gojan", "Bucheon", "Jung-dong", "Sang-dong", "Sosa",
+    "Gwangmyeong", "Cheolsan", "Haan", "Soha", "Gwangmyeong Station", "Gimpo", "Incheon Bus Terminal", "Arts Center", "underground parking",
+]
+
 # 금액으로 읽힐 수 있는 패턴 (언어 공통)
 AMOUNT_PATTERNS = [
     ("원/만원/천원", re.compile(r"\d[\d,]*(?:\.\d+)?\s*(?:만\s*원|만원|천\s*원|천원|원)")),
@@ -205,6 +235,18 @@ def main():
         visible, ld_text = page_texts(path.read_text(encoding="utf-8"))
         scan_amounts(visible, f"{slug}/{lang} 화면", amount_hits)
         scan_amounts(ld_text, f"{slug}/{lang} JSON-LD", amount_hits)
+    for key, path, url in GUIDE_HUBS:
+        if path.exists():
+            visible, ld_text = page_texts(path.read_text(encoding="utf-8"))
+            scan_amounts(visible, f"guides/{key} 화면", amount_hits)
+            scan_amounts(ld_text, f"guides/{key} JSON-LD", amount_hits)
+    for slug, lang, html_lang, path, url in GUIDES:
+        if not path.exists():
+            fail(f"가이드 페이지 없음: {path}")
+            continue
+        visible, ld_text = page_texts(path.read_text(encoding="utf-8"))
+        scan_amounts(visible, f"guides/{slug}/{lang} 화면", amount_hits)
+        scan_amounts(ld_text, f"guides/{slug}/{lang} JSON-LD", amount_hits)
     for label, name, line, tok, snippet in amount_hits:
         print(f"  - {label} [{name}] line {line}: '{tok}' … {snippet}")
     print(f"  총 {len(amount_hits)}건")
@@ -214,7 +256,9 @@ def main():
     print("\n=== 1b) 한국어 '가격·금액' 단어 스캔 (허브·시술 페이지·llms.txt) ===")
     word_hits = []
     for name, path in [("llms.txt", ROOT / "llms.txt")] + [(f"{k}/index.html", p) for k, p, _, _ in PAGES] + \
-            [(f"{lang}/treatments/{slug}/index.html", p) for slug, lang, _, p, _ in TREATMENTS]:
+            [(f"{lang}/treatments/{slug}/index.html", p) for slug, lang, _, p, _ in TREATMENTS] + \
+            [(f"guides/{k}/index.html", p) for k, p, _ in GUIDE_HUBS] + \
+            [(f"guides/{slug}/{lang}/index.html", p) for slug, lang, _, p, _ in GUIDES]:
         visible, ld_text = page_texts(path.read_text(encoding="utf-8"))
         for label, text in ((f"{name} 화면", visible), (f"{name} JSON-LD", ld_text)):
             if not name.startswith(("ko", "llms")):
@@ -231,6 +275,8 @@ def main():
     forbidden_hits = []
     files = [("llms.txt", ROOT / "llms.txt")] + [(f"{k}/index.html", p) for k, p, _, _ in PAGES]
     files += [(f"{lang}/treatments/{slug}/index.html", p) for slug, lang, _, p, _ in TREATMENTS if p.exists()]
+    files += [(f"guides/{k}/index.html", p) for k, p, _ in GUIDE_HUBS if p.exists()]
+    files += [(f"guides/{slug}/{lang}/index.html", p) for slug, lang, _, p, _ in GUIDES if p.exists()]
     for name, path in files:
         text = path.read_text(encoding="utf-8")
         for fname, pat in FORBIDDEN:
@@ -317,6 +363,75 @@ def main():
             if other != slug and treatment_url(other, hub_prefix) not in html:
                 fail(f"{key}: 다른 시술 링크 누락 ({other})")
 
+    print("\n=== 4c) 조건별 가이드 6페이지 + 가이드 목록 2페이지 ===")
+    for lang, path, url in GUIDE_HUBS:
+        if not path.exists():
+            fail(f"가이드 목록 없음: {path}")
+            continue
+        html = path.read_text(encoding="utf-8")
+        m = re.search(r"<html[^>]*\blang=\"([^\"]+)\"", html)
+        if not m or m.group(1) != lang:
+            fail(f"guides/{lang}: html lang 불일치 ({m.group(1) if m else '없음'} != {lang})")
+        can = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+        if not can or can.group(1) != url:
+            fail(f"guides/{lang}: canonical 불일치 ({can.group(1) if can else '없음'})")
+        for l2, _, prefix in GUIDE_LANGS:
+            expect = BASE + prefix + "guides/"
+            got = re.findall(r'<link rel="alternate" hreflang="' + re.escape(GUIDE_LANGS[0 if l2 == "ko" else 1][0]) + r'" href="([^"]+)"', html)
+            if len(got) != 1 or got[0] != expect:
+                fail(f"guides/{lang}: hreflang {l2} 불일치 ({got})")
+        for slug in GUIDE_SLUGS:
+            if f'{BASE}guides/{slug}/' not in html and (lang == "ko"):
+                fail(f"guides/{lang}: 가이드 링크 누락 ({slug})")
+            if lang == "en" and f'{BASE}en/guides/{slug}/' not in html:
+                fail(f"guides/{lang}: 가이드 링크 누락 ({slug})")
+        print(f"  guides/{lang}: 허브 확인")
+
+    for slug, lang, html_lang, path, url in GUIDES:
+        if not path.exists():
+            fail(f"가이드 페이지 없음: {path}")
+            continue
+        key = f"guides/{slug}/{lang}"
+        html = path.read_text(encoding="utf-8")
+        m = re.search(r"<html[^>]*\blang=\"([^\"]+)\"", html)
+        if not m or m.group(1) != html_lang:
+            fail(f"{key}: html lang 불일치 ({m.group(1) if m else '없음'} != {html_lang})")
+        can = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+        if not can or can.group(1) != url:
+            fail(f"{key}: canonical 불일치 ({can.group(1) if can else '없음'})")
+        for l2, hl, prefix in GUIDE_LANGS:
+            expect = guide_url(slug, prefix)
+            got = re.findall(r'<link rel="alternate" hreflang="' + re.escape(hl) + r'" href="([^"]+)"', html)
+            if len(got) != 1 or got[0] != expect:
+                fail(f"{key}: hreflang {hl} 불일치 ({got})")
+        got = re.findall(r'<link rel="alternate" hreflang="x-default" href="([^"]+)"', html)
+        if len(got) != 1 or got[0] != guide_url(slug, ""):
+            fail(f"{key}: hreflang x-default 불일치 ({got})")
+        switcher = re.findall(r'hreflang="(ko|en)"[^>]*>', html)
+        if len(switcher) < 6:
+            fail(f"{key}: 언어 전환 링크 부족 ({len(switcher)}개, 헤더 2 + 상단·하단 각 2 필요)")
+        types = check_faq(html, key, problems, fail, 4, 12)
+        for t in ("MedicalClinic", "FAQPage", "BreadcrumbList"):
+            if t not in types:
+                fail(f"{key}: {t} JSON-LD 누락")
+        hub_prefix = dict((l, p) for l, _, p in GUIDE_LANGS)[lang]
+        hub_href = BASE + hub_prefix
+        if f'href="{hub_href}"' not in html:
+            fail(f"{key}: 허브 상호 링크 누락 ({hub_href})")
+        guide_hub_href = BASE + hub_prefix + "guides/"
+        if f'href="{guide_hub_href}"' not in html:
+            fail(f"{key}: 가이드 목록 링크 누락 ({guide_hub_href})")
+        if slug == "songdo-cheongna-nonhyeon":
+            req = COMMUTE_REQUIRED_KO if lang == "ko" else COMMUTE_REQUIRED_EN
+            missing = [w for w in req if w not in html]
+            if missing:
+                fail(f"{key}: 통원 지역 지명 누락 {missing}")
+            else:
+                print(f"    → 지명 {len(req)}개 모두 반영")
+            if "areaServed" not in html:
+                fail(f"{key}: areaServed 누락")
+        print(f"  {key}: 확인")
+
     print("\n=== 5) sitemap.xml / llms.txt URL 반영 ===")
     try:
         root = ET.parse(ROOT / "sitemap.xml").getroot()
@@ -332,6 +447,21 @@ def main():
                 u = treatment_url(slug, prefix)
                 if u not in locs:
                     fail(f"sitemap 에 {u} 없음")
+        for slug in GUIDE_SLUGS:
+            for l2, hl, prefix in GUIDE_LANGS:
+                u = guide_url(slug, prefix)
+                if u not in locs:
+                    fail(f"sitemap 에 {u} 없음")
+            u0 = guide_url(slug, "")
+            url_el = [el for el in root.findall(ns + "url") if el.find(ns + "loc").text == u0]
+            if url_el:
+                links = {e.get("hreflang"): e.get("href") for e in url_el[0].findall(xns + "link")}
+                if links.get("ko") != guide_url(slug, "") or links.get("en") != guide_url(slug, "en/") or links.get("x-default") != guide_url(slug, ""):
+                    fail(f"sitemap {u0}: 가이드 hreflang 불일치 ({links})")
+        for l2, _, prefix in GUIDE_LANGS:
+            u = BASE + prefix + "guides/"
+            if u not in locs:
+                fail(f"sitemap 에 {u} 없음")
         # 시술 URL 의 hreflang 링크 확인
         for url_el in root.findall(ns + "url"):
             loc = url_el.find(ns + "loc").text
@@ -361,6 +491,20 @@ def main():
                 fail(f"llms.txt 에 {u} 없음")
     if "llms.txt" in llms and all(treatment_url(s, p) in llms for s in SLUGS for _, _, p in LANGS):
         print("  llms.txt 시술 20 URL OK")
+    for slug in GUIDE_SLUGS:
+        for l2, hl, prefix in GUIDE_LANGS:
+            u = guide_url(slug, prefix)
+            if u not in llms:
+                fail(f"llms.txt 에 {u} 없음")
+    for l2, _, prefix in GUIDE_LANGS:
+        u = BASE + prefix + "guides/"
+        if u not in llms:
+            fail(f"llms.txt 에 {u} 없음")
+    for w in ("철산", "하안", "소하", "광명역", "부천", "시흥", "안산", "김포"):
+        if w not in llms:
+            fail(f"llms.txt 에 통원 지역 '{w}' 없음")
+    if all(guide_url(s, p) in llms for s in GUIDE_SLUGS for _, _, p in GUIDE_LANGS):
+        print("  llms.txt 가이드 6 URL OK")
 
     print("\n=== 6) robots.txt 중국 크롤러 ===")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
@@ -374,7 +518,7 @@ def main():
     if problems:
         print(f"FAIL — 문제 {len(problems)}건")
         return 1
-    print("PASS — 금액 0건, 금지 표현 0건, 허브·시술 20페이지 hreflang·canonical OK, "
+    print("PASS — 금액 0건, 금지 표현 0건, 허브·시술 20·가이드 6페이지 hreflang·canonical OK, "
           "FAQ 문장 100% 일치, sitemap·llms.txt 반영")
     return 0
 

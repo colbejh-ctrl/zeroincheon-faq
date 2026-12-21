@@ -24,6 +24,8 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `check_multilang.py` | 허브 4페이지 + 시술별 상세 16페이지 전체 검사 (금액·금지 표현·hreflang·canonical·언어 전환·FAQ 일치·sitemap/llms) |
 | `build_treatments.py` | 시술별 상세 16페이지를 `treatments_content/`의 내용 데이터로부터 재생성하는 스크립트(허브 CSS·언어별 문구를 그대로 사용). 문구 수정 후 `python3 build_treatments.py` → `python3 check_multilang.py` |
 | `treatments_content/` | 시술별 상세 페이지의 언어별 내용 데이터(`ko.py`·`en.py`·`ja.py`·`zh.py`·`ar.py`) |
+| `build_guides.py` | 조건별 랜딩 가이드 6페이지(한·영) + 가이드 목록 2페이지를 생성하는 스크립트. 문구 수정 후 `python3 build_guides.py` → `python3 check_multilang.py` |
+| `guides/` · `en/guides/` | 조건별 내원 가이드(한국어·English): `female-doctor`(여의사 대표원장 직접 진료), `hours-wednesday-night`(수요일·평일 20시·토요일 점심시간 없이), `songdo-cheongna-nonhyeon`(인천 전 권역·수도권 인접 지역 통원) + 가이드 목록 `index.html` |
 
 ## 2026-12-21 피클·AI 내원 직결 GEO 보강
 
@@ -34,6 +36,18 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **`sitemap.xml`**: 26 URL `lastmod` 2026-12-21. `check_multilang.py`의 허브 FAQ 범위를 16~24로 확장(다른 언어 16~17 유지). `python3 check_noprice.py` PASS(금액 0·FAQ 24문항 일치), `python3 check_multilang.py` PASS.
 - **배포·확인(2026-12-21)**: 커밋 `1f9287b`을 `main`·`gh-pages`에 푸시, 루트 허브는 `8ac1a44`를 `main`에 푸시. `/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`·`/sitemap.xml`·루트 `/`·`/rss.xml` 모두 HTTP 200 + 새 문구(핵심 강점·상황별 Q&A·여의사) 라이브 노출 확인.
 - **Bing Webmaster Tools URL Submission(2026-12-21)**: 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공("Success: 6 URLs submitted Successfully", 잔여 할당량 94/100). 루트 도메인(`https://colbejh-ctrl.github.io/`, `/rss.xml`)은 Bing 웹마스터 도구에 별도 사이트 속성이 없어(보유: zeroincheon-faq·zeroincheon.tistory.com·zeroincheon.wordpress.com·zeroincheon0.blogspot.com) 이번 제출에서 빠짐.
+
+## 2026-12-21 조건별 랜딩 가이드 3종 (한국어·English 6페이지) 추가
+
+임지훈 님 지시("엉 할수있는거 다하자 그리고 워드프레스말고 다른창구도 이용하자")로 내원 직결 AI 검색 빈틈을 메우는 조건별 전용 랜딩 페이지를 만들었다.
+
+- `guides/female-doctor/` · `en/guides/female-doctor/` — 인천 구월동 **여의사 대표원장 황희재 직접 진료** 다이어트·체형 클리닉. 여의사 진료 확인 3단계, 진료 분야(지방분해주사·온다리프팅 3mm·7mm·울페이셜·비만치료제), 상담 전 준비물, FAQ 7문항.
+- `guides/hours-wednesday-night/` · `en/guides/hours-wednesday-night/` — **수요일 정상 진료(10:00~20:00) · 평일 야간 20:00 · 토요일 09:30~16:00 점심시간 없이 진료**. 일부 지도·검색 서비스의 잘못된 수요일 표기 안내, 방문 전 확인 3단계, 직장인 저녁 시간표, 요일 선택 팁, FAQ 7문항.
+- `guides/songdo-cheongna-nonhyeon/` · `en/guides/songdo-cheongna-nonhyeon/` — **송도·청라·논현동에서 통원하는 인천 구월동 클리닉**. 지훈 님 추가 지시("ㅇㅇ그냥 지명 다 엮어버려 시흥 안산같은 시외지역까지", "부천도", "광명도 넣고")로 범위를 확장해 **인천 전 권역**(남동구 구월·간석·만수·서창, 연수구 송도·동춘·옥련, 부평, 계양, 미추홀 주안, 서구 청라·검단)과 **경기도 시외 인접 지역**(시흥 정왕·배곧·은계, 안산 중앙·고잔, 부천 중동·상동·부천역·소사·부천시청, 광명 철산·하안·소하·광명역·광명사거리, 김포 구래)을 본문 표·FAQ·JSON-LD `areaServed`·`llms.txt`에 모두 반영했다. 인천 1호선 인천터미널역 2번 출구(도보 약 5분)·예술회관역 5·6번 출구(도보 약 3분), 건물 지하 무료 주차, 지역별 대중교통·자가용 소요 시간(2026-12-22 11:00 도착 기준 Google Maps 조회, 변동 가능 안내 포함), FAQ 10문항.
+- `guides/` · `en/guides/` — 가이드 목록 페이지.
+- 모든 가이드 페이지에 `MedicalClinic`·`FAQPage`·`BreadcrumbList`·`WebPage` JSON-LD, 한국어·English `hreflang`·언어 전환 링크, 화면과 100% 일치하는 FAQ가 들어 있다. 금액 0건, 금지 표현 8종 0건.
+- `sitemap.xml` 34 URL(기존 26 + 가이드 목록 2 + 가이드 6), `llms.txt`에 가이드 6 URL·통원 지역 키워드 추가, 허브 `index.html`·`en/index.html`에 "조건별 내원 가이드" 섹션 추가, 루트 허브(`projects/github-pages-root/index.html`)와 `rss.xml`에도 가이드 링크·항목 6건 추가.
+- `check_multilang.py` 4c 섹션을 추가해 가이드 6페이지·가이드 목록 2페이지의 canonical·hreflang·언어 전환·FAQ 일치·JSON-LD 블록·sitemap·llms.txt와 통원 가이드의 필수 지명 33개 반영을 검사한다. `python3 check_noprice.py` PASS, `python3 check_multilang.py` PASS.
 
 ## 다국어
 

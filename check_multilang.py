@@ -329,7 +329,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 16, 24)
+        check_faq(html, key, problems, fail, 16, 25)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:

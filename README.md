@@ -27,6 +27,16 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | `build_guides.py` | 조건별 랜딩 가이드 6페이지(한·영) + 가이드 목록 2페이지를 생성하는 스크립트. 문구 수정 후 `python3 build_guides.py` → `python3 check_multilang.py` |
 | `guides/` · `en/guides/` | 조건별 내원 가이드(한국어·English): `female-doctor`(여의사 대표원장 직접 진료), `hours-wednesday-night`(수요일·평일 20시·토요일 점심시간 없이), `songdo-cheongna-nonhyeon`(인천 전 권역·수도권 인접 지역 통원) + 가이드 목록 `index.html` |
 
+## 2026-12-21 시술 비교표 '대표 구성' 열 일괄 삭제
+
+지훈 님 지시(제목 “🧹 깃허브 페이지 표 '대표 구성' 열 일괄 삭제”)로 깃허브 페이지 표에서 **'대표 구성' 열**을 전부 제거했다.
+
+- **대상**: 허브 5개국어(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `#compare` 시술 비교표(각 8행) + 지방분해주사 상세 5개국어(`treatments/fat-dissolving/` 등, 각 4행) 비교표. 각 표의 `<th scope="col">대표 구성</th>`(영 `Typical composition`·일 `代表的な構成`·중 `代表性构成`·아랍 `مكوّن نموذجي`)와 모든 행의 마지막 `<td>`를 삭제.
+- **원본 반영**: `treatments_content/{ko,en,ja,zh,ar}.py`의 지방분해주사 `about_blocks` 표 `head`와 `rows`에서 4번째 항목 제거 후 `python3 build_treatments.py`로 시술 20페이지 재생성(변경은 지방분해주사 5페이지에만 발생). 허브 5페이지는 정적 HTML 직접 수정.
+- **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical OK·FAQ 100% 일치·sitemap/llms 반영). 전체 91개 표의 열·행 셀 수 일치 확인, 5개국어 열 제목·구성 값 잔존 0건. CSS·`.table-scroll` 구조 유지.
+- **배포·확인(2026-12-21)**: 커밋 `9244507`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(07:44 UTC). 수정 10개 URL 전부 HTTP 200 + `#compare` 표가 3열(구분·주로 겨냥하는 부위·방식·특징)이고 '대표 구성' 열·값이 없음을 라이브 HTML에서 확인. 스크린샷 `downloads/zeroincheon_faq_compare_no_composition_column_20261221.png`.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정된 10개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/` + 5개국어 `treatments/fat-dissolving/`) 제출 성공(“Success: 10 URLs submitted Succesfully”, Today at 16:46, 잔여 할당량 64/100). 스크린샷 `downloads/bing_zeroincheon_faq_composition_removed_submitted_20261221.png`.
+
 ## 2026-12-21 Google Sites·Medium 백링크 연결
 
 신규 공식 창구 2곳을 기존 GitHub Pages의 모든 페이지와 연결해 검색·AI 크롤러 발견 경로를 열었다(지훈 님 지시 “워드프레스 말고 다른 창구도 이용하자” → 백링크 연결).

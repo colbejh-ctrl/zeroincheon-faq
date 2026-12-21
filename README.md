@@ -6,6 +6,46 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-21 스레드 링크 전면 삭제 · Substack·Tumblr·Medium 연결
+
+지훈 님 지시(제목 “🔗 깃허브 FAQ 스레드 삭제 및 Substack·Tumblr 등 연결”, 원문 “스레드는 링크 삭제해줘”·“미디움 텀블러 구글사이츠 등등등 새로추가되면 항상”·“깃허브 faq에 연결된 모든 링크 주소를 나한테 다 줘”)로 GitHub Pages FAQ 전체에서 Threads를 제거하고 신규 채널 Substack·Tumblr를 추가했다.
+
+- **Threads 전면 삭제**: 허브 5페이지(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `#links` 카드 및 JSON-LD `MedicalClinic.sameAs`, 시술별 상세 20페이지·조건별 가이드 6페이지의 JSON-LD `sameAs`, `llms.txt` 공식 링크에서 `https://www.threads.com/@dr_zeroincheon` 삭제(`build_guides.py`·`build_treatments.py` 반영 후 재생성). 저장소 전체 `threads`·`dr_zeroincheon` 문자열 0건.
+- **신규 채널 추가**:
+  - **Substack**: https://zeroincheon.substack.com/ (첫 글 https://zeroincheon.substack.com/p/321)
+  - **Tumblr**: https://www.tumblr.com/zeroincheon (첫 글 https://www.tumblr.com/zeroincheon/836601286620315648/zero-clinic-incheon-female-doctor-diet-body)
+  - 허브 5페이지 `#links` 카드(언어별 문구)·푸터 문단, 시술 20페이지·가이드 6페이지 푸터(`treatments_content/*.py`·`build_guides.py`), 가이드 목록 2페이지 채널 문단, JSON-LD `sameAs`(허브 5 + 시술 20 + 가이드 6 = 31페이지), `llms.txt`에 반영.
+- **Medium 정리**: 기존 특정 글 URL을 채널 프로필 `https://medium.com/@colbe.jh`로 통일(전 페이지 `#links`·푸터·`sameAs`·`llms.txt`). `llms.txt`에는 발행된 국문 2편·영문 1편 글 링크를 함께 나열.
+- **Google Sites·공식 홈페이지 유지**: https://sites.google.com/view/zeroclinicincheon, https://www.zeroclinic0.com/ (가이드 목록 채널 문단에 공식 홈페이지 링크 추가).
+- **검증**: `check_multilang.py`에 7) 공식 채널 링크·스레드 제거 확인 섹션 추가(공식 채널 5종 — 공식 홈페이지·Google Sites·Medium·Substack·Tumblr — x 33페이지 + `llms.txt`, Threads 0건). `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS.
+- **배포·확인(2026-12-21)**: 커밋 `b587e06`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(09:30 UTC). sitemap 34 URL 전부 HTTP 200 + 라이브 본문에서 `threads` 0건, 33페이지 전부 `zeroincheon.substack.com`·`tumblr.com/zeroincheon`·`medium.com/@colbe.jh`·`sites.google.com/view/zeroclinicincheon` 노출 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정 허브·`llms.txt` 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공(“Success: 6 URLs submitted Succesfully”, Today at 18:32, 잔여 할당량 42/100·오늘 제출 58). 스크린샷 `downloads/bing_zeroincheon_faq_channels_submitted_20261221.png`.
+
+### 깃허브 FAQ 공식 채널 링크 전체 목록 (2026-12-21 기준)
+
+| 구분 | 이름 | URL |
+| --- | --- | --- |
+| 공식 홈페이지 | 제로의원 인천점 공식 홈페이지 | https://www.zeroclinic0.com/ |
+| 예약 | 네이버 예약 | https://booking.naver.com/booking/13/bizes/1294886/items/6403393 |
+| 공식 안내 | 공식 진료 안내 (Google Sites) | https://sites.google.com/view/zeroclinicincheon |
+| 블로그 | 티스토리 블로그 | https://zeroincheon.tistory.com/ |
+| 블로그 | 네이버 블로그 | https://blog.naver.com/hyangi |
+| 블로그 | 블로그스팟 | https://zeroincheon0.blogspot.com/ |
+| 블로그 | 워드프레스닷컴 | https://zeroincheon.wordpress.com/ |
+| 채널 | Medium | https://medium.com/@colbe.jh |
+| 채널 | Substack | https://zeroincheon.substack.com/ |
+| 채널 | Tumblr | https://www.tumblr.com/zeroincheon |
+| 지도 | 구글 지도 (제로클리닉 인천점) | https://maps.google.com/?cid=6174214077754303534 |
+| 상담 | 카카오톡 채널 (@제로의원인천) | https://pf.kakao.com/_xdcuQxj |
+| 플랫폼 | 굿닥 | https://www.goodoc.co.kr/hospitals/96427 |
+| 플랫폼 | 모두닥 | https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99 |
+| 플랫폼 | 여신티켓 | https://www.yeoshin.co.kr/hospitals/5208 |
+| 플랫폼 | 강남언니 | https://unni.app/hospitals/5076 |
+| 플랫폼 | 바비톡 | https://babitalk.com/hospitals/4220 |
+
+- **Medium 글 3편**: 국문 ① https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42 ② https://medium.com/@colbe.jh/%EC%9D%B8%EC%B2%9C-%EC%97%AC%EC%9D%98%EC%82%AC-%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EB%B3%91%EC%9B%90-%EC%9D%B8%EC%B2%9C%EB%8B%A4%EC%9D%B4%EC%96%B4%ED%8A%B8%EB%B3%91%EC%9B%90-%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C%EC%A0%90-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%A0%95%EC%83%81-%EC%A7%84%EB%A3%8C-%EB%B0%8F-%EC%B2%AB-%EB%B0%A9%EB%AC%B8-%EC%95%88%EB%82%B4-72209e3a187a · 영문 https://medium.com/@colbe.jh/zero-clinic-incheon-female-doctor-diet-body-clinic-in-guwol-dong-incheon-dr-hwang-hee-jae-57a0b2566230
+- **Google Sites 5페이지**: 홈 https://sites.google.com/view/zeroclinicincheon · 여의사 대표원장 `/여의사-대표원장` · 진료시간 `/진료시간` · 시술 안내 `/treatments` · 오시는 길 `/location`
+
 ## 2026-12-21 '인천다이어트병원·여의사다이어트병원' 키워드 보강
 
 지훈 님이 `인천다이어트병원`·`여의사다이어트병원` 검색에서 경쟁사에 밀린다는 지적(상위 노출 역분석 핸드오프)에 따라, 한국어 허브 `index.html`과 `llms.txt`에 정확 일치 키워드 **`인천다이어트병원`**, **`여의사다이어트병원`**, **`인천 여의사 다이어트병원`**을 보강했다.

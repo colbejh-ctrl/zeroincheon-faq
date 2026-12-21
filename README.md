@@ -248,3 +248,5 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **가이드 허브 2곳(`/guides/`·`/en/guides/`)**: `twitter:card=summary`·`twitter:title`·`twitter:description` 추가, `CollectionPage` JSON-LD(`mainEntity` `ItemList`로 하위 가이드 3개 URL 연결)와 `BreadcrumbList` JSON-LD 추가.
 - **스키마·사이트맵 정리**: 한국어 메인 `alternateName`에서 일반 검색어 3개(인천다이어트병원·여의사다이어트병원·인천 여의사 다이어트병원)를 제거하고 상호명·영문명 4개만 유지(키워드는 본문·description에 유지). `sitemap.xml`에서 `llms.txt` 항목 제거(URL 33건, `llms.txt` 파일은 루트에 유지). `check_multilang.py`의 sitemap 검사에 `llms.txt` 제외 확인 추가.
 - 검증: `python3 check_multilang.py` PASS, `python3 check_noprice.py` PASS, JSON-LD 문법 오류 0건, 금지 표현 0건.
+- **배포·확인**: 커밋 `5941058`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`. 라이브 HTTP 200 확인 — `/`·`/en/`·`/ar/`·`/en/guides/songdo-cheongna-nonhyeon/`·`/guides/`·`/en/guides/`·`/sitemap.xml`·`/llms.txt`, `og:image`/`twitter:image`·스레드 링크 0건.
+- **Bing Webmaster Tools(2026-12-22 08:47 KST)**: URL Submission으로 변경된 33개 URL 전체 제출 성공(“Success: 33 URLs submitted Succesfully”, 오늘 제출 91·잔여 할당량 9, 09:00 리셋 전). `sitemap.xml` 재제출 성공(Processing, 발견 URL 34→다음 크롤 시 33 반영 예정). 스크린샷 `downloads/bing_zeroincheon_faq_seo_aeo_33_submitted_20261222.png`.

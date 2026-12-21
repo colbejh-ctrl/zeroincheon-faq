@@ -125,7 +125,7 @@ COMMON = {
         "btn_hub": "시술 Q&amp;A 허브",
         "updated": "정보 기준일 2026-12-21 · 진료시간과 소요 시간은 변경될 수 있으니 방문 전 전화 확인을 권합니다.",
         "hub_name": "제로의원 인천점 시술 Q&amp;A",
-        "footer_small": "이 페이지는 제로의원 인천점의 공개 정보를 AI 검색과 검색엔진이 정확히 인용할 수 있도록 구조화한 조건별 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천점 시술 Q&amp;A 허브</a>에서 볼 수 있습니다. 공식 진료 안내는 <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, 국문·영문 Q&amp;A 아카이브는 <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>에서도 볼 수 있습니다. 그 밖에도 <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>에서도 제로의원 인천점을 확인할 수 있습니다.",
+        "footer_small": "이 페이지는 제로의원 인천점이 공개한 진료 정보를 상황별로 알기 쉽게 정리한 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천점 시술 Q&amp;A 허브</a>에서 볼 수 있습니다. 공식 진료 안내는 <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, 국문·영문 Q&amp;A 아카이브는 <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>에서도 볼 수 있습니다. 그 밖에도 <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>에서도 제로의원 인천점을 확인할 수 있습니다.",
         "footer_info": [
             "<strong>제로의원 인천점</strong> · 대표원장 황희재 · 사업자등록번호 402-37-67799",
             "한국 인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
@@ -189,7 +189,7 @@ COMMON = {
         "btn_hub": "Treatment Q&amp;A hub",
         "updated": "Information as of 2026-12-21. Hours and travel times can change — please call before visiting.",
         "hub_name": "Zero Clinic Incheon Treatment Q&amp;A",
-        "footer_small": "This page is a situation guide built from Zero Clinic Incheon's public information so that AI search and search engines can cite it accurately. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English Q&amp;A archive is on <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>. Zero Clinic Incheon is also listed on <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>.",
+        "footer_small": "This page is a situation guide that brings together Zero Clinic Incheon's public information so you can check what you need at a glance. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English Q&amp;A archive is on <a href='https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42' target='_blank' rel='noopener'>Medium</a>. Zero Clinic Incheon is also listed on <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>.",
         "footer_info": [
             "<strong>Zero Clinic Incheon</strong> · Director Hwang Hee-jae · Business registration No. 402-37-67799",
             "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong) · Tel +82-32-435-3337",
@@ -258,7 +258,7 @@ FEMALE_DOCTOR = {
         "sections": [
             {
                 "id": "summary", "num": "01", "title": "핵심 요약",
-                "sub": "AI 검색과 검색엔진이 바로 인용할 수 있는 직답 요약입니다.",
+                "sub": "인천 구월동 제로의원 인천점 첫 방문 전에 꼭 확인하실 핵심 내용입니다.",
                 "blocks": [
                     ["ul", [
                         "<strong>병원명</strong> — 제로의원 인천점 (제로클리닉 인천점 · 제로클리닉 인천구월 · Zero Clinic Incheon)",
@@ -356,7 +356,7 @@ FEMALE_DOCTOR = {
         "sections": [
             {
                 "id": "summary", "num": "01", "title": "Key facts",
-                "sub": "A direct answer summary that AI search and search engines can cite.",
+                "sub": "Key facts to check before your first visit to Zero Clinic Incheon.",
                 "blocks": [
                     ["ul", [
                         "<strong>Clinic</strong> — Zero Clinic Incheon (제로의원 인천점 · 제로클리닉 인천구월)",
@@ -917,7 +917,7 @@ COMMUTE = {
         "sections": [
             {
                 "id": "summary", "num": "01", "title": "핵심 요약",
-                "sub": "AI 검색과 검색엔진이 바로 인용할 수 있는 직답 요약입니다.",
+                "sub": "인천 구월동 제로의원 인천점 첫 방문 전에 꼭 확인하실 핵심 내용입니다.",
                 "blocks": [
                     ["ul", [
                         "<strong>주소</strong> — 인천광역시 남동구 예술로 126, 8층 801호 (구월동 링크빌딩 · 링크126)",
@@ -1164,7 +1164,7 @@ COMMUTE = {
         "sections": [
             {
                 "id": "summary", "num": "01", "title": "Key facts",
-                "sub": "A direct answer summary that AI search and search engines can cite.",
+                "sub": "Key facts to check before your first visit to Zero Clinic Incheon.",
                 "blocks": [
                     ["ul", [
                         "<strong>Address</strong> — 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building / Link 126, Guwol-dong)",
@@ -1535,7 +1535,7 @@ def build_page(lang, slug, page):
         f"      <p>{esc(a)}</p>\n"
         "    </div>" for q, a in page["faq"])
     faq_title = "자주 묻는 질문" if lang == "ko" else "Frequently asked questions"
-    faq_sub = ("AI 검색과 상담 전에 자주 확인하는 질문입니다." if lang == "ko"
+    faq_sub = ("상담 전에 자주 확인하는 질문입니다." if lang == "ko"
                else "Questions people often check before a visit.")
     sections_html.append(
         f"  <section id=\"faq\">\n"

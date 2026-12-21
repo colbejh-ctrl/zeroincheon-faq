@@ -67,11 +67,19 @@ COMMUTE_REQUIRED_KO = [
     "구월", "간석", "만수", "서창", "송도", "동춘", "옥련", "부평", "계양", "주안", "청라", "검단", "논현",
     "시흥", "정왕", "배곧", "은계", "안산", "중앙", "고잔", "부천", "중동", "상동", "소사",
     "광명", "철산", "하안", "소하", "광명역", "김포", "인천터미널역", "예술회관역", "지하 주차장(무료)",
+    "서울", "강남", "서초", "잠실", "여의도", "서울역", "시청", "홍대", "신촌", "신도림", "구로", "김포공항", "강서", "용산", "노원",
+    "파주", "운정중앙", "금촌", "의정부", "고양", "일산", "대곡", "남양주", "별내",
+    "안양", "범계", "군포", "산본", "의왕", "과천", "수원", "광교중앙", "화성", "동탄",
+    "성남", "판교", "야탑", "모란", "용인", "수지구청", "기흥", "하남", "미사", "경기광주", "오산", "평택",
 ]
 COMMUTE_REQUIRED_EN = [
     "Guwol", "Ganseok", "Mansu", "Seochang", "Songdo", "Dongchun", "Ongnyeon", "Bupyeong", "Gyeyang", "Juan", "Cheongna", "Geomdan", "Nonhyeon",
     "Siheung", "Jeongwang", "Baegot", "Eungye", "Ansan", "Jungang", "Gojan", "Bucheon", "Jung-dong", "Sang-dong", "Sosa",
     "Gwangmyeong", "Cheolsan", "Haan", "Soha", "Gwangmyeong Station", "Gimpo", "Incheon Bus Terminal", "Arts Center", "underground parking",
+    "Seoul", "Gangnam", "Seocho", "Jamsil", "Yeouido", "Seoul Station", "City Hall", "Hongdae", "Sinchon", "Sindorim", "Guro", "Gimpo Int'l Airport", "Gangseo", "Yongsan", "Nowon",
+    "Paju", "Unjeongjungang", "Geumchon", "Uijeongbu", "Goyang", "Ilsan", "Daegok", "Namyangju", "Byeollae",
+    "Anyang", "Beomgye", "Gunpo", "Sanbon", "Uiwang", "Gwacheon", "Suwon", "Gwanggyojungang", "Hwaseong", "Dongtan",
+    "Seongnam", "Pangyo", "Yatap", "Moran", "Yongin", "Suji-gu Office", "Giheung", "Hanam", "Misa", "Gyeonggi Gwangju", "Osan", "Pyeongtaek",
 ]
 
 # 금액으로 읽힐 수 있는 패턴 (언어 공통)

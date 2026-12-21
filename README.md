@@ -35,7 +35,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **Medium 국문·영문 Q&A 아카이브**: https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42 (국문 본문 + English summary).
 - **반영 위치**: 허브 5페이지(ko·en·ja·zh·ar) 08/09 섹션 `공식 링크`·푸터 설명·JSON-LD `sameAs` / 시술별 상세 20페이지·조건별 가이드 6페이지·가이드 목록 2페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / `llms.txt` `## 공식 링크`와 Google Sites 5페이지 목록 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천점 채널` 칩.
 - **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 일치·sitemap/llms 반영). 금지 표현 8종·가격 표기 0건.
-- **배포·제출**: (아래 푸시·Bing 제출 결과로 갱신)
+- **배포·확인(2026-12-21)**: 커밋 `743743d`를 `main`·`gh-pages`에 푸시(원래 `fbcb3ae`), 루트 허브·RSS는 `3526d05`를 푸시. GitHub Pages 빌드 `built`(05:32 UTC) 후 **sitemap 34 URL 전부 HTTP 200 + 새 링크(Google Sites·Medium) 포함**을 하나씩 확인했고, 루트 허브(`https://colbejh-ctrl.github.io/`)도 200·채널 칩 2개 노출 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: 수정된 허브·`llms.txt` 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공("Success: 6 URLs submitted Successfully"), 목록에 Today at 14:34로 표시. 스크린샷 `downloads/bing_zeroincheon_faq_backlink_submitted_20261221.png`.
+- **Google Search Console(2026-12-21)**: 허브 속성에서 URL 검사 → "URL이 Google에 등록되어 있음" 확인 후 색인 생성 요청 시도 → **"일일 할당량을 초과하여 이 요청을 처리할 수 없습니다. 내일 다시 제출해 주세요."** — 내일 재요청 필요(오늘 tistory·워드프레스 요청으로 소진).
+- **워드프레스 본문 보강(2026-12-21)**: 최신 글 #10(`/2026/12/21/…복부-피하지방과-내장지방…`, ID 49)과 #9(`/2026/12/20/…밤늦은-야식과-수면-부족…`, ID 45) 하단 "제로의원 인천점 진료 안내" 블록 끝에 Google Sites·Medium 링크 문단 2개 추가, 공개 발행 유지 확인(금지 표현 0·가격 0).
 
 ## 2026-12-21 피클·AI 내원 직결 GEO 보강
 

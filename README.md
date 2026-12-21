@@ -40,6 +40,29 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **Google Search Console(2026-12-21)**: 허브 속성에서 URL 검사 → "URL이 Google에 등록되어 있음" 확인 후 색인 생성 요청 시도 → **"일일 할당량을 초과하여 이 요청을 처리할 수 없습니다. 내일 다시 제출해 주세요."** — 내일 재요청 필요(오늘 tistory·워드프레스 요청으로 소진).
 - **워드프레스 본문 보강(2026-12-21)**: 최신 글 #10(`/2026/12/21/…복부-피하지방과-내장지방…`, ID 49)과 #9(`/2026/12/20/…밤늦은-야식과-수면-부족…`, ID 45) 하단 "제로의원 인천점 진료 안내" 블록 끝에 Google Sites·Medium 링크 문단 2개 추가, 공개 발행 유지 확인(금지 표현 0·가격 0).
 
+## 2026-12-21 전 플랫폼·블로그스팟·네이버 블로그 공식 링크 추가
+
+지훈 님 지시(제목 “🔗 깃허브 페이지에 전 플랫폼·블로그스팟 주소 추가”, 추가 지시 “네이버 블로그(`https://blog.naver.com/hyangi`)도 반드시 함께”)로 제로의원 인천점의 외부 플랫폼 공식 프로필 10곳을 GitHub Pages 전체 페이지에 연결했다.
+
+- **확인한 공식 프로필** — 모두 제로의원 인천점(인천광역시 남동구 예술로 126, 8층 801호 구월동 · 032-435-3337 · 대표 황희재)으로 확인, 타 지점(신사·수원·부산) 제외:
+  - 네이버 블로그: https://blog.naver.com/hyangi (제로의원 공식 블로그, ‘인천 제로의원’ 카테고리 운영)
+  - 블로그스팟: https://zeroincheon0.blogspot.com/ (“제로의원인천” 블로그)
+  - 워드프레스닷컴: https://zeroincheon.wordpress.com/ (기존 운영 중 — 함께 반영)
+  - 구글 지도(제로클리닉 인천점): https://maps.google.com/?cid=6174214077754303534 (구글 지도 place CID; 평점 5.0·예술로 126 801호·+82-32-435-3337·웹사이트 zeroclinic0.com)
+  - 카카오톡 채널(제로의원 인천): https://pf.kakao.com/_xdcuQxj (공식 채널·@제로의원인천·황희재·사업자등록번호 402-37-67799·홈페이지 zeroclinic0.com)
+  - 굿닥(제로의원 인천): https://www.goodoc.co.kr/hospitals/96427
+  - 모두닥(제로의원 인천): https://www.modoodoc.com/hospital/74178/제로의원-인천-구월동 (canonical)
+  - 여신티켓(제로의원(인천점)): https://www.yeoshin.co.kr/hospitals/5208
+  - 강남언니(제로의원-인천점): https://unni.app/hospitals/5076 (`gangnamunni.com/hospitals/5076` → 301 리다이렉트, canonical unni.app)
+  - 바비톡(제로의원(인천점)): https://babitalk.com/hospitals/4220
+- **미개설·미확인**: 없음(요청 8개 플랫폼 모두 인천점 프로필 확인). 각 페이지에 가격이 노출되어 있어도 이 사이트에는 링크 이름만 표기(금액 0건).
+- **반영 위치**: 허브 5페이지(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `공식 링크` 카드 10개(언어별 번역)·푸터 채널 문단·JSON-LD `MedicalClinic.sameAs` 10개 / 시술 상세 20페이지·조건별 가이드 6페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / 가이드 목록 2페이지 채널 문단 / `llms.txt` `## 공식 링크` 10줄 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천점 채널` 칩 8개 추가(블로그스팟·워드프레스는 기존 유지).
+- **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 100% 일치·sitemap/llms 반영). 33페이지 전부에 신규 URL 10개 존재·JSON-LD 파싱 확인.
+- **배포·확인(2026-12-21)**: 커밋 `c34fc4e`를 `main`·`gh-pages`에 푸시(GitHub Pages 빌드 `built` 07:14 UTC), 루트 허브는 `0de697e`를 푸시. **sitemap 34 URL 전부 HTTP 200 + 허브 5·`llms.txt`·시술·가이드 라이브 본문에 신규 링크 10개 노출** 확인, 루트 허브(`https://colbejh-ctrl.github.io/`)도 200 + 칩 8개 노출 확인.
+- **외부 프로필 확인**: 네이버 블로그·워드프레스·구글 지도·카카오톡 채널·모두닥·여신티켓·강남언니·바비톡 HTTP 200. 굿닥(403)·블로그스팟(429)은 익명 curl 봇 차단으로만 막혀 실제 브라우저에서 페이지 제목·주소·전화·원장 정보 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정된 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공(“Success: 6 URLs submitted Succesfully”, Today at 16:14, 잔여 할당량 74/100). 스크린샷 `downloads/bing_zeroincheon_faq_platform_links_submitted_20261221.png`.
+- **미반영(참고)**: 루트 도메인(`colbejh-ctrl.github.io/`)은 Bing 웹마스터 도구 사이트 속성이 없어 Bing 제출 대상에서 빠짐. GSC 재요청은 별도 작업에서 이어감.
+
 ## 2026-12-21 피클·AI 내원 직결 GEO 보강
 
 - 지훈 님 지시("엉 최대한 강화해줘. 피클이 미래다.")로 2026-12-21 진행. 질문 20선 원본은 `projects/zeroincheon-geo/pickle-intent-topics.md`, 워드프레스 다음 주제 큐는 `scheduled-actions/📘-워드프레스-심층-가이드-발행/notes.md`에 반영.

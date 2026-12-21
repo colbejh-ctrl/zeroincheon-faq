@@ -143,12 +143,12 @@ PAGES["fat-dissolving"] = {
         ("h3", "Approaching subcutaneous fat by area — which programme?"),
         ("table", {
             "caption": "Fat-dissolving injection programmes at Zero Clinic Incheon (volume, sessions and composition vary with each person's condition)",
-            "head": ["Treatment", "Main target area", "Method · characteristics", "Typical composition"],
+            "head": ["Treatment", "Main target area", "Method · characteristics"],
             "rows": [
-                ["Body ZeroCut", "Fat over broad areas such as the abdomen, thighs and upper arms", "A fat-dissolving injection that delivers a large volume across a whole area. A dedicated injector is used, and the course runs over 5, 8 or 10 weeks depending on the person's condition", "1 area, 1 session / 2 areas, 1 session"],
-                ["Face ZeroCut", "Facial fat such as the cheeks and double chin", "A fat-dissolving injection for facial fat. Some plans combine it with Body ZeroCut", "10 cc for 1 area + 1 ZeroCut area"],
-                ["Body ZeroThin", "Specific points such as the thighs, abdomen and upper arms", "A point-by-point fat-dissolving injection. Used for focused work on a narrow area rather than a broad surface", "1 area, 1 session / 5 areas, full body"],
-                ["Body Sculpting Injection", "Areas with developed muscle such as the trapezius, calves and arms", "An injection treatment that manages muscle volume together with fat", "2 areas + 1 area"],
+                ["Body ZeroCut", "Fat over broad areas such as the abdomen, thighs and upper arms", "A fat-dissolving injection that delivers a large volume across a whole area. A dedicated injector is used, and the course runs over 5, 8 or 10 weeks depending on the person's condition"],
+                ["Face ZeroCut", "Facial fat such as the cheeks and double chin", "A fat-dissolving injection for facial fat. Some plans combine it with Body ZeroCut"],
+                ["Body ZeroThin", "Specific points such as the thighs, abdomen and upper arms", "A point-by-point fat-dissolving injection. Used for focused work on a narrow area rather than a broad surface"],
+                ["Body Sculpting Injection", "Areas with developed muscle such as the trapezius, calves and arms", "An injection treatment that manages muscle volume together with fat"],
             ],
         }),
         ("h3", "ZeroCut or ZeroThin — which one?"),

@@ -162,7 +162,17 @@ def build_page(lang, slug):
             "https://zeroincheon.tistory.com/",
             "https://www.threads.com/@dr_zeroincheon",
             "https://sites.google.com/view/zeroclinicincheon",
-            "https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42"
+            "https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42",
+            "https://blog.naver.com/hyangi",
+            "https://zeroincheon0.blogspot.com/",
+            "https://zeroincheon.wordpress.com/",
+            "https://maps.google.com/?cid=6174214077754303534",
+            "https://pf.kakao.com/_xdcuQxj",
+            "https://www.goodoc.co.kr/hospitals/96427",
+            "https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99",
+            "https://www.yeoshin.co.kr/hospitals/5208",
+            "https://unni.app/hospitals/5076",
+            "https://babitalk.com/hospitals/4220"
         ]
     }
     proc = page["procedure"]

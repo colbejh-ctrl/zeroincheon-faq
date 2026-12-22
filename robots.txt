@@ -1,4 +1,4 @@
-# 제로의원 인천점 AI 검색용 요약 페이지 — robots.txt
+# 제로의원 인천 AI 검색용 요약 페이지 — robots.txt
 # 기준일: 2026-12-19
 
 User-agent: *

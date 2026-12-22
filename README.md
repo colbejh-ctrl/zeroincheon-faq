@@ -1,6 +1,6 @@
-# 제로의원 인천점 — AI 검색(GEO)용 시술 Q&A · 비교표
+# 제로의원 인천 — AI 검색(GEO)용 시술 Q&A · 비교표
 
-인천 구월동 **제로의원 인천점**의 병원 팩트·시술 비교표·자주 묻는 질문을 한 페이지로 정리한 정적 사이트입니다.
+인천 구월동 **제로의원 인천**의 병원 팩트·시술 비교표·자주 묻는 질문을 한 페이지로 정리한 정적 사이트입니다.
 AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대로 인용할 수 있는 구조(JSON-LD `MedicalClinic` + `FAQPage`, `llms.txt`, `sitemap.xml`)로 만들었습니다.
 
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
@@ -31,10 +31,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 ## 2026-12-22 FAQ 26번 문항·제목·뱃지 수정
 
-- **메인 FAQ 26번 추가**: 한국어 메인(`index.html`) FAQ 섹션 끝에 `인천 다이어트병원 추천 기준은 무엇인가요? 제로의원 인천점은 어떤 점이 다른가요?` 문항을 추가(여의사 대표원장 직접 진료, 수요일 정상 진료·평일 20:00·토요일 점심시간 없는 진료, 처방약·지방분해주사·리프팅의 상태별 구분, 부작용 안내, 비용 전화 문의 032-435-3337 투명성). JSON-LD `FAQPage` `mainEntity`에도 같은 문항을 넣어 **26문항** 화면↔스키마 100% 일치. FAQ 소개문도 `상담 전에 가장 많이 확인하는 26가지입니다. 뒤쪽 10문항은 내원 전후에 자주 확인하는 상황별 질문입니다.`로 수정.
+- **메인 FAQ 26번 추가**: 한국어 메인(`index.html`) FAQ 섹션 끝에 `인천 다이어트병원 추천 기준은 무엇인가요? 제로의원 인천은 어떤 점이 다른가요?` 문항을 추가(여의사 대표원장 직접 진료, 수요일 정상 진료·평일 20:00·토요일 점심시간 없는 진료, 처방약·지방분해주사·리프팅의 상태별 구분, 부작용 안내, 비용 전화 문의 032-435-3337 투명성). JSON-LD `FAQPage` `mainEntity`에도 같은 문항을 넣어 **26문항** 화면↔스키마 100% 일치. FAQ 소개문도 `상담 전에 가장 많이 확인하는 26가지입니다. 뒤쪽 10문항은 내원 전후에 자주 확인하는 상황별 질문입니다.`로 수정.
 - **문항 수 표기 26문항 통일**: `index.html`(25가지→26가지), `treatments_content/ko.py`·시술 상세 4페이지(25문항→26문항), `build_guides.py`·개별 가이드 3페이지(24문항→26문항). 한국어 페이지 내 `24문항`·`25문항`·`25가지` 잔여 0건. 다국어 `/en/`·`/ja/`·`/zh/` 16문항, `/ar/` 17문항은 실제 문항 수와 일치 유지.
 - **가이드 하단 티스토리 링크**: `/guides/`·`/en/guides/` 가이드 목록 2페이지의 외부 채널 문단과 개별 가이드 6페이지 푸터(`build_guides.py` `footer_small`·`channels`)에 `https://zeroincheon.tistory.com/`(티스토리 블로그 / Tistory Blog) 링크 추가. 스레드(`dr_zeroincheon`) 링크 0건 유지.
-- **메인 `<title>` 압축**: 62자 → **37자** `제로의원 인천점 | 여의사 다이어트·지방분해주사·리프팅 클리닉 안내`(35~45자), `og:title`·`twitter:title`도 동일 문구로 일치. `인천`·`다이어트` 반복 축소.
+- **메인 `<title>` 압축**: 62자 → **37자** `제로의원 인천 | 여의사 다이어트·지방분해주사·리프팅 클리닉 안내`(35~45자), `og:title`·`twitter:title`도 동일 문구로 일치. `인천`·`다이어트` 반복 축소.
 - **시술 상단 뱃지 중복 제거**: 한국어 시술 4페이지 eyebrow의 앞뒤 중복 `인천 구월동`을 1회만 남김 — fat-dissolving `인천 구월동 다이어트 의원 · 지방분해주사`, onda-lifting `인천 구월동 리프팅·다이어트 의원 · 온다리프팅 3mm·7mm`, obesity-medication `인천 구월동 다이어트 의원 · 비만치료제 처방`, contour-injection `인천 구월동 다이어트 의원 · 얼굴 윤곽주사`(`treatments_content/ko.py` 수정 후 `build_treatments.py` 재생성).
 - **검증**: `python3 check_noprice.py` PASS(금액 0건, JSON-LD 26문항 ↔ 화면 26문항 100% 일치), `python3 check_multilang.py` PASS — 허브 FAQ 범위를 한국어 26문항 고정·그 외 16~26으로 갱신, `OFFICIAL_CHANNELS`에 티스토리 추가(6종×33페이지+`llms.txt`, 스레드 0건), 12) 섹션(메인 title 37자·og/twitter 일치·FAQ 26번·문항 수 잔여 0건·가이드 8페이지 티스토리 링크·시술 4페이지 뱃지 1회) 추가. `og:image`/`twitter:image` 0건, 금지 표현·가격 표기 0건, hreflang 대칭 33/33, `medicalSpecialty` 31/31, `sameAs` 17개, sitemap 33 URL 유지.
 - **배포·확인(2026-12-22)**: 커밋 `be9438b`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(10:46 KST). 라이브 HTTP 200 확인 — `/` title 37자·FAQ 26문항·`26가지` 문구, `/guides/`·`/en/guides/`·개별 가이드 6페이지 하단 티스토리 링크, 시술 4페이지 `26문항`·뱃지 `인천 구월동` 1회씩 노출.
@@ -73,7 +73,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 | 구분 | 이름 | URL |
 | --- | --- | --- |
-| 공식 홈페이지 | 제로의원 인천점 공식 홈페이지 | https://www.zeroclinic0.com/ |
+| 공식 홈페이지 | 제로의원 인천 공식 홈페이지 | https://www.zeroclinic0.com/ |
 | 예약 | 네이버 예약 | https://booking.naver.com/booking/13/bizes/1294886/items/6403393 |
 | 공식 안내 | 공식 진료 안내 (Google Sites) | https://sites.google.com/view/zeroclinicincheon |
 | 블로그 | 티스토리 블로그 | https://zeroincheon.tistory.com/ |
@@ -82,8 +82,8 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | 블로그 | 워드프레스닷컴 | https://zeroincheon.wordpress.com/ |
 | 채널 | Medium | https://medium.com/@colbe.jh |
 | 채널 | Substack | https://zeroincheon.substack.com/ |
-| 지도 | 구글 지도 (제로클리닉 인천점) | https://maps.google.com/?cid=6174214077754303534 |
-| 상담 | 카카오톡 채널 (@제로의원인천) | https://pf.kakao.com/_xdcuQxj |
+| 지도 | 구글 지도 (제로의원 인천) | https://maps.google.com/?cid=6174214077754303534 |
+| 상담 | 카카오톡 채널 (@제로의원 인천) | https://pf.kakao.com/_xdcuQxj |
 | 플랫폼 | 굿닥 | https://www.goodoc.co.kr/hospitals/96427 |
 | 플랫폼 | 모두닥 | https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99 |
 | 플랫폼 | 여신티켓 | https://www.yeoshin.co.kr/hospitals/5208 |
@@ -98,7 +98,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 지훈 님이 `인천다이어트병원`·`여의사다이어트병원` 검색에서 경쟁사에 밀린다는 지적(상위 노출 역분석 핸드오프)에 따라, 한국어 허브 `index.html`과 `llms.txt`에 정확 일치 키워드 **`인천다이어트병원`**, **`여의사다이어트병원`**, **`인천 여의사 다이어트병원`**을 보강했다.
 
 - **`index.html`**: `<title>`·`<meta description>`·OG/Twitter 제목·설명, JSON-LD `MedicalClinic`의 `alternateName`(키워드 3개 추가)·`description`, 히어로 eyebrow·h1·lead, `#summary` 병원명·주로 찾는 검색어·핵심 강점 2줄, `#hours`에 **여의사 진료 요일 안내** 노트 추가.
-- **FAQ 25문항(기존 24 + 1, 화면·JSON-LD 100% 일치)**: ① **신규 “여의사 진료 요일은 언제인가요? 황희재 대표원장은 수요일에도 진료하나요?”** — 수요일 포함 평일 10:00~20:00(점심 13:00~14:00), 토요일 09:30~16:00(점심시간 없이), 일요일·공휴일 휴진, 방문 전 전화 032-435-3337 확인 ② 기존 “인천 여의사가 진료하는…” 문항을 **“인천 여의사 다이어트병원(여의사다이어트병원)을 찾고 있는데, 제로의원 인천점은 어떤 곳인가요?”**로 바꾸고 답변에 `인천다이어트병원·여의사다이어트병원(인천 여의사 다이어트병원)`을 넣었다. FAQ 소제목도 25가지·상황별 9문항으로 수정.
+- **FAQ 25문항(기존 24 + 1, 화면·JSON-LD 100% 일치)**: ① **신규 “여의사 진료 요일은 언제인가요? 황희재 대표원장은 수요일에도 진료하나요?”** — 수요일 포함 평일 10:00~20:00(점심 13:00~14:00), 토요일 09:30~16:00(점심시간 없이), 일요일·공휴일 휴진, 방문 전 전화 032-435-3337 확인 ② 기존 “인천 여의사가 진료하는…” 문항을 **“인천 여의사 다이어트병원(여의사다이어트병원)을 찾고 있는데, 제로의원 인천은 어떤 곳인가요?”**로 바꾸고 답변에 `인천다이어트병원·여의사다이어트병원(인천 여의사 다이어트병원)`을 넣었다. FAQ 소제목도 25가지·상황별 9문항으로 수정.
 - **`llms.txt`**: 상단 요약·한국어 검색 키워드·`함께 검색되는 이름`·`진료시간`(여의사 진료 요일)·`핵심 강점`·`자주 묻는 질문`(여의사 진료 요일)·`내원 직결 상황별 Q&A` 2문항에 같은 문구와 키워드를 반영.
 - **검증**: `check_multilang.py`의 허브 FAQ 허용 범위를 16~25로 확장. `python3 check_noprice.py` PASS(금액 0건·FAQ 25문항 100% 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 100% 일치·sitemap/llms 반영).
 - **키워드 등장(전 → 후)**: `index.html` `인천다이어트병원` 0→15, `여의사다이어트병원` 0→17, `인천 여의사 다이어트병원` 0→12, `여의사` 16→55 / `llms.txt` `인천다이어트병원` 0→5, `여의사다이어트병원` 0→5, `인천 여의사 다이어트병원` 0→6, `여의사` 0→36.
@@ -136,7 +136,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **검증**: `check_multilang.py`의 필수 지명 목록을 79개(한·영)로 확장, `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·허브 5·시술 20·가이드 6페이지 hreflang/canonical OK·FAQ 100% 일치·지명 79개 반영·sitemap/llms 반영). 가이드 FAQ는 12문항(허용 상한)으로 유지.
 - **배포·확인(2026-12-21)**: 커밋 `85d645e`를 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`. 수정 14개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`·`/guides/`·`/en/guides/`·가이드 6페이지) 전부 HTTP 200 + 라이브 HTML에서 서울 전역·경기 북부·경기 남부 섹션과 5개국어 허브 카드 반영 확인.
 - **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정된 14개 URL 제출 성공(“Success: 14 URLs submitted Succesfully”, Today at 17:02, 잔여 할당량 50/100·오늘 제출 50). 스크린샷 `downloads/bing_zeroincheon_faq_seoul_gyeonggi_submitted_20261221.png`.
-- **향후 발행 규칙 반영**: `projects/tistory-migration/공통_정보블록.html`(통원 권역 줄 추가), `projects/tistory-migration/notes.md`(통원 접근성 권역 표기 규칙), `scheduled-actions/📝-티스토리-인천점-글-순차-이관/action.md`, `scheduled-actions/📘-워드프레스-심층-가이드-발행/action.md`·`notes.md`에 서울 전역·경기도 인접 도시 권역을 추가.
+- **향후 발행 규칙 반영**: `projects/tistory-migration/공통_정보블록.html`(통원 권역 줄 추가), `projects/tistory-migration/notes.md`(통원 접근성 권역 표기 규칙), `scheduled-actions/📝-티스토리-인천-글-순차-이관/action.md`, `scheduled-actions/📘-워드프레스-심층-가이드-발행/action.md`·`notes.md`에 서울 전역·경기도 인접 도시 권역을 추가.
 
 ## 2026-12-21 시술 비교표 '대표 구성' 열 일괄 삭제
 
@@ -154,30 +154,30 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 - **Google Sites 공식 진료 안내**: https://sites.google.com/view/zeroclinicincheon (5페이지 — 홈·여의사 대표원장·진료시간·시술 안내 `treatments`·오시는 길 `location`). 여의사 대표원장·진료시간·시술·오시는 길·인천 전 권역(송도·청라·논현·부평·연수·계양·주안)·부천·시흥·안산·광명·김포 통원 안내.
 - **Medium 국문·영문 Q&A 아카이브**: https://medium.com/@colbe.jh/incheon-guwol-dong-diet-body-clinic-zero-clinic-incheon-dr-hwang-hee-jae-female-director-5439d72f3e42 (국문 본문 + English summary).
-- **반영 위치**: 허브 5페이지(ko·en·ja·zh·ar) 08/09 섹션 `공식 링크`·푸터 설명·JSON-LD `sameAs` / 시술별 상세 20페이지·조건별 가이드 6페이지·가이드 목록 2페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / `llms.txt` `## 공식 링크`와 Google Sites 5페이지 목록 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천점 채널` 칩.
+- **반영 위치**: 허브 5페이지(ko·en·ja·zh·ar) 08/09 섹션 `공식 링크`·푸터 설명·JSON-LD `sameAs` / 시술별 상세 20페이지·조건별 가이드 6페이지·가이드 목록 2페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / `llms.txt` `## 공식 링크`와 Google Sites 5페이지 목록 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천 채널` 칩.
 - **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 일치·sitemap/llms 반영). 금지 표현 8종·가격 표기 0건.
 - **배포·확인(2026-12-21)**: 커밋 `743743d`를 `main`·`gh-pages`에 푸시(원래 `fbcb3ae`), 루트 허브·RSS는 `3526d05`를 푸시. GitHub Pages 빌드 `built`(05:32 UTC) 후 **sitemap 34 URL 전부 HTTP 200 + 새 링크(Google Sites·Medium) 포함**을 하나씩 확인했고, 루트 허브(`https://colbejh-ctrl.github.io/`)도 200·채널 칩 2개 노출 확인.
 - **Bing Webmaster Tools URL Submission(2026-12-21)**: 수정된 허브·`llms.txt` 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공("Success: 6 URLs submitted Successfully"), 목록에 Today at 14:34로 표시. 스크린샷 `downloads/bing_zeroincheon_faq_backlink_submitted_20261221.png`.
 - **Google Search Console(2026-12-21)**: 허브 속성에서 URL 검사 → "URL이 Google에 등록되어 있음" 확인 후 색인 생성 요청 시도 → **"일일 할당량을 초과하여 이 요청을 처리할 수 없습니다. 내일 다시 제출해 주세요."** — 내일 재요청 필요(오늘 tistory·워드프레스 요청으로 소진).
-- **워드프레스 본문 보강(2026-12-21)**: 최신 글 #10(`/2026/12/21/…복부-피하지방과-내장지방…`, ID 49)과 #9(`/2026/12/20/…밤늦은-야식과-수면-부족…`, ID 45) 하단 "제로의원 인천점 진료 안내" 블록 끝에 Google Sites·Medium 링크 문단 2개 추가, 공개 발행 유지 확인(금지 표현 0·가격 0).
+- **워드프레스 본문 보강(2026-12-21)**: 최신 글 #10(`/2026/12/21/…복부-피하지방과-내장지방…`, ID 49)과 #9(`/2026/12/20/…밤늦은-야식과-수면-부족…`, ID 45) 하단 "제로의원 인천 진료 안내" 블록 끝에 Google Sites·Medium 링크 문단 2개 추가, 공개 발행 유지 확인(금지 표현 0·가격 0).
 
 ## 2026-12-21 전 플랫폼·블로그스팟·네이버 블로그 공식 링크 추가
 
-지훈 님 지시(제목 “🔗 깃허브 페이지에 전 플랫폼·블로그스팟 주소 추가”, 추가 지시 “네이버 블로그(`https://blog.naver.com/hyangi`)도 반드시 함께”)로 제로의원 인천점의 외부 플랫폼 공식 프로필 10곳을 GitHub Pages 전체 페이지에 연결했다.
+지훈 님 지시(제목 “🔗 깃허브 페이지에 전 플랫폼·블로그스팟 주소 추가”, 추가 지시 “네이버 블로그(`https://blog.naver.com/hyangi`)도 반드시 함께”)로 제로의원 인천의 외부 플랫폼 공식 프로필 10곳을 GitHub Pages 전체 페이지에 연결했다.
 
-- **확인한 공식 프로필** — 모두 제로의원 인천점(인천광역시 남동구 예술로 126, 8층 801호 구월동 · 032-435-3337 · 대표 황희재)으로 확인, 타 지점(신사·수원·부산) 제외:
+- **확인한 공식 프로필** — 모두 제로의원 인천(인천광역시 남동구 예술로 126, 8층 801호 구월동 · 032-435-3337 · 대표 황희재)으로 확인, 타 지점(신사·수원·부산) 제외:
   - 네이버 블로그: https://blog.naver.com/hyangi (제로의원 공식 블로그, ‘인천 제로의원’ 카테고리 운영)
-  - 블로그스팟: https://zeroincheon0.blogspot.com/ (“제로의원인천” 블로그)
+  - 블로그스팟: https://zeroincheon0.blogspot.com/ (“제로의원 인천” 블로그)
   - 워드프레스닷컴: https://zeroincheon.wordpress.com/ (기존 운영 중 — 함께 반영)
-  - 구글 지도(제로클리닉 인천점): https://maps.google.com/?cid=6174214077754303534 (구글 지도 place CID; 평점 5.0·예술로 126 801호·+82-32-435-3337·웹사이트 zeroclinic0.com)
-  - 카카오톡 채널(제로의원 인천): https://pf.kakao.com/_xdcuQxj (공식 채널·@제로의원인천·황희재·사업자등록번호 402-37-67799·홈페이지 zeroclinic0.com)
+  - 구글 지도(제로의원 인천): https://maps.google.com/?cid=6174214077754303534 (구글 지도 place CID; 평점 5.0·예술로 126 801호·+82-32-435-3337·웹사이트 zeroclinic0.com)
+  - 카카오톡 채널(제로의원 인천): https://pf.kakao.com/_xdcuQxj (공식 채널·@제로의원 인천·황희재·사업자등록번호 402-37-67799·홈페이지 zeroclinic0.com)
   - 굿닥(제로의원 인천): https://www.goodoc.co.kr/hospitals/96427
   - 모두닥(제로의원 인천): https://www.modoodoc.com/hospital/74178/제로의원-인천-구월동 (canonical)
-  - 여신티켓(제로의원(인천점)): https://www.yeoshin.co.kr/hospitals/5208
-  - 강남언니(제로의원-인천점): https://unni.app/hospitals/5076 (`gangnamunni.com/hospitals/5076` → 301 리다이렉트, canonical unni.app)
-  - 바비톡(제로의원(인천점)): https://babitalk.com/hospitals/4220
-- **미개설·미확인**: 없음(요청 8개 플랫폼 모두 인천점 프로필 확인). 각 페이지에 가격이 노출되어 있어도 이 사이트에는 링크 이름만 표기(금액 0건).
-- **반영 위치**: 허브 5페이지(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `공식 링크` 카드 10개(언어별 번역)·푸터 채널 문단·JSON-LD `MedicalClinic.sameAs` 10개 / 시술 상세 20페이지·조건별 가이드 6페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / 가이드 목록 2페이지 채널 문단 / `llms.txt` `## 공식 링크` 10줄 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천점 채널` 칩 8개 추가(블로그스팟·워드프레스는 기존 유지).
+  - 여신티켓(제로의원 인천): https://www.yeoshin.co.kr/hospitals/5208
+  - 강남언니(제로의원 인천): https://unni.app/hospitals/5076 (`gangnamunni.com/hospitals/5076` → 301 리다이렉트, canonical unni.app)
+  - 바비톡(제로의원 인천): https://babitalk.com/hospitals/4220
+- **미개설·미확인**: 없음(요청 8개 플랫폼 모두 인천 프로필 확인). 각 페이지에 가격이 노출되어 있어도 이 사이트에는 링크 이름만 표기(금액 0건).
+- **반영 위치**: 허브 5페이지(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `공식 링크` 카드 10개(언어별 번역)·푸터 채널 문단·JSON-LD `MedicalClinic.sameAs` 10개 / 시술 상세 20페이지·조건별 가이드 6페이지 푸터·`sameAs`(`build_treatments.py`·`build_guides.py`·`treatments_content/*.py` 수정 후 재생성) / 가이드 목록 2페이지 채널 문단 / `llms.txt` `## 공식 링크` 10줄 / 루트 허브 `projects/github-pages-root/index.html` `제로의원 인천 채널` 칩 8개 추가(블로그스팟·워드프레스는 기존 유지).
 - **검증**: `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS(금액 0건·금지 표현 0건·hreflang/canonical/FAQ 100% 일치·sitemap/llms 반영). 33페이지 전부에 신규 URL 10개 존재·JSON-LD 파싱 확인.
 - **배포·확인(2026-12-21)**: 커밋 `c34fc4e`를 `main`·`gh-pages`에 푸시(GitHub Pages 빌드 `built` 07:14 UTC), 루트 허브는 `0de697e`를 푸시. **sitemap 34 URL 전부 HTTP 200 + 허브 5·`llms.txt`·시술·가이드 라이브 본문에 신규 링크 10개 노출** 확인, 루트 허브(`https://colbejh-ctrl.github.io/`)도 200 + 칩 8개 노출 확인.
 - **외부 프로필 확인**: 네이버 블로그·워드프레스·구글 지도·카카오톡 채널·모두닥·여신티켓·강남언니·바비톡 HTTP 200. 굿닥(403)·블로그스팟(429)은 익명 curl 봇 차단으로만 막혀 실제 브라우저에서 페이지 제목·주소·전화·원장 정보 확인.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""제로의원 인천점 FAQ 다국어(ko/en/ja/zh/ar) + 시술별 상세 페이지 검증 스크립트.
+"""제로의원 인천 FAQ 다국어(ko/en/ja/zh/ar) + 시술별 상세 페이지 검증 스크립트.
 
 검사 항목
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
@@ -685,7 +685,7 @@ def main():
     else:
         print("  sameAs 16개 전 페이지 통일 OK")
     ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
-    expect_alt = ["제로클리닉 인천점", "제로클리닉 인천구월", "제로의원 인천구월", "Zero Clinic Incheon"]
+    expect_alt = ["제로의원 인천", "제로의원 인천구월", "제로의원 인천", "Zero Clinic Incheon"]
     if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:
         fail(f"한국어 메인 alternateName 불일치 ({ko_clinic[0].get('alternateName') if ko_clinic else None})")
     else:

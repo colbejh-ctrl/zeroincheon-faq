@@ -34,7 +34,7 @@ COMMON = {
     "clinic_ld": {
         "name": "Zero Clinic Incheon",
         "legalName": "Zero Clinic Incheon Guwol",
-        "alternateName": ["제로의원 인천점", "Zero Clinic Incheon Branch", "Zero Clinic Incheon Guwoldong"],
+        "alternateName": ["제로의원 인천", "Zero Clinic Incheon Branch", "Zero Clinic Incheon Guwoldong"],
         "description": "A diet and weight-loss clinic in South Korea (Incheon) for fat-dissolving injections, facial contour injections, body contouring and lifting, at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwoldong), about an hour by car from Incheon International Airport. Treatments include Body ZeroCut, Face ZeroCut, Body ZeroThin, the Body Sculpting Injection, Onda Lifting, UlFacial and prescriptions for obesity medication. The director is Hwang Hee-jae (황희재).",
         "address": {
             "@type": "PostalAddress",
@@ -84,7 +84,7 @@ COMMON = {
         ('p', '<strong>Hours</strong> — weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 · closed Sundays and public holidays · <strong>open on Wednesdays</strong>.<br><strong>Getting here</strong> — a short walk from Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6 (Incheon Line 1); building underground car park.<br><strong>Booking &amp; fees</strong> — call +82-32-435-3337 or Naver Booking.'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#hours">Full opening hours</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#location">Directions</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">Fee information</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/">Hub home</a>'),
     ],
-    "footer_line1": "<strong>Zero Clinic Incheon (제로의원 인천점)</strong> · Director Hwang Hee-jae · Business registration number 402-37-67799",
+    "footer_line1": "<strong>Zero Clinic Incheon (제로의원 인천)</strong> · Director Hwang Hee-jae · Business registration number 402-37-67799",
     "footer_line2": "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Guwoldong) · Phone +82-32-435-3337",
     "footer_line3": "Hours: weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 · closed Sundays and public holidays · open on Wednesdays",
     "footer_disclaimer": "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. The effects and side effects of treatment differ from person to person, and whether and how to treat is decided after a consultation. Opening hours, fees and events can change.",

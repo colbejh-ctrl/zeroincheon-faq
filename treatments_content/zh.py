@@ -33,8 +33,8 @@ COMMON = {
     ],
     "clinic_ld": {
         "name": "Zero Clinic仁川店",
-        "legalName": "제로의원 인천구월",
-        "alternateName": ["제로의원 인천점", "Zero Clinic Incheon", "仁川Zero Clinic九月洞店"],
+        "legalName": "제로의원 인천",
+        "alternateName": ["제로의원 인천", "Zero Clinic Incheon", "仁川Zero Clinic九月洞店"],
         "description": "位于韩国仁川广域市南洞区艺术路126号8层801室（九月洞Link大厦）的医美减肥诊所，开展溶脂针（脂肪分解注射）、面部轮廓针、体型管理与提升项目。从仁川国际机场乘车约1小时。开展身体ZeroCut、面部ZeroCut、身体ZeroThin、身体雕塑注射、Onda提升、UlFacial以及肥胖治疗药物处方。院长为黄熙宰（황희재）。",
         "address": {
             "@type": "PostalAddress",
@@ -84,7 +84,7 @@ COMMON = {
         ('p', '<strong>接诊时间</strong> — 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · <strong>周三正常接诊</strong>。<br><strong>交通方式</strong> — 仁川1号线仁川客运站2号出口·艺术会馆站5·6号出口步行即到，可使用建筑停车场。<br><strong>预约·费用</strong> — 致电 +82-32-435-3337 或Naver预约。'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#hours">查看接诊时间</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#location">查看交通方式</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看费用说明</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/">首页</a>'),
     ],
-    "footer_line1": "<strong>Zero Clinic仁川店（제로의원 인천점）</strong> · 院长 黄熙宰 · 营业执照号 402-37-67799",
+    "footer_line1": "<strong>Zero Clinic仁川店（제로의원 인천）</strong> · 院长 黄熙宰 · 营业执照号 402-37-67799",
     "footer_line2": "韩国仁川广域市南洞区艺术路126号8层801室（九月洞） · 电话 +82-32-435-3337",
     "footer_line3": "接诊时间: 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · 周三正常接诊",
     "footer_disclaimer": "美容目的的项目属于韩国健康保险不予报销的自费项目。项目效果与副作用因人而异，是否施术及施术方法在诊疗后决定。接诊时间、费用与活动可能变更。",

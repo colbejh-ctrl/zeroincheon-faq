@@ -33,8 +33,8 @@ COMMON = {
     ],
     "clinic_ld": {
         "name": "ゼロクリニック仁川店",
-        "legalName": "제로의원 인천구월",
-        "alternateName": ["제로의원 인천점", "Zero Clinic Incheon", "ゼロクリニック仁川クォルドン"],
+        "legalName": "제로의원 인천",
+        "alternateName": ["제로의원 인천", "Zero Clinic Incheon", "ゼロクリニック仁川クォルドン"],
         "description": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン、リンクビル）にあるダイエットクリニックで、脂肪溶解注射・輪郭注射・体型管理・リフティングを行っています。仁川国際空港から車で約1時間です。ボディゼロカット、フェイスゼロカット、ボディゼロシン、ボディ彫刻注射、オンダリフティング、ウルフェイシャル、肥満治療薬の処方を行っています。院長はファン・ヒジェ（황희재）。",
         "address": {
             "@type": "PostalAddress",
@@ -84,7 +84,7 @@ COMMON = {
         ('p', '<strong>診療時間</strong> — 平日 10:00～20:00（昼休み 13:00～14:00）· 土曜 09:30～16:00 · 日曜・祝日は休診 · <strong>水曜日も通常診療</strong>。<br><strong>アクセス</strong> — 仁川1号線 仁川ターミナル駅2番出口・芸術会館駅5・6番出口から徒歩、建物の駐車場を利用できます。<br><strong>予約・費用</strong> — お電話 +82-32-435-3337 またはNaver予約。'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#hours">診療時間の詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#location">アクセスの詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">費用のご案内</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/">ハブトップ</a>'),
     ],
-    "footer_line1": "<strong>ゼロクリニック仁川店（제로의원 인천점）</strong> · 院長 ファン・ヒジェ · 事業者登録番号 402-37-67799",
+    "footer_line1": "<strong>ゼロクリニック仁川店（제로의원 인천）</strong> · 院長 ファン・ヒジェ · 事業者登録番号 402-37-67799",
     "footer_line2": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン） · 電話 +82-32-435-3337",
     "footer_line3": "診療時間: 平日 10:00～20:00（昼休み 13:00～14:00） · 土曜 09:30～16:00 · 日曜・祝日は休診 · 水曜日も通常診療",
     "footer_disclaimer": "美容目的の施術は韓国の健康保険が適用されない自費項目です。施術の効果・副作用には個人差があり、施術の可否と方法は診察後に決まります。診療時間・費用・イベントは変更になる場合があります。",

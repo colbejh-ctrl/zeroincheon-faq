@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""제로의원 인천점 FAQ 페이지 가격 표기 0건 검증 + FAQ JSON-LD/화면 문장 일치 검증."""
+"""제로의원 인천 FAQ 페이지 가격 표기 0건 검증 + FAQ JSON-LD/화면 문장 일치 검증."""
 import json
 import re
 import sys

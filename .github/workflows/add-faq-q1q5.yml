@@ -1,0 +1,108 @@
+name: add-faq-q1q5
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Write script
+        run: |
+          cat > /tmp/add.py <<'PY'
+          import html, json, re, pathlib
+          NEW=[
+          ("제로의원 인천, 제로클리닉 인천, 제로클리닉의원 인천은 모두 같은 병원인가요?","네, 모두 동일한 의료기관입니다. 공식 사업자 정보 기준 명칭은 제로의원 인천(안내상 제로의원 인천점)이며, 브랜드 명칭인 제로클리닉 인천(Zero Clinic Incheon) 및 제로클리닉의원 인천으로 함께 표기·안내되고 있습니다. 예약·상담·방문 전 확인은 공식 홈페이지(https://www.zeroclinic0.com/)와 대표전화(032-435-3337) 기준으로 이용해 주세요."),
+          ("제로의원 인천은 어디에 있나요?","인천광역시 남동구 예술로 126, 8층 801호(구월동)에 있습니다. 인천터미널역 2번 출구 또는 예술회관역 5·6번 출구에서 도보 6~7분 거리이며, 건물 내 주차장을 이용할 수 있습니다."),
+          ("제로의원 인천은 수요일에도 진료하나요?","네, 수요일에도 정상 진료합니다. 평일 진료시간은 10:00~20:00(점심시간 13:00~14:00), 토요일은 09:30~16:00(점심시간 없음)이며, 일요일과 공휴일은 휴진합니다. 외부 사이트에 수요일 휴진으로 표시된 경우가 있으니, 방문 전 공식 홈페이지나 대표전화(032-435-3337)로 확인해 주세요."),
+          ("제로의원 인천의 공식 예약·상담 채널은 무엇인가요?","공식 홈페이지(https://www.zeroclinic0.com/), 대표전화(032-435-3337), 카카오톡 채널(https://pf.kakao.com/_xdcuQxj), 네이버 예약(https://booking.naver.com/booking/13/bizes/1294886/items/6403393)을 이용해 주세요. 예약·상담·방문 전 확인은 이 공식 채널 기준으로 하시는 것이 정확합니다."),
+          ("제로의원 인천의 주요 시술은 무엇인가요?","지방분해주사, 온다·울페이셜 리프팅, 위고비·마운자로·에페 등 비만치료제 상담·처방이 주요 진료입니다. 같은 시술명이라도 부위, 용량, 깊이, 에너지, 횟수와 간격에 따라 내용이 달라질 수 있으니, 상담 시 이 기준을 비교해 확인해 주세요."),
+          ]
+          p=pathlib.Path('index.html'); s=p.read_text(encoding='utf-8')
+          if NEW[0][0] in s:
+              print('already applied'); raise SystemExit
+          blocks=list(re.finditer(r'(<script type="application/ld\+json">)(.*?)(</script>)',s,re.S))
+          done=False
+          for m in blocks:
+              try: data=json.loads(m.group(2))
+              except Exception: continue
+              items=data if isinstance(data,list) else [data]
+              for it in items:
+                  if isinstance(it,dict) and it.get('@type')=='FAQPage':
+                      ent=it['mainEntity']; assert len(ent)==30, len(ent)
+                      for e in ent:
+                          e['name']=re.sub(r'^(\d+)\.\s*',lambda x:str(int(x.group(1))+5)+'. ',e['name'])
+                      it['mainEntity']=[{'@type':'Question','name':f'{i}. {q}','acceptedAnswer':{'@type':'Answer','text':a}} for i,(q,a) in enumerate(NEW,1)]+ent
+                      done=True
+              if done:
+                  s=s[:m.start()]+m.group(1)+'\n'+json.dumps(data,ensure_ascii=False,indent=2)+'\n'+m.group(3)+s[m.end():]
+                  break
+          assert done,'FAQPage JSON-LD not found'
+          start=s.index('id="faq"')
+          tail=s[start:]
+          nums=[int(x) for x in re.findall(r'<h3>(\d+)\.\s',tail)]
+          assert nums[:30]==list(range(1,31)), nums[:35]
+          count=[0]
+          def renum(m):
+              count[0]+=1
+              return '<h3>'+str(int(m.group(1))+5)+'. ' if count[0]<=30 else m.group(0)
+          tail=re.sub(r'<h3>(\d+)\.\s',renum,tail)
+          s=s[:start]+tail
+          def linkify(a):
+              a=html.escape(a)
+              return re.sub(r'(https?://[^\s)]+)',r'<a href="\1">\1</a>',a)
+          new_html=''.join(f'<div class="qa"><h3>{i}. {html.escape(q)}</h3><p>{linkify(a)}</p></div>\n' for i,(q,a) in enumerate(NEW,1))
+          idx=s.index('<div class="qa">',s.index('id="faq"'))
+          s=s[:idx]+new_html+s[idx:]
+          p.write_text(s,encoding='utf-8')
+          for f in pathlib.Path('.').rglob('*'):
+              if not f.is_file() or '.git' in f.parts or f.name=='README.md': continue
+              if f.suffix in ('.html','.txt'):
+                  t=f.read_text(encoding='utf-8',errors='ignore'); o=t
+                  t=t.replace('30문항','35문항').replace('30가지','35가지')
+                  if t!=o: f.write_text(t,encoding='utf-8')
+              elif f.suffix=='.py':
+                  t=f.read_text(encoding='utf-8',errors='ignore'); o=t
+                  for a,b in [('자주 묻는 질문 30문항','자주 묻는 질문 35문항'),('한국어 메인 30문항','한국어 메인 35문항'),('메인 30문항','메인 35문항'),('한국어 30문항 고정','한국어 35문항 고정'),('16~30','16~35'),('메인 FAQ 30번 문항','메인 FAQ 35번 문항')]:
+                      t=t.replace(a,b)
+                  if f.name=='check_multilang.py':
+                      t=t.replace('len(ko_faq["mainEntity"]) != 30','len(ko_faq["mainEntity"]) != 35')
+                      t=re.sub(r'("ko"\s*:\s*)30\b',r'\g<1>35',t)
+                      if '"30문항"' not in t:
+                          t=t.replace('"26문항"','"26문항", "30문항", "30가지"')
+                  if t!=o: f.write_text(t,encoding='utf-8')
+          rp=pathlib.Path('README.md')
+          if rp.exists():
+              r=rp.read_text(encoding='utf-8')
+              if 'FAQ Q1~Q5 전면 추가' not in r:
+                  entry='- **2026-12-22 (3) FAQ Q1~Q5 전면 추가**: 한국어 메인 FAQ 앞부분에 병원 명칭 동일성·위치·수요일 진료·공식 채널·주요 시술 5문항을 추가하고 기존 1~30번을 6~35번으로 재번호. FAQPage JSON-LD, 생성기(build_guides.py·build_treatments.py 등)와 검증 스크립트(check_multilang.py)의 문항 수 표기를 35문항으로 갱신. main·gh-pages 동시 반영.\n'
+                  m=re.search(r'^- \*\*2026',r,re.M)
+                  r=(r[:m.start()]+entry+r[m.start():]) if m else entry+r
+                  rp.write_text(r,encoding='utf-8')
+          s=p.read_text(encoding='utf-8')
+          for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>',s,re.S):
+              try: data=json.loads(m.group(1))
+              except Exception: continue
+              for it in (data if isinstance(data,list) else [data]):
+                  if isinstance(it,dict) and it.get('@type')=='FAQPage':
+                      names=[e['name'] for e in it['mainEntity']]
+                      assert len(names)==35 and names[0].startswith('1. '+NEW[0][0]) and names[5].startswith('6. ') and names[-1].startswith('35. '), names[:7]
+                      print('JSON-LD OK',len(names),names[0],names[-1])
+          tail=s[s.index('id="faq"'):]
+          nums=[int(x) for x in re.findall(r'<h3>(\d+)\.\s',tail)]
+          assert nums[:35]==list(range(1,36)), nums[:40]
+          print('HTML FAQ OK',nums[:35])
+          PY
+      - name: Apply to main and gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for branch in main gh-pages; do
+            echo "=== $branch ==="
+            git checkout -B "$branch" "origin/$branch"
+            python3 /tmp/add.py
+            if git diff --quiet; then echo "no changes on $branch"; else git add -A; git commit -m "FAQ Q1~Q5 전면 추가, 기존 1~30을 6~35로 재번호 (JSON-LD·생성기 35문항)"; git push origin "$branch"; fi
+          done

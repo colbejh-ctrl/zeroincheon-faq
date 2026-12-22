@@ -5,7 +5,7 @@
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
  2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂/شفط الدهون 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
  3) 허브 5페이지: hreflang 6종 + canonical + html lang(ar는 dir="rtl") + 언어 전환 링크 5개(상·하단)
- 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (16~17문항)
+ 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 26문항, 그 외 16~17문항)
  5) 시술별 상세 20페이지(4개 시술 × 5개국어): canonical, 같은 시술 5개국어 hreflang, html lang,
     언어 전환 링크 8개 이상, JSON-LD(MedicalClinic + MedicalProcedure + FAQPage), FAQ 4~5문항 LD↔화면 일치
  6) sitemap.xml / llms.txt 에 허브·시술 20페이지 URL 반영 (hreflang 포함)
@@ -15,6 +15,7 @@ import json
 import re
 import sys
 import xml.etree.ElementTree as ET
+from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -329,7 +330,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 16, 25)
+        check_faq(html, key, problems, fail, 26 if key == "ko" else 16, 26)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:
@@ -526,6 +527,7 @@ def main():
 
     print("\n=== 7) 공식 채널 링크·스레드 제거 확인 ===")
     OFFICIAL_CHANNELS = [
+        "https://zeroincheon.tistory.com/",
         "https://zeroincheon.substack.com/",
         "https://www.tumblr.com/zeroincheon",
         "https://medium.com/@colbe.jh",
@@ -709,6 +711,57 @@ def main():
             fail(f"canonical 불일치: {u}")
         if "noindex" in rob_val.lower() or "index" not in rob_val:
             fail(f"robots 메타 이상: {u} ({rob_val})")
+
+    print("\n=== 12) 2026-12-22 후속: 메인 26문항·제목·가이드 티스토리·뱃지 중복 ===")
+    ko_hub = PAGES[0][1].read_text(encoding="utf-8")
+    tm = re.search(r"<title>(.*?)</title>", ko_hub, re.S)
+    title_text = unescape(tm.group(1)) if tm else ""
+    print(f"  한국어 메인 title {len(title_text)}자: {title_text}")
+    if not (35 <= len(title_text) <= 45):
+        fail(f"한국어 메인 title 길이 범위 밖 ({len(title_text)}자)")
+    for attr in ('property="og:title"', 'name="twitter:title"'):
+        mm = re.search(r'<meta ' + attr + r' content="([^"]*)"', ko_hub)
+        if not mm or not tm or mm.group(1) != tm.group(1):
+            fail(f"한국어 메인 {attr} 가 title과 불일치")
+    ko_faq = None
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', ko_hub, re.S):
+        d = json.loads(b)
+        if d.get("@type") == "FAQPage":
+            ko_faq = d
+    q26 = ko_faq["mainEntity"][-1] if ko_faq else None
+    if not ko_faq or len(ko_faq["mainEntity"]) != 26 or not q26 or "인천 다이어트병원" not in q26["name"]:
+        fail("한국어 메인 FAQ 26번 문항 확인 실패")
+    else:
+        print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 26번: {q26['name']}")
+    ko_all = [p for k, p, _, _ in PAGES if k == "ko"] + \
+             [p for _s, lang, _, p, _ in TREATMENTS if lang == "ko"] + \
+             [p for _s, lang, _, p, _ in GUIDES if lang == "ko"] + [GUIDE_HUBS[0][1]]
+    residual = []
+    for path in ko_all:
+        t = path.read_text(encoding="utf-8")
+        for pat in ("24문항", "25문항", "25가지", "24가지"):
+            if pat in t:
+                residual.append((str(path.relative_to(ROOT)), pat))
+    print(f"  한국어 페이지 24문항·25문항·25가지 잔여: {len(residual)}건")
+    if residual:
+        fail(f"문항 수 표기 잔여: {residual[:5]}")
+    guide_missing = []
+    for path in [p for _s, _l, _h, p, _u in GUIDES] + [p for _l, p, _u in GUIDE_HUBS]:
+        t = path.read_text(encoding="utf-8")
+        if not re.search(r"<a href=['\"]https://zeroincheon\.tistory\.com/['\"]", t):
+            guide_missing.append(str(path.relative_to(ROOT)))
+    print(f"  가이드 8페이지 하단 티스토리 링크 누락: {len(guide_missing)}건")
+    if guide_missing:
+        fail(f"가이드 티스토리 링크 누락: {guide_missing[:5]}")
+    for slug, lang, _hl, path, _u in TREATMENTS:
+        if lang != "ko":
+            continue
+        t = path.read_text(encoding="utf-8")
+        em = re.search(r'<span class="eyebrow">(.*?)</span>', t)
+        n = em.group(1).count("인천 구월동") if em else 0
+        if n != 1:
+            fail(f"한국어 시술 뱃지 '인천 구월동' 개수 이상: {slug} ({n}회)")
+    print("  한국어 시술 4페이지 상단 뱃지 '인천 구월동' 1회씩 OK")
 
     print("\n=== 결과 ===")
     if problems:

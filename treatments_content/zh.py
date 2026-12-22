@@ -15,7 +15,7 @@ COMMON = {
     "btn_call": "电话 +82-32-435-3337",
     "btn_hub": "项目问答首页",
     "hub_name": "Zero Clinic仁川店 项目问答首页",
-    "updated": "信息基准日 2026-12-19 · 接诊时间与活动可能变更，建议来院前电话确认。",
+    "updated": "接诊时间与活动可能变更，建议来院前电话确认。",
     "toc": [
         ("summary", "核心概要"),
         ("about", "原理与特点"),
@@ -81,29 +81,13 @@ COMMON = {
     "others_hub": ("项目问答首页", "接诊时间·项目对比表·16条常见问题"),
     "clinic_sub": "接诊时间、交通方式与预约方法的说明。从仁川国际机场乘车或乘坐机场大巴约1小时。",
     "clinic_blocks": [
-        ("table", {
-            "caption": "Zero Clinic仁川店 接诊时间（2026-12-19 基准）",
-            "head": ["星期", "接诊时间", "午休时间"],
-            "rows": [
-                ["周一～周五", "10:00 ~ 20:00", "13:00 ~ 14:00"],
-                ["周三", "10:00 ~ 20:00 <span class=\"pill\">正常接诊</span>", "13:00 ~ 14:00"],
-                ["周六", "09:30 ~ 16:00", "无（连续接诊）"],
-                ["周日 · 法定节假日", "休息", "—"],
-            ],
-        }),
-        ("note", "<strong>关于周三接诊</strong> — Zero Clinic仁川店周三也和工作日一样10:00–20:00接诊。部分地图和搜索服务上仍留有把周三标为休息日的错误信息。"),
-        ("cards", [
-            ("地址", "<address class=\"addr\">仁川广域市南洞区艺术路126号，8层801室<br>（九月洞Link大厦）<br><span class=\"small\">韩语表记: 인천광역시 남동구 예술로 126, 8층 801호</span></address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">在Naver地图查看</a></p>"),
-            ("地铁", "<p>仁川1号线 <strong>仁川客运站2号出口</strong>步行<br>仁川1号线 <strong>艺术会馆站5·6号出口</strong>步行</p>"),
-            ("自驾", "<p>在导航中搜索“仁川广域市南洞区艺术路126”或“Zero Clinic仁川店”即可。可使用建筑停车场。</p>"),
-            ("从机场", "<p>从仁川国际机场乘车或乘坐机场大巴约1小时（视交通情况而定）</p>"),
-            ("电话·预约", "<p><a href=\"tel:+82324353337\">+82-32-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">前往Naver预约</a></p>"),
-        ]),
+        ('p', '<strong>接诊时间</strong> — 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · <strong>周三正常接诊</strong>。<br><strong>交通方式</strong> — 仁川1号线仁川客运站2号出口·艺术会馆站5·6号出口步行即到，可使用建筑停车场。<br><strong>预约·费用</strong> — 致电 +82-32-435-3337 或Naver预约。'),
+        ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#hours">查看接诊时间</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#location">查看交通方式</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看费用说明</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/">首页</a>'),
     ],
     "footer_line1": "<strong>Zero Clinic仁川店（제로의원 인천점）</strong> · 院长 黄熙宰 · 营业执照号 402-37-67799",
     "footer_line2": "韩国仁川广域市南洞区艺术路126号8层801室（九月洞） · 电话 +82-32-435-3337",
     "footer_line3": "接诊时间: 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · 周三正常接诊",
-    "footer_disclaimer": "美容目的的项目属于韩国健康保险不予报销的自费项目。项目效果与副作用因人而异，是否施术及施术方法在诊疗后决定。本页信息以2026-12-19为准，接诊时间、费用与活动可能变更。",
+    "footer_disclaimer": "美容目的的项目属于韩国健康保险不予报销的自费项目。项目效果与副作用因人而异，是否施术及施术方法在诊疗后决定。接诊时间、费用与活动可能变更。",
     "footer_small": "本页是将 Zero Clinic仁川店公开的诊疗信息按项目整理得便于查看的详解。接诊时间、项目对比表与16条常见问题请见{hub_link}。官方诊疗指南也可在<a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>查看，韩语·英语指南见<a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a>、<a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a>、<a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a>。 也可在<a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver博客</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>谷歌地图</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk频道</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>查看Zero Clinic仁川店。",
 }
 
@@ -180,17 +164,8 @@ PAGES["fat-dissolving"] = {
     ],
     "fee_sub": "溶脂针费用因部位数、剂量（cc）与施术次数而异，请致电 +82-32-435-3337 咨询。",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic仁川店 溶脂针费用说明（因部位、剂量、次数而异）",
-            "head": ["区分", "费用说明"],
-            "rows": [
-                ["身体ZeroCut · 面部ZeroCut", "请致电 +82-32-435-3337"],
-                ["身体ZeroThin · 身体雕塑注射", "请致电 +82-32-435-3337"],
-                ["活动·套餐·定期方案", "请致电 +82-32-435-3337 · Naver预约"],
-            ],
-        }),
-        ("p", "比较费用时，请在相同条件下核对部位数与剂量（cc）、次数与使用期限，以及包含的管理内容（饮食管理、药物处方等）。所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", '比较费用时，请在相同条件下核对部位数与剂量（cc）、次数与使用期限，以及包含的管理内容（饮食管理、药物处方等）。所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。美容目的的项目属于自费项目。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看首页费用说明</a>'),
     ],
     "faq_sub": "溶脂针咨询前最常确认的5个问题。",
     "faq": [
@@ -284,17 +259,8 @@ PAGES["onda-lifting"] = {
     ],
     "fee_sub": "Onda提升费用因部位范围、手柄构成（3mm·7mm）、总能量量与施术次数而异，请致电 +82-32-435-3337 咨询。",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic仁川店 Onda提升费用说明（因部位、能量量、次数而异）",
-            "head": ["区分", "费用说明"],
-            "rows": [
-                ["Onda提升（面部·身体）", "请致电 +82-32-435-3337"],
-                ["3mm·7mm构成及能量量", "请致电 +82-32-435-3337"],
-                ["活动·套餐·定期方案", "请致电 +82-32-435-3337 · Naver预约"],
-            ],
-        }),
-        ("p", "比较费用时，请在相同条件下核对总能量量（kJ）、3mm·7mm手柄构成、面部·身体范围。所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", '比较费用时，请在相同条件下核对总能量量（kJ）、3mm·7mm手柄构成、面部·身体范围。所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。美容目的的项目属于自费项目。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看首页费用说明</a>'),
     ],
     "faq_sub": "Onda提升咨询前最常确认的5个问题。",
     "faq": [
@@ -387,17 +353,8 @@ PAGES["obesity-medication"] = {
     ],
     "fee_sub": "减肥药物费用因药物种类、阶段（剂量）、处方期间而异，请致电 +82-32-435-3337 咨询。",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic仁川店 减肥药物费用说明（因药物、阶段、期间而异）",
-            "head": ["区分", "费用说明"],
-            "rows": [
-                ["Wegovy · Mounjaro · EPPÉ 处方", "请致电 +82-32-435-3337"],
-                ["与溶脂针·Onda提升联合构成", "请致电 +82-32-435-3337"],
-                ["活动·套餐·定期方案", "请致电 +82-32-435-3337 · Naver预约"],
-            ],
-        }),
-        ("p", "所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。是否可以开具及剂量在诊疗后决定。"),
-        ("note", "减肥药物属于韩国健康保险不予报销的自费项目，是否可以开具与费用在诊疗后决定。进行中的活动与套餐构成会随期间变化，请致电 +82-32-435-3337 或查看" + EVENT_LINK + "确认。"),
+        ("p", '所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。是否可以开具及剂量在诊疗后决定。减肥药物属于自费项目。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看首页费用说明</a>'),
     ],
     "faq_sub": "减肥药物咨询前最常确认的5个问题。",
     "faq": [
@@ -493,17 +450,8 @@ PAGES["contour-injection"] = {
     ],
     "fee_sub": "面部轮廓针费用因部位范围、剂量、施术次数而异，请致电 +82-32-435-3337 咨询。",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic仁川店 轮廓针费用说明（因部位、剂量、次数而异）",
-            "head": ["区分", "费用说明"],
-            "rows": [
-                ["面部轮廓针（双下巴·下颌线）", "请致电 +82-32-435-3337"],
-                ["面部ZeroCut（面部溶脂针）", "请致电 +82-32-435-3337"],
-                ["活动·套餐·定期方案", "请致电 +82-32-435-3337 · Naver预约"],
-            ],
-        }),
-        ("p", "所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。比较费用时，请在相同条件下核对部位范围与剂量、次数及包含的管理内容。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", '所有费用请<strong>致电 +82-32-435-3337</strong> 或通过Naver预约时咨询。比较费用时，请在相同条件下核对部位范围与剂量、次数及包含的管理内容。美容目的的项目属于自费项目。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看首页费用说明</a>'),
     ],
     "faq_sub": "面部轮廓针咨询前最常确认的5个问题。",
     "faq": [

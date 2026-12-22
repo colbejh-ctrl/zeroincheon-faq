@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
-LASTMOD = "2026-12-21"
+LASTMOD = "2026-12-22"
 
 PAGES = [
     ("ko", ROOT / "index.html", "ko", BASE),
@@ -550,12 +550,172 @@ def main():
             fail(f"llms.txt: 공식 채널 링크 누락 ({u})")
     print(f"  공식 채널 {len(OFFICIAL_CHANNELS)}종 x 페이지 {len(all_pages)}개 + llms.txt, 스레드 0건 확인")
 
+    print("\n=== 8) 2026-12-22 정비: 날짜·키워드·AI 메타·이미지·내부 링크 ===")
+    AI_PATTERNS = ["AI 검색", "AI검색", "직답", "GEO", "AEO", "인용", "검색엔진", "생성형",
+                   "AI search", "AI検索", "AI搜索", "ChatGPT", "Perplexity"]
+    ko_paths = {p for k, p, _, _ in PAGES if k == "ko"} | \
+               {p for _s, lang, _, p, _ in TREATMENTS if lang == "ko"} | \
+               {p for _s, lang, _, p, _ in GUIDES if lang == "ko"} | {GUIDE_HUBS[0][1]}
+    date_hits, ko_key_hits, ai_hits, img_hits = [], [], [], []
+    for path in all_pages:
+        html = path.read_text(encoding="utf-8")
+        visible, _ld = page_texts(html)
+        if re.search(r"20\d\d-\d\d-\d\d", visible):
+            date_hits.append(str(path.relative_to(ROOT)))
+        if path in ko_paths and "한국 " in visible:
+            ko_key_hits.append(str(path.relative_to(ROOT)))
+        for pat in AI_PATTERNS:
+            if pat in html:
+                ai_hits.append((str(path.relative_to(ROOT)), pat))
+        if "og:image" in html or "twitter:image" in html:
+            img_hits.append(str(path.relative_to(ROOT)))
+    print(f"  본문·푸터 노출 날짜(20xx-xx-xx) 잔여: {len(date_hits)}건")
+    if date_hits:
+        fail(f"노출 날짜 잔존: {date_hits[:5]}")
+    print(f"  한국어 페이지 '한국 ' 키워드 잔여: {len(ko_key_hits)}건")
+    if ko_key_hits:
+        fail(f"한국어 페이지 '한국 ' 키워드 잔존: {ko_key_hits[:5]}")
+    print(f"  전 HTML AI 인용 메타 문구 잔여: {len(ai_hits)}건")
+    if ai_hits:
+        fail(f"AI 메타 문구 잔존: {ai_hits[:5]}")
+    print(f"  og:image·twitter:image: {len(img_hits)}건")
+    if img_hits:
+        fail(f"이미지 메타 발견: {img_hits[:5]}")
+    for key, path, lang, url in PAGES:
+        html = path.read_text(encoding="utf-8")
+        bar = re.search(r'<nav class="langbar".*?</nav>', html, re.S)
+        links = re.findall(r'hreflang="(ko|en|ja|zh-Hans|ar)"', bar.group(0)) if bar else []
+        if links != ["ko", "en", "ja", "zh-Hans", "ar"]:
+            fail(f"{key}: 상단 언어바 5개 언어 누락/순서 오류 ({links})")
+        cm = re.search(r'<section id="compare">.*?\n  </section>', html, re.S)
+        seg = cm.group(0) if cm else ""
+        miss = [s for s in SLUGS if f'href="treatments/{s}/"' not in seg]
+        if miss:
+            fail(f"{key}: #compare 본문에 시술 상세 링크 누락 {miss}")
+        n_detail = len(re.findall(r'<a class="detail-link" href="treatments/[a-z-]+/">', html))
+        if n_detail < 6:
+            fail(f"{key}: 중복 FAQ 상세 안내 보기 링크 부족 ({n_detail}개)")
+    print("  허브 5곳: 상단 언어바 5개 언어(العربية 포함) OK, #compare → 시술 4페이지 링크 OK, FAQ 상세 링크 OK")
+    for slug, lang, html_lang, path, url in TREATMENTS:
+        html = path.read_text(encoding="utf-8")
+        prefix = dict((l, p) for l, _, p in LANGS)[lang]
+        hub_base = BASE + prefix
+        cm = re.search(r'<section id="clinic">.*?</section>', html, re.S)
+        fm = re.search(r'<section id="fee">.*?</section>', html, re.S)
+        if not cm or "<table" in cm.group(0):
+            fail(f"{slug}/{lang}: 위치·예약 섹션 요약화 안 됨(표 잔존/섹션 없음)")
+        else:
+            for need in (hub_base + "#hours", hub_base + "#location"):
+                if need not in cm.group(0):
+                    fail(f"{slug}/{lang}: 위치·예약 요약 누락 ({need})")
+            if "032-435-3337" not in cm.group(0) and "+82-32-435-3337" not in cm.group(0):
+                fail(f"{slug}/{lang}: 위치·예약 요약에 전화번호 누락")
+        if not fm or "<table" in fm.group(0):
+            fail(f"{slug}/{lang}: 비용 섹션 요약화 안 됨(표 잔존/섹션 없음)")
+        elif hub_base + "#price" not in fm.group(0):
+            fail(f"{slug}/{lang}: 비용 섹션 허브 링크 누락 ({hub_base}#price)")
+    print("  시술 20페이지: 하단 진료시간·오시는 길·비용 표 제거 → 2~3줄 요약 + 허브 링크 OK")
+
+    print("\n=== 9) hreflang 상호 대칭 전수 검사 (33페이지) ===")
+    groups = []
+    groups.append(("허브", [(k, hl, u, p) for k, p, hl, u in PAGES]))
+    for slug in SLUGS:
+        groups.append((f"시술/{slug}", [(lang, hl, u, p) for s, lang, hl, p, u in TREATMENTS if s == slug]))
+    for slug in GUIDE_SLUGS:
+        groups.append((f"가이드/{slug}", [(lang, hl, u, p) for s, lang, hl, p, u in GUIDES if s == slug]))
+    groups.append(("가이드목록", [(lang, lang, u, p) for lang, p, u in GUIDE_HUBS]))
+    total_links = 0
+    asym = 0
+    for gname, members in groups:
+        for lang_key, hl, url, path in members:
+            html = path.read_text(encoding="utf-8")
+            links = re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', html)
+            total_links += len(links)
+            d = {}
+            for k, v in links:
+                if k in d:
+                    fail(f"hreflang 중복 {gname} {path.relative_to(ROOT)}: {k}")
+                    asym += 1
+                d[k] = v
+            for _lk, hl2, u2, _p2 in members:
+                if d.get(hl2) != u2:
+                    fail(f"hreflang 비대칭 {gname} {path.relative_to(ROOT)}: {hl2} → {d.get(hl2)} (기대 {u2})")
+                    asym += 1
+            if d.get("x-default") != members[0][2]:
+                fail(f"hreflang x-default 오류 {gname} {path.relative_to(ROOT)}: {d.get('x-default')}")
+                asym += 1
+            expected = {hl2 for _lk, hl2, _u, _p in members} | {"x-default"}
+            for k in d:
+                if k not in expected:
+                    fail(f"hreflang 불필요 항목 {gname} {path.relative_to(ROOT)}: {k}")
+                    asym += 1
+        sample = members[0]
+        print(f"  {gname}: {len(members)}페이지 x {len(members) + 1}hreflang "
+              f"({', '.join(m[1] for m in members)}, x-default) 대칭 OK")
+    print(f"  hreflang 링크 총 {total_links}개, 비대칭·누락 {asym}건")
+
+    print("\n=== 10) JSON-LD 무결성·직전 개선 유지 확인 ===")
+    ld_errors = 0
+    clinic_nodes, sameas_sets = [], set()
+    procedure_count = 0
+    for path in all_pages:
+        html = path.read_text(encoding="utf-8")
+        for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+            try:
+                d = json.loads(b)
+            except json.JSONDecodeError as e:
+                ld_errors += 1
+                fail(f"JSON-LD 파싱 실패 {path.relative_to(ROOT)}: {e}")
+                continue
+            if d.get("@type") == "MedicalClinic":
+                clinic_nodes.append((path, d))
+                sameas_sets.add(tuple(d.get("sameAs", [])))
+            if d.get("@type") == "MedicalProcedure":
+                procedure_count += 1
+            if d.get("@type") == "FAQPage" and "dateModified" not in d:
+                fail(f"FAQPage dateModified 누락: {path.relative_to(ROOT)}")
+    print(f"  JSON-LD 문법 오류 {ld_errors}건")
+    spec_ok = sum(1 for _p, d in clinic_nodes if d.get("medicalSpecialty") == ["DietNutrition", "Dermatology"])
+    print(f"  MedicalClinic {spec_ok}/{len(clinic_nodes)} medicalSpecialty, MedicalProcedure {procedure_count}")
+    if spec_ok != len(clinic_nodes) or len(clinic_nodes) != 31:
+        fail(f"MedicalClinic medicalSpecialty/개수 불일치 ({spec_ok}/{len(clinic_nodes)})")
+    if len(sameas_sets) != 1 or len(next(iter(sameas_sets))) != 17:
+        fail(f"sameAs 불일치 ({len(sameas_sets)}종, {[len(s) for s in sameas_sets]})")
+    else:
+        print("  sameAs 17개 전 페이지 통일 OK")
+    ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
+    expect_alt = ["제로클리닉 인천점", "제로클리닉 인천구월", "제로의원 인천구월", "Zero Clinic Incheon"]
+    if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:
+        fail(f"한국어 메인 alternateName 불일치 ({ko_clinic[0].get('alternateName') if ko_clinic else None})")
+    else:
+        print("  한국어 메인 alternateName 4개 유지 OK")
+
+    print("\n=== 11) 미색인 점검 대상 2 URL: sitemap·canonical·robots ===")
+    sm_root = ET.parse(ROOT / "sitemap.xml").getroot()
+    sm_locs = [e.text for e in sm_root.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    for u in (BASE + "treatments/fat-dissolving/", BASE + "treatments/onda-lifting/"):
+        p = ROOT / u[len(BASE):] / "index.html"
+        html = p.read_text(encoding="utf-8")
+        in_sm = u in sm_locs
+        can = re.search(r'<link rel="canonical" href="([^"]+)">', html)
+        rob = re.search(r'<meta name="robots" content="([^"]+)">', html)
+        can_ok = bool(can) and can.group(1) == u
+        rob_val = rob.group(1) if rob else ""
+        print(f"  {u}: sitemap={'포함' if in_sm else '없음'}, canonical={'일치' if can_ok else '불일치'}, "
+              f"robots='{rob_val}'")
+        if not in_sm:
+            fail(f"sitemap 누락: {u}")
+        if not can_ok:
+            fail(f"canonical 불일치: {u}")
+        if "noindex" in rob_val.lower() or "index" not in rob_val:
+            fail(f"robots 메타 이상: {u} ({rob_val})")
+
     print("\n=== 결과 ===")
     if problems:
         print(f"FAIL — 문제 {len(problems)}건")
         return 1
     print("PASS — 금액 0건, 금지 표현 0건, 허브·시술 20·가이드 6페이지 hreflang·canonical OK, "
-          "FAQ 문장 100% 일치, sitemap·llms.txt 반영")
+          "FAQ 문장 100% 일치, sitemap·llms.txt 반영, 노출 날짜·한국 키워드·AI 메타·이미지 0건, hreflang 대칭 33/33")
     return 0
 
 

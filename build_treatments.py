@@ -202,7 +202,7 @@ def build_page(lang, slug):
         "inLanguage": html_lang,
         "name": page["faq_name"],
         "about": {"@id": url + "#procedure"},
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-22",
         "mainEntity": [
             {
                 "@type": "Question",

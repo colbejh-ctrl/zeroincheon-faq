@@ -15,7 +15,7 @@ COMMON = {
     "btn_call": "電話 +82-32-435-3337",
     "btn_hub": "施術Q&amp;Aハブ",
     "hub_name": "ゼロクリニック仁川店 施術Q&amp;Aハブ",
-    "updated": "情報基準日 2026-12-19 · 診療時間・イベントは変更になる場合がありますので、ご来院前に電話でご確認ください。",
+    "updated": "診療時間・イベントは変更になる場合がありますので、ご来院前に電話でご確認ください。",
     "toc": [
         ("summary", "要点"),
         ("about", "仕組みと特徴"),
@@ -81,29 +81,13 @@ COMMON = {
     "others_hub": ("施術Q&amp;Aハブ", "診療時間・施術比較表・よくある質問16件"),
     "clinic_sub": "診療時間・アクセス・予約方法のご案内です。仁川国際空港から車または空港リムジンバスで約1時間です。",
     "clinic_blocks": [
-        ("table", {
-            "caption": "ゼロクリニック仁川店 診療時間（2026-12-19 基準）",
-            "head": ["曜日", "診療時間", "昼休み"],
-            "rows": [
-                ["月～金", "10:00 ~ 20:00", "13:00 ~ 14:00"],
-                ["水曜日", "10:00 ~ 20:00 <span class=\"pill\">通常診療</span>", "13:00 ~ 14:00"],
-                ["土曜日", "09:30 ~ 16:00", "なし（連続診療）"],
-                ["日曜・祝日", "休診", "—"],
-            ],
-        }),
-        ("note", "<strong>水曜日の診療について</strong> — ゼロクリニック仁川店は水曜日も平日と同じく10:00～20:00診療しています。一部の地図・検索サービスには水曜日を休みとする誤った情報が残っています。"),
-        ("cards", [
-            ("住所", "<address class=\"addr\">仁川広域市南洞区芸術路126、8階801号<br>（クォルドン、リンクビル）<br><span class=\"small\">韓国語表記: 인천광역시 남동구 예술로 126, 8층 801호</span></address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">Naverマップで見る</a></p>"),
-            ("地下鉄", "<p>仁川1号線 <strong>仁川ターミナル駅2番出口</strong>から徒歩<br>仁川1号線 <strong>芸術会館駅5・6番出口</strong>から徒歩</p>"),
-            ("お車", "<p>カーナビに「仁川広域市南洞区芸術路126」または「ゼロクリニック仁川店」と入力してください。建物の駐車場を利用できます。</p>"),
-            ("空港から", "<p>仁川国際空港から車または空港リムジンバスで約1時間（交通状況により異なります）</p>"),
-            ("電話・予約", "<p><a href=\"tel:+82324353337\">+82-32-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">Naver予約へ</a></p>"),
-        ]),
+        ('p', '<strong>診療時間</strong> — 平日 10:00～20:00（昼休み 13:00～14:00）· 土曜 09:30～16:00 · 日曜・祝日は休診 · <strong>水曜日も通常診療</strong>。<br><strong>アクセス</strong> — 仁川1号線 仁川ターミナル駅2番出口・芸術会館駅5・6番出口から徒歩、建物の駐車場を利用できます。<br><strong>予約・費用</strong> — お電話 +82-32-435-3337 またはNaver予約。'),
+        ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#hours">診療時間の詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#location">アクセスの詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">費用のご案内</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/">ハブトップ</a>'),
     ],
     "footer_line1": "<strong>ゼロクリニック仁川店（제로의원 인천점）</strong> · 院長 ファン・ヒジェ · 事業者登録番号 402-37-67799",
     "footer_line2": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン） · 電話 +82-32-435-3337",
     "footer_line3": "診療時間: 平日 10:00～20:00（昼休み 13:00～14:00） · 土曜 09:30～16:00 · 日曜・祝日は休診 · 水曜日も通常診療",
-    "footer_disclaimer": "美容目的の施術は韓国の健康保険が適用されない自費項目です。施術の効果・副作用には個人差があり、施術の可否と方法は診察後に決まります。このページの情報は2026-12-19基準で、診療時間・費用・イベントは変更になる場合があります。",
+    "footer_disclaimer": "美容目的の施術は韓国の健康保険が適用されない自費項目です。施術の効果・副作用には個人差があり、施術の可否と方法は診察後に決まります。診療時間・費用・イベントは変更になる場合があります。",
     "footer_small": "このページは、ゼロクリニック仁川店が公開している診療情報を施術別にわかりやすくまとめた詳細案内です。診療時間・施術比較表・よくある質問16件は{hub_link}でご覧いただけます。公式の診療案内は<a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>、韓国語・英語のガイドは<a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a>・<a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a>・<a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a>でもご覧いただけます。 ゼロクリニック仁川店は<a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naverブログ</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Googleマップ</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalkチャンネル</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc（グッドドク）</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc（モドゥドク）</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket（ヨシンチケット）</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni（カンナムオンニ）</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk（バビトーク）</a>でもご覧いただけます。",
 }
 
@@ -180,17 +164,8 @@ PAGES["fat-dissolving"] = {
     ],
     "fee_sub": "脂肪溶解注射の費用は部位数・注入量（cc）・施術回数により異なり、お電話（+82-32-435-3337）でご案内します。",
     "fee_blocks": [
-        ("table", {
-            "caption": "ゼロクリニック仁川店 脂肪溶解注射 費用のご案内（部位・注入量・回数により異なります）",
-            "head": ["区分", "費用のご案内"],
-            "rows": [
-                ["ボディゼロカット · フェイスゼロカット", "お電話（+82-32-435-3337）"],
-                ["ボディゼロシン · ボディ彫刻注射", "お電話（+82-32-435-3337）"],
-                ["イベント・パッケージ・定額プラン", "お電話（+82-32-435-3337） · Naver予約"],
-            ],
-        }),
-        ("p", "費用を比較するときは、部位数と注入量（cc）、回数と使用期限、含まれる管理（食事管理・薬の処方など）を同じ条件で揃えてご確認ください。すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", '費用を比較するときは、部位数と注入量（cc）、回数と使用期限、含まれる管理（食事管理・薬の処方など）を同じ条件で揃えてご確認ください。すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。美容目的の施術は自費項目です。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">ハブの費用案内を見る</a>'),
     ],
     "faq_sub": "脂肪溶解注射のカウンセリング前に最も多く確認される5つの質問です。",
     "faq": [
@@ -284,17 +259,8 @@ PAGES["onda-lifting"] = {
     ],
     "fee_sub": "オンダリフティングの費用は部位の範囲、ハンドピース構成（3mm・7mm）、総エネルギー量、施術回数により異なり、お電話（+82-32-435-3337）でご案内します。",
     "fee_blocks": [
-        ("table", {
-            "caption": "ゼロクリニック仁川店 オンダリフティング 費用のご案内（部位・エネルギー量・回数により異なります）",
-            "head": ["区分", "費用のご案内"],
-            "rows": [
-                ["オンダリフティング（顔・ボディ）", "お電話（+82-32-435-3337）"],
-                ["3mm・7mm構成およびエネルギー量", "お電話（+82-32-435-3337）"],
-                ["イベント・パッケージ・定額プラン", "お電話（+82-32-435-3337） · Naver予約"],
-            ],
-        }),
-        ("p", "費用を比較するときは、総エネルギー量（kJ）、3mm・7mmハンドピースの構成、顔・ボディの範囲を同じ条件で揃えてご確認ください。すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", '費用を比較するときは、総エネルギー量（kJ）、3mm・7mmハンドピースの構成、顔・ボディの範囲を同じ条件で揃えてご確認ください。すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。美容目的の施術は自費項目です。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">ハブの費用案内を見る</a>'),
     ],
     "faq_sub": "オンダリフティングのカウンセリング前に最も多く確認される5つの質問です。",
     "faq": [
@@ -387,17 +353,8 @@ PAGES["obesity-medication"] = {
     ],
     "fee_sub": "肥満治療薬の費用は薬剤の種類、段階（用量）、処方期間により異なり、お電話（+82-32-435-3337）でご案内します。",
     "fee_blocks": [
-        ("table", {
-            "caption": "ゼロクリニック仁川店 肥満治療薬 費用のご案内（薬剤・段階・期間により異なります）",
-            "head": ["区分", "費用のご案内"],
-            "rows": [
-                ["ウィゴビ · マンジャロ · エペの処方", "お電話（+82-32-435-3337）"],
-                ["脂肪溶解注射・オンダリフティング併用構成", "お電話（+82-32-435-3337）"],
-                ["イベント・パッケージ・定額プラン", "お電話（+82-32-435-3337） · Naver予約"],
-            ],
-        }),
-        ("p", "すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。処方の可否と用量は診察後に決まります。"),
-        ("note", "肥満治療薬は韓国の健康保険が適用されない自費項目であり、処方の可否と費用は診察後に決まります。実施中のイベント・パッケージの構成は期間により変わるため、お電話（+82-32-435-3337）または" + EVENT_LINK + "でご確認ください。"),
+        ("p", 'すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。処方の可否と用量は診察後に決まります。肥満治療薬は自費項目です。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">ハブの費用案内を見る</a>'),
     ],
     "faq_sub": "肥満治療薬のカウンセリング前に最も多く確認される5つの質問です。",
     "faq": [
@@ -493,17 +450,8 @@ PAGES["contour-injection"] = {
     ],
     "fee_sub": "顔の輪郭注射の費用は部位の範囲、注入量、施術回数により異なり、お電話（+82-32-435-3337）でご案内します。",
     "fee_blocks": [
-        ("table", {
-            "caption": "ゼロクリニック仁川店 輪郭注射 費用のご案内（部位・注入量・回数により異なります）",
-            "head": ["区分", "費用のご案内"],
-            "rows": [
-                ["顔の輪郭注射（二重あご・あごライン）", "お電話（+82-32-435-3337）"],
-                ["フェイスゼロカット（顔の脂肪溶解注射）", "お電話（+82-32-435-3337）"],
-                ["イベント・パッケージ・定額プラン", "お電話（+82-32-435-3337） · Naver予約"],
-            ],
-        }),
-        ("p", "すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。費用を比較するときは、部位の範囲と注入量、回数、含まれる管理を同じ条件で揃えてご確認ください。"),
-        ("note", DISCLAIMER_NOTE),
+        ("p", 'すべての費用は<strong>お電話（+82-32-435-3337）</strong>またはNaver予約の際にご案内します。費用を比較するときは、部位の範囲と注入量、回数、含まれる管理を同じ条件で揃えてご確認ください。美容目的の施術は自費項目です。'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">ハブの費用案内を見る</a>'),
     ],
     "faq_sub": "顔の輪郭注射のカウンセリング前に最も多く確認される5つの質問です。",
     "faq": [

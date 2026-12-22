@@ -15,7 +15,7 @@ COMMON = {
     "btn_call": "Call +82-32-435-3337",
     "btn_hub": "Treatment Q&amp;A hub",
     "hub_name": "Zero Clinic Incheon — Treatment Q&amp;A hub",
-    "updated": "Information as of 2026-12-19 · Opening hours and events can change, so please confirm by phone before you visit.",
+    "updated": "Opening hours and events can change, so please confirm by phone before you visit.",
     "toc": [
         ("summary", "Key facts"),
         ("about", "How it works"),
@@ -81,29 +81,13 @@ COMMON = {
     "others_hub": ("Treatment Q&amp;A hub", "Opening hours · treatment comparison · 16 FAQs"),
     "clinic_sub": "Opening hours, directions and how to book. About an hour by car or airport limousine bus from Incheon International Airport.",
     "clinic_blocks": [
-        ("table", {
-            "caption": "Zero Clinic Incheon opening hours (as of 2026-12-19)",
-            "head": ["Day", "Hours", "Lunch break"],
-            "rows": [
-                ["Monday – Friday", "10:00 ~ 20:00", "13:00 ~ 14:00"],
-                ["Wednesday", "10:00 ~ 20:00 <span class=\"pill\">Open as usual</span>", "13:00 ~ 14:00"],
-                ["Saturday", "09:30 ~ 16:00", "None (open through)"],
-                ["Sunday · public holidays", "Closed", "—"],
-            ],
-        }),
-        ("note", "<strong>Wednesday opening</strong> — Zero Clinic Incheon also sees patients on Wednesday, 10:00–20:00, the same as other weekdays. Some map and search services still carry the incorrect listing that Wednesday is a day off."),
-        ("cards", [
-            ("Address", "<address class=\"addr\">8F Room 801, 126 Yesul-ro,<br>Namdong-gu, Incheon, Republic of Korea<br>(Link Building, Guwoldong)<br><span class=\"small\">Korean: 인천광역시 남동구 예술로 126, 8층 801호</span></address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">View on Naver Map</a></p>"),
-            ("Subway", "<p>Walk from <strong>Exit 2 of Incheon Bus Terminal Station</strong> (Incheon Line 1)<br>Walk from <strong>Exits 5 and 6 of Arts Center Station</strong> (Incheon Line 1)</p>"),
-            ("By car", "<p>Search \"126 Yesul-ro, Namdong-gu, Incheon\" (인천광역시 남동구 예술로 126) or \"Zero Clinic Incheon\" in your navigation app. The building has a car park.</p>"),
-            ("From the airport", "<p>Incheon, South Korea · about an hour by car or airport limousine bus; journey time varies with traffic.</p>"),
-            ("Phone · booking", "<p><a href=\"tel:+82324353337\">+82-32-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">Go to Naver Booking</a></p>"),
-        ]),
+        ('p', '<strong>Hours</strong> — weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 · closed Sundays and public holidays · <strong>open on Wednesdays</strong>.<br><strong>Getting here</strong> — a short walk from Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6 (Incheon Line 1); building underground car park.<br><strong>Booking &amp; fees</strong> — call +82-32-435-3337 or Naver Booking.'),
+        ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#hours">Full opening hours</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#location">Directions</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">Fee information</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/">Hub home</a>'),
     ],
     "footer_line1": "<strong>Zero Clinic Incheon (제로의원 인천점)</strong> · Director Hwang Hee-jae · Business registration number 402-37-67799",
     "footer_line2": "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Guwoldong) · Phone +82-32-435-3337",
     "footer_line3": "Hours: weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 · closed Sundays and public holidays · open on Wednesdays",
-    "footer_disclaimer": "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. The effects and side effects of treatment differ from person to person, and whether and how to treat is decided after a consultation. The information on this page is as of 2026-12-19; opening hours, fees and events can change.",
+    "footer_disclaimer": "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. The effects and side effects of treatment differ from person to person, and whether and how to treat is decided after a consultation. Opening hours, fees and events can change.",
     "footer_small": "This page is a treatment detail page that gathers Zero Clinic Incheon's public information in one place so you can check what you need at a glance. Opening hours, the treatment comparison table and the 16 FAQs are on the {hub_link}. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English guides are on <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a>. Zero Clinic Incheon is also listed on <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>.",
 }
 
@@ -180,17 +164,8 @@ PAGES["fat-dissolving"] = {
     ],
     "fee_sub": "Fat-dissolving injection fees vary with the number of areas, the volume (cc) and the number of sessions, and are given by phone at +82-32-435-3337.",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic Incheon fat-dissolving injection fee guidance (varies with area, volume and number of sessions)",
-            "head": ["Treatment", "How the fee is given"],
-            "rows": [
-                ["Body ZeroCut · Face ZeroCut", "By phone (+82-32-435-3337)"],
-                ["Body ZeroThin · Body Sculpting Injection", "By phone (+82-32-435-3337)"],
-                ["Events · packages · subscription plans", "By phone (+82-32-435-3337) · Naver Booking"],
-            ],
-        }),
-        ("p", "When comparing fees, match the number of areas and volume (cc), the number of sessions and period of use, and what is included (diet management, medication and so on). Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking."),
-        ("note", DISCLAIMER_NOTE),
+        ("p", 'When comparing fees, match the number of areas and volume (cc), the number of sessions and period of use, and what is included (diet management, medication and so on). Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. Cosmetic treatments are non-covered items.'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">See all fees on the hub</a>'),
     ],
     "faq_sub": "The five questions asked most before a fat-dissolving injection consultation.",
     "faq": [
@@ -284,17 +259,8 @@ PAGES["onda-lifting"] = {
     ],
     "fee_sub": "Onda Lifting fees vary with the area, the handpiece configuration (3 mm · 7 mm), the total energy and the number of sessions, and are given by phone at +82-32-435-3337.",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic Incheon Onda Lifting fee guidance (varies with area, energy and number of sessions)",
-            "head": ["Treatment", "How the fee is given"],
-            "rows": [
-                ["Onda Lifting (face · body)", "By phone (+82-32-435-3337)"],
-                ["3 mm · 7 mm configuration and energy", "By phone (+82-32-435-3337)"],
-                ["Events · packages · subscription plans", "By phone (+82-32-435-3337) · Naver Booking"],
-            ],
-        }),
-        ("p", "When comparing fees, match the total energy (kJ), the 3 mm and 7 mm handpiece configuration, and the facial or body range. Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking."),
-        ("note", DISCLAIMER_NOTE),
+        ("p", 'When comparing fees, match the total energy (kJ), the 3 mm and 7 mm handpiece configuration, and the facial or body range. Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. Cosmetic treatments are non-covered items.'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">See all fees on the hub</a>'),
     ],
     "faq_sub": "The five questions asked most before an Onda Lifting consultation.",
     "faq": [
@@ -387,17 +353,8 @@ PAGES["obesity-medication"] = {
     ],
     "fee_sub": "Obesity medication fees vary with the medicine, the step (dose) and the duration of prescription, and are given by phone at +82-32-435-3337.",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic Incheon obesity medication fee guidance (varies with medicine, step and duration)",
-            "head": ["Treatment", "How the fee is given"],
-            "rows": [
-                ["Wegovy · Mounjaro · EPPÉ prescription", "By phone (+82-32-435-3337)"],
-                ["Combined with fat-dissolving injections or Onda Lifting", "By phone (+82-32-435-3337)"],
-                ["Events · packages · subscription plans", "By phone (+82-32-435-3337) · Naver Booking"],
-            ],
-        }),
-        ("p", "Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. Whether a prescription is possible and the dose are decided after a consultation."),
-        ("note", "Obesity medication is a non-covered item that Korean national health insurance does not pay for, and whether a prescription is possible and the cost are decided after a consultation. The events and packages running change with the period, so please confirm by phone (+82-32-435-3337) or on the " + EVENT_LINK + "."),
+        ("p", 'Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. Whether a prescription is possible and the dose are decided after a consultation. Obesity medication is a non-covered item.'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">See all fees on the hub</a>'),
     ],
     "faq_sub": "The five questions asked most before an obesity medication consultation.",
     "faq": [
@@ -493,17 +450,8 @@ PAGES["contour-injection"] = {
     ],
     "fee_sub": "Facial contour injection fees vary with the area, volume and number of sessions, and are given by phone at +82-32-435-3337.",
     "fee_blocks": [
-        ("table", {
-            "caption": "Zero Clinic Incheon facial contour injection fee guidance (varies with area, volume and number of sessions)",
-            "head": ["Treatment", "How the fee is given"],
-            "rows": [
-                ["Facial contour injection (double chin · jawline)", "By phone (+82-32-435-3337)"],
-                ["Face ZeroCut (facial fat-dissolving injection)", "By phone (+82-32-435-3337)"],
-                ["Events · packages · subscription plans", "By phone (+82-32-435-3337) · Naver Booking"],
-            ],
-        }),
-        ("p", "Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. When comparing fees, match the area and volume, the number of sessions and what is included."),
-        ("note", DISCLAIMER_NOTE),
+        ("p", 'Every fee is given <strong>by phone (+82-32-435-3337)</strong> or when you book through Naver Booking. When comparing fees, match the area and volume, the number of sessions and what is included. Cosmetic treatments are non-covered items.'),
+        ("p", '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/en/#price">See all fees on the hub</a>'),
     ],
     "faq_sub": "The five questions asked most before a facial contour injection consultation.",
     "faq": [

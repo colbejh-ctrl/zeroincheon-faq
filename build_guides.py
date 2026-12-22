@@ -18,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
-LASTMOD = "2026-12-21"
+LASTMOD = "2026-12-22"
 SLUGS = ["female-doctor", "hours-wednesday-night", "songdo-cheongna-nonhyeon"]
 LANGS = ["ko", "en"]
 PREFIX = {"ko": "", "en": "en/"}
@@ -123,14 +123,14 @@ COMMON = {
         "btn_booking": "네이버 예약",
         "btn_call": "전화 032-435-3337",
         "btn_hub": "시술 Q&amp;A 허브",
-        "updated": "정보 기준일 2026-12-21 · 진료시간과 소요 시간은 변경될 수 있으니 방문 전 전화 확인을 권합니다.",
+        "updated": "진료시간과 소요 시간은 변경될 수 있으니 방문 전 전화 확인을 권합니다.",
         "hub_name": "제로의원 인천점 시술 Q&amp;A",
         "footer_small": "이 페이지는 제로의원 인천점이 공개한 진료 정보를 상황별로 알기 쉽게 정리한 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천점 시술 Q&amp;A 허브</a>에서 볼 수 있습니다. 공식 진료 안내는 <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, 국문·영문 안내는 <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a>에서도 볼 수 있습니다. 그 밖에도 <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>에서도 제로의원 인천점을 확인할 수 있습니다.",
         "footer_info": [
             "<strong>제로의원 인천점</strong> · 대표원장 황희재 · 사업자등록번호 402-37-67799",
-            "한국 인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
+            "인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
             "진료시간: 평일 10:00~20:00 (점심 13:00~14:00) · 토요일 09:30~16:00 (점심시간 없이) · 일요일·공휴일 휴진 · 수요일 정상 진료",
-            "미용 목적 시술은 건강보험이 적용되지 않는 비급여 항목입니다. 시술의 효과와 부작용은 개인에 따라 다르며, 시술 여부와 방법은 진료 후 결정됩니다. 이 페이지의 정보는 2026-12-21 기준이며, 진료시간·비용·이벤트는 변경될 수 있습니다.",
+            "미용 목적 시술은 건강보험이 적용되지 않는 비급여 항목입니다. 시술의 효과와 부작용은 개인에 따라 다르며, 시술 여부와 방법은 진료 후 결정됩니다. 진료시간·비용·이벤트는 변경될 수 있습니다.",
         ],
         "hero_facts": [
             ("주소", "인천 남동구 예술로 126<br>8층 801호 (구월동)"),
@@ -140,7 +140,7 @@ COMMON = {
         ],
         "clinic_sub": "진료시간과 오시는 길, 예약 방법을 안내합니다.",
         "clinic_table": {
-            "caption": "제로의원 인천점 진료시간 (2026-12-21 기준)",
+            "caption": "제로의원 인천점 진료시간",
             "head": ["요일", "진료시간", "점심시간"],
             "rows": [
                 ["월 ~ 금", "10:00 ~ 20:00", "13:00 ~ 14:00"],
@@ -187,14 +187,14 @@ COMMON = {
         "btn_booking": "Naver Booking",
         "btn_call": "Call +82-32-435-3337",
         "btn_hub": "Treatment Q&amp;A hub",
-        "updated": "Information as of 2026-12-21. Hours and travel times can change — please call before visiting.",
+        "updated": "Hours and travel times can change — please call before visiting.",
         "hub_name": "Zero Clinic Incheon Treatment Q&amp;A",
         "footer_small": "This page is a situation guide that brings together Zero Clinic Incheon's public information so you can check what you need at a glance. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English guides are on <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a>. Zero Clinic Incheon is also listed on <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>.",
         "footer_info": [
             "<strong>Zero Clinic Incheon</strong> · Director Hwang Hee-jae · Business registration No. 402-37-67799",
             "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong) · Tel +82-32-435-3337",
             "Hours: weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 (no lunch break) · closed Sundays and Korean public holidays · open on Wednesdays",
-            "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. Results and side effects vary from person to person, and whether to proceed is decided after consultation. Information on this page is as of 2026-12-21; hours and fees can change.",
+            "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. Results and side effects vary from person to person, and whether to proceed is decided after consultation. Hours and fees can change.",
         ],
         "hero_facts": [
             ("Address", "8F Room 801, 126 Yesul-ro<br>Namdong-gu, Incheon"),
@@ -204,7 +204,7 @@ COMMON = {
         ],
         "clinic_sub": "Opening hours, how to get here and how to book.",
         "clinic_table": {
-            "caption": "Zero Clinic Incheon opening hours (as of 2026-12-21)",
+            "caption": "Zero Clinic Incheon opening hours",
             "head": ["Day", "Hours", "Lunch break"],
             "rows": [
                 ["Mon – Fri", "10:00 – 20:00", "13:00 – 14:00"],
@@ -464,7 +464,7 @@ HOURS = {
                 "sub": "요일별 진료시간과 점심시간입니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "제로의원 인천점 진료시간 (2026-12-21 기준)",
+                        "caption": "제로의원 인천점 진료시간",
                         "head": ["요일", "진료시간", "점심시간"],
                         "rows": [
                             ["월 ~ 금", "10:00 ~ 20:00", "13:00 ~ 14:00"],
@@ -582,7 +582,7 @@ HOURS = {
                 "sub": "Opening hours and lunch break by day.",
                 "blocks": [
                     ["table", {
-                        "caption": "Zero Clinic Incheon opening hours (as of 2026-12-21)",
+                        "caption": "Zero Clinic Incheon opening hours",
                         "head": ["Day", "Hours", "Lunch break"],
                         "rows": [
                             ["Mon – Fri", "10:00 – 20:00", "13:00 – 14:00"],
@@ -946,10 +946,10 @@ COMMUTE = {
             },
             {
                 "id": "incheon", "num": "03", "title": "인천 전 권역에서 오는 길",
-                "sub": "인천 1호선·인천 2호선·공항철도·수인분당선·버스 동선입니다. 소요 시간은 2026-12-22 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
+                "sub": "인천 1호선·인천 2호선·공항철도·수인분당선·버스 동선입니다. 소요 시간은 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "인천 전 권역 → 제로의원 인천점 (대중교통 소요 시간 · 2026-12-22 조회)",
+                        "caption": "인천 전 권역 → 제로의원 인천점 (대중교통 소요 시간)",
                         "head": ["출발 지역", "대중교통 동선", "소요 시간(도보 포함)"],
                         "rows": [
                             ["남동구 구월동", "인천터미널역 2번 출구 도보 약 5분 · 예술회관역 5·6번 출구 도보 약 3분", "도보 3~5분"],
@@ -967,7 +967,7 @@ COMMUTE = {
                             ["남동구 논현동", "수인분당선 인천논현역 → 원인재역 3정거장(약 6분) → 인천 1호선 4정거장(약 7분) → 인천터미널역 → 도보 약 6분", "약 30분 안팎"],
                         ],
                     }],
-                    ["note", "<strong>자가용(인천 전 권역)</strong> — 동춘역 약 12분 · 주안역 약 14분 · 인천논현역 약 24분 · 부평역 약 27분 · 인천대입구역(송도) 약 28분 · 은계지구 약 32분 · 계양역·청라국제도시역·검암역은 고속도로 이용 시 약 40~60분 안팎(2026-12-22 11:00 도착 기준 Google Maps, 교통 상황에 따라 달라짐). 건물 지하 주차장은 무료입니다."],
+                    ["note", "<strong>자가용(인천 전 권역)</strong> — 동춘역 약 12분 · 주안역 약 14분 · 인천논현역 약 24분 · 부평역 약 27분 · 인천대입구역(송도) 약 28분 · 은계지구 약 32분 · 계양역·청라국제도시역·검암역은 고속도로 이용 시 약 40~60분 안팎(11:00 도착 기준 Google Maps, 교통 상황에 따라 달라짐). 건물 지하 주차장은 무료입니다."],
                 ],
             },
             {
@@ -975,7 +975,7 @@ COMMUTE = {
                 "sub": "시흥 정왕·배곧·은계, 안산 중앙·고잔, 부천 중동·상동·부천역·소사, 광명(철산·하안·소하·광명역), 김포에서 오는 동선입니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "경기도 인접 지역 → 제로의원 인천점 (대중교통 소요 시간 · 2026-12-22 조회)",
+                        "caption": "경기도 인접 지역 → 제로의원 인천점 (대중교통 소요 시간)",
                         "head": ["출발 지역", "대중교통 동선", "소요 시간(도보 포함)"],
                         "rows": [
                             ["시흥 정왕", "정왕역(수인분당선) → 원인재역 8정거장(약 19분) → 인천 1호선 원인재역 → 인천터미널역 4정거장(약 6분) → 도보 약 6분", "약 43분"],
@@ -996,7 +996,7 @@ COMMUTE = {
                             ["김포 구래", "구래역(김포골드라인) → 김포공항역 8정거장(약 29분) → 공항철도 김포공항역 → 계양역 1정거장(약 6분) → 인천 1호선 계양역 → 인천터미널역 16정거장(약 32분) → 도보 약 6분", "약 81분"],
                         ],
                     }],
-                    ["note", "<strong>자가용(경기도 인접 지역)</strong> — 광명역 약 31분 · 하안동 약 32분 · 소하동 약 35분 · 광명사거리역 약 37분 · 철산역 약 42분 · 부천역 약 37분 · 정왕역 약 37분 · 부천시청역 약 40분 · 안산 중앙역 약 42분 · 배곧 약 28분 · 은계 약 32분 · 김포 구래역 약 61분(2026-12-22 11:00 도착 기준 Google Maps · 교통 상황에 따라 달라짐). 부천·광명에서는 수도권제1순환고속도로(장수IC)와 제2경인고속도로(남동IC), 무네미로·인주대로·예술로 동선을 주로 이용합니다."],
+                    ["note", "<strong>자가용(경기도 인접 지역)</strong> — 광명역 약 31분 · 하안동 약 32분 · 소하동 약 35분 · 광명사거리역 약 37분 · 철산역 약 42분 · 부천역 약 37분 · 정왕역 약 37분 · 부천시청역 약 40분 · 안산 중앙역 약 42분 · 배곧 약 28분 · 은계 약 32분 · 김포 구래역 약 61분(11:00 도착 기준 Google Maps · 교통 상황에 따라 달라짐). 부천·광명에서는 수도권제1순환고속도로(장수IC)와 제2경인고속도로(남동IC), 무네미로·인주대로·예술로 동선을 주로 이용합니다."],
                     ["h3", "광명(철산·하안·소하·광명역)에서 오는 길 — 정리"],
                     ["p", "광명에서는 7호선(철산역·광명사거리역), 경인선 1호선(광명역·구로역 환승), 버스(하안동 504번, 소하동 3001번·36번), 자가용으로 올 수 있습니다. 철산역에서는 7호선으로 부평구청역까지 12정거장(약 26분) 간 뒤 인천 1호선으로 환승해 인천터미널역까지 8정거장(약 16분) 이동하면 도보 약 6분으로 병원에 닿습니다(약 52분). 광명사거리역은 약 47분, 광명역에서는 경인선 1호선으로 구로역·부평역을 거쳐 인천 1호선으로 환승해 약 75분이 걸립니다. 하안동은 504번 버스로 철산역까지 간 뒤 7호선·인천 1호선을 환승해 약 75분, 소하동은 3001번·36번 버스로 약 100~105분이 걸리므로 자가용을 권합니다. 자가용은 광명역 약 31분, 하안동 약 32분, 소하동 약 35분, 광명사거리역 약 37분, 철산역 약 42분(제2경인고속도로 남동IC 방면, 교통 상황에 따라 다름)이며 건물 지하 주차장(무료)을 이용할 수 있습니다."],
                     ["h3", "부천에서 오는 길 — 정리"],
@@ -1007,10 +1007,10 @@ COMMUTE = {
             },
             {
                 "id": "seoul", "num": "05", "title": "서울 전역에서 오는 길",
-                "sub": "강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항 등 서울 주요 거점에서 오는 동선입니다. 소요 시간은 2026-12-22 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
+                "sub": "강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항 등 서울 주요 거점에서 오는 동선입니다. 소요 시간은 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "서울 주요 거점 → 제로의원 인천점 (대중교통 소요 시간 · 2026-12-22 조회)",
+                        "caption": "서울 주요 거점 → 제로의원 인천점 (대중교통 소요 시간)",
                         "head": ["출발 지역", "대중교통 동선", "소요 시간(도보 포함)"],
                         "rows": [
                             ["강남·서초", "2호선 강남역 → 신도림역 12정거장(약 27분) → 1호선 신도림역 → 부평역 6정거장(약 22분) → 인천 1호선 부평역 → 인천터미널역 6정거장(약 12분) → 도보 약 6분", "약 77분"],
@@ -1027,17 +1027,17 @@ COMMUTE = {
                             ["노원·도봉", "4호선 노원역 → 서울역 15정거장(약 32분) → 공항철도 서울역 → 계양역 6정거장(약 29분) → 인천 1호선 계양역 → 인천터미널역 16정거장(약 32분) · 또는 7호선 노원역 → 부평구청역 46정거장 → 인천 1호선", "약 116~119분"],
                         ],
                     }],
-                    ["note", "<strong>자가용(서울)</strong> — 강남역 약 55분 · 잠실역 약 67분 · 여의도역 약 60분 · 서울역 약 70분 · 시청역 약 75분 · 홍대입구역 약 70분 · 신촌역 약 82분 · 신도림역 약 54분 · 구로디지털단지역 약 56분 · 김포공항역 약 60분 · 용산역 약 63분 · 노원역 약 95분(2026-12-22 11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 강남·서초는 경부고속도로·강남순환로·서해안고속도로·제2경인고속도로(남동IC), 서울 도심은 1호선·공항철도 방면 도로와 제2경인고속도로(남동IC)를 주로 이용합니다."],
+                    ["note", "<strong>자가용(서울)</strong> — 강남역 약 55분 · 잠실역 약 67분 · 여의도역 약 60분 · 서울역 약 70분 · 시청역 약 75분 · 홍대입구역 약 70분 · 신촌역 약 82분 · 신도림역 약 54분 · 구로디지털단지역 약 56분 · 김포공항역 약 60분 · 용산역 약 63분 · 노원역 약 95분(11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 강남·서초는 경부고속도로·강남순환로·서해안고속도로·제2경인고속도로(남동IC), 서울 도심은 1호선·공항철도 방면 도로와 제2경인고속도로(남동IC)를 주로 이용합니다."],
                     ["h3", "서울에서 오는 길 — 정리"],
                     ["p", "서울에서는 2호선·1호선·인천 1호선을 차례로 환승하는 동선(강남·서초·신촌·신도림·구로·왕십리)과 공항철도로 계양역까지 간 뒤 인천 1호선으로 갈아타는 동선(홍대입구·김포공항·서울역·노원)이 기본입니다. 강남역에서는 2호선으로 신도림역까지 12정거장(약 27분), 1호선으로 부평역까지 6정거장(약 22분), 인천 1호선으로 인천터미널역까지 6정거장(약 12분) 이동해 도보 약 6분이면 병원에 닿습니다(약 77분). 잠실역에서는 1801번 광역버스로 인천터미널까지 약 67분을 달려와 도보 약 7분이면 도착합니다(약 76분). 김포공항역에서는 공항철도로 계양역 1정거장(약 6분), 인천 1호선으로 16정거장(약 32분)을 더해 약 49분으로 서울 거점 중 가장 짧습니다. 역삼·도곡·양재·서초구청 방면에는 M6439 광역버스(인천터미널 방면, 배차 30~130분)도 있으나 배차가 길어 지하철 환승 동선이 대기 부담이 적어 안정적입니다. M6405·M6450 광역버스는 강남·삼성·양재에서 송도·센트럴파크 방면으로 운행합니다."],
                 ],
             },
             {
                 "id": "north", "num": "06", "title": "경기 북부(파주·고양·의정부·남양주)에서 오는 길",
-                "sub": "파주(운정·금촌), 고양(일산·대곡), 의정부, 남양주(별내)에서 오는 동선입니다. 소요 시간은 2026-12-22 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
+                "sub": "파주(운정·금촌), 고양(일산·대곡), 의정부, 남양주(별내)에서 오는 동선입니다. 소요 시간은 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "경기 북부 → 제로의원 인천점 (대중교통 소요 시간 · 2026-12-22 조회)",
+                        "caption": "경기 북부 → 제로의원 인천점 (대중교통 소요 시간)",
                         "head": ["출발 지역", "대중교통 동선", "소요 시간(도보 포함)"],
                         "rows": [
                             ["고양 대곡", "서해선 대곡역 → 김포공항역 2정거장(약 10분) → 공항철도 김포공항역 → 계양역 1정거장(약 6분) → 인천 1호선 계양역 → 인천터미널역 16정거장(약 32분) → 도보 약 6분", "약 65분"],
@@ -1048,17 +1048,17 @@ COMMUTE = {
                             ["남양주 별내", "ITX-청춘 별내역 → 용산역 14정거장(약 34분) → 1호선 용산역 → 부평역 11정거장(약 34분) → 인천 1호선 부평역 → 인천터미널역 6정거장(약 12분)", "약 104분"],
                         ],
                     }],
-                    ["note", "<strong>자가용(경기 북부)</strong> — 고양 대곡역 약 68분 · 정발산역 약 76분 · 파주 운정중앙역 약 82분 · 금촌역 약 89분 · 의정부역 약 93분 · 남양주 별내역 약 86분(2026-12-22 11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 파주·고양은 자유로와 수도권제1순환고속도로(장수·노오지IC 방면), 의정부·남양주는 수도권제1순환고속도로(호원·장수IC)와 제2경인고속도로(남동IC)를 주로 이용합니다."],
+                    ["note", "<strong>자가용(경기 북부)</strong> — 고양 대곡역 약 68분 · 정발산역 약 76분 · 파주 운정중앙역 약 82분 · 금촌역 약 89분 · 의정부역 약 93분 · 남양주 별내역 약 86분(11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 파주·고양은 자유로와 수도권제1순환고속도로(장수·노오지IC 방면), 의정부·남양주는 수도권제1순환고속도로(호원·장수IC)와 제2경인고속도로(남동IC)를 주로 이용합니다."],
                     ["h3", "파주·고양·의정부에서 오는 길 — 정리"],
                     ["p", "파주·고양 방면은 GTX-A·경의중앙선·3호선으로 대곡역에 모인 뒤 서해선으로 김포공항역까지 2정거장(약 10분), 공항철도로 계양역까지 1정거장(약 6분), 인천 1호선으로 인천터미널역까지 16정거장(약 32분) 이동하는 동선이 가장 빠릅니다. 운정중앙역에서 약 87분, 금촌역에서 약 97분, 일산 정발산역에서 약 79분, 대곡역에서 약 65분이 걸립니다. 의정부는 1호선으로 부평역까지 37정거장(약 94분) 간 뒤 인천 1호선으로 환승해 약 124분, 남양주 별내는 ITX-청춘으로 용산역까지 간 뒤 1호선·인천 1호선으로 환승해 약 104분입니다."],
                 ],
             },
             {
                 "id": "south", "num": "07", "title": "경기 남부·동부(안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서 오는 길",
-                "sub": "안양(범계), 군포(산본), 의왕, 과천, 수원(광교), 화성(동탄), 성남(판교·야탑·모란), 용인(수지·기흥), 하남(미사), 경기광주, 오산, 평택에서 오는 동선입니다. 소요 시간은 2026-12-22 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
+                "sub": "안양(범계), 군포(산본), 의왕, 과천, 수원(광교), 화성(동탄), 성남(판교·야탑·모란), 용인(수지·기흥), 하남(미사), 경기광주, 오산, 평택에서 오는 동선입니다. 소요 시간은 11:00 도착 기준 Google Maps 조회 값이며 교통 상황에 따라 달라집니다.",
                 "blocks": [
                     ["table", {
-                        "caption": "경기 남부·동부 → 제로의원 인천점 (대중교통 소요 시간 · 2026-12-22 조회)",
+                        "caption": "경기 남부·동부 → 제로의원 인천점 (대중교통 소요 시간)",
                         "head": ["출발 지역", "대중교통 동선", "소요 시간(도보 포함)"],
                         "rows": [
                             ["안양", "1호선 안양역 → 구로역 6정거장(약 18분) → 1호선 구로역 → 부평역 5정거장(약 19분) → 인천 1호선 부평역 → 인천터미널역 6정거장(약 12분) → 도보 약 6분", "약 69분"],
@@ -1080,7 +1080,7 @@ COMMUTE = {
                             ["평택", "경부선 평택역 → 영등포역(약 41분) → 1호선 영등포역 → 부평역 7정거장(약 24분) → 인천 1호선 부평역 → 인천터미널역 6정거장(약 12분)", "약 98분"],
                         ],
                     }],
-                    ["note", "<strong>자가용(경기 남부·동부)</strong> — 안양역 약 43분 · 범계역 약 39분 · 산본역 약 36분 · 의왕역 약 44분 · 과천역 약 48분 · 수원역 약 61분 · 광교중앙역 약 51분 · 동탄역 약 73분 · 판교역 약 48분 · 야탑역 약 57분 · 모란역 약 47분 · 수지구청역 약 59분 · 기흥역 약 63분 · 미사역 약 78분 · 경기광주역 약 61분 · 오산역 약 74분 · 평택역 약 90분(2026-12-22 11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 안양·군포·의왕·과천·수원·화성은 제2경인고속도로(남동IC)와 영동고속도로·수도권제1순환고속도로(산본·군포·양촌IC), 성남·용인·광주·하남·평택은 수도권제1순환고속도로(판교·산성·상일IC)와 제2경인고속도로(남동IC)를 주로 이용합니다."],
+                    ["note", "<strong>자가용(경기 남부·동부)</strong> — 안양역 약 43분 · 범계역 약 39분 · 산본역 약 36분 · 의왕역 약 44분 · 과천역 약 48분 · 수원역 약 61분 · 광교중앙역 약 51분 · 동탄역 약 73분 · 판교역 약 48분 · 야탑역 약 57분 · 모란역 약 47분 · 수지구청역 약 59분 · 기흥역 약 63분 · 미사역 약 78분 · 경기광주역 약 61분 · 오산역 약 74분 · 평택역 약 90분(11:00 도착 기준 TMAP · 교통 상황에 따라 달라짐). 안양·군포·의왕·과천·수원·화성은 제2경인고속도로(남동IC)와 영동고속도로·수도권제1순환고속도로(산본·군포·양촌IC), 성남·용인·광주·하남·평택은 수도권제1순환고속도로(판교·산성·상일IC)와 제2경인고속도로(남동IC)를 주로 이용합니다."],
                     ["h3", "경기 남부·동부에서 오는 길 — 정리"],
                     ["p", "안양·군포·의왕·과천은 1호선·4호선으로 부평역 또는 사당·신도림역을 거쳐 인천 1호선으로 갈아타는 동선이 기본입니다. 안양역에서 1호선으로 구로역·부평역을 거쳐 약 69분, 범계역에서는 8839번 광역버스로 인천터미널까지 약 41분, 산본역은 4호선 오이도역·수인분당선 원인재역 환승으로 약 84분, 과천역은 4호선 사당역·2호선 신도림역 환승으로 약 83분, 의왕역은 1호선으로 약 85분이 걸립니다. 수원역은 경부선으로 영등포역까지 20분 간 뒤 1호선·인천 1호선으로 환승해 약 78분(수인분당선으로 원인재역까지 가면 약 83분)이고, 광교중앙역은 약 121분입니다. 화성 동탄역은 GTX-A 구성역에서 수인분당선으로 원인재역까지 가는 동선이 약 132분, 성남 판교역은 신분당선·2호선·1호선·인천 1호선으로 약 103분, 야탑역·모란역은 수인분당선으로 가천대역까지 간 뒤 1801번 광역버스로 약 98~101분, 용인 수지구청역은 약 114분, 기흥역은 수인분당선으로 원인재역까지 가 약 101분입니다. 하남 미사역은 약 118~125분, 경기광주역은 약 119분, 오산역은 약 110분, 평택역은 약 98분입니다."],
                 ],
@@ -1193,10 +1193,10 @@ COMMUTE = {
             },
             {
                 "id": "incheon", "num": "03", "title": "From across Incheon",
-                "sub": "Routes by Incheon Metro Line 1, Line 2, Airport Railroad, Suin-Bundang Line and bus. Travel times are Google Maps figures arriving 11:00 on 2026-12-22 and vary with traffic.",
+                "sub": "Routes by Incheon Metro Line 1, Line 2, Airport Railroad, Suin-Bundang Line and bus. Travel times are Google Maps figures arriving 11:00 and vary with traffic.",
                 "blocks": [
                     ["table", {
-                        "caption": "Across Incheon → Zero Clinic Incheon (transit time including walking · looked up 2026-12-22)",
+                        "caption": "Across Incheon → Zero Clinic Incheon (transit time including walking)",
                         "head": ["Origin", "Transit route", "Time (incl. walking)"],
                         "rows": [
                             ["Guwol-dong, Namdong-gu", "Incheon Bus Terminal Stn Exit 2 about 5 min on foot · Arts Center Stn Exits 5·6 about 3 min on foot", "3–5 min walk"],
@@ -1214,7 +1214,7 @@ COMMUTE = {
                             ["Nonhyeon-dong, Namdong-gu", "Suin-Bundang Line Incheon Nonhyeon Stn → Woninjae Stn, 3 stops (about 6 min) → Incheon Line 1, 4 stops (about 7 min) → Incheon Bus Terminal Stn → about 6 min on foot", "about 30 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (across Incheon)</strong> — Dongchun Stn about 12 min · Juan Stn about 14 min · Incheon Nonhyeon Stn about 24 min · Bupyeong Stn about 27 min · Incheon National Univ. Stn (Songdo) about 28 min · Eungye about 32 min · Gyeyang Stn, Cheongna International City Stn and Geomam Stn about 40–60 min via expressways (Google Maps arriving 11:00 on 2026-12-22; varies with traffic). Underground parking is free."],
+                    ["note", "<strong>By car (across Incheon)</strong> — Dongchun Stn about 12 min · Juan Stn about 14 min · Incheon Nonhyeon Stn about 24 min · Bupyeong Stn about 27 min · Incheon National Univ. Stn (Songdo) about 28 min · Eungye about 32 min · Gyeyang Stn, Cheongna International City Stn and Geomam Stn about 40–60 min via expressways (Google Maps arriving 11:00; varies with traffic). Underground parking is free."],
                 ],
             },
             {
@@ -1222,7 +1222,7 @@ COMMUTE = {
                 "sub": "Routes from Siheung (Jeongwang, Baegot, Eungye), Ansan (Jungang, Gojan), Bucheon (Jung-dong, Sang-dong, Bucheon Station, Sosa), Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station) and Gimpo.",
                 "blocks": [
                     ["table", {
-                        "caption": "Nearby Gyeonggi → Zero Clinic Incheon (transit time including walking · looked up 2026-12-22)",
+                        "caption": "Nearby Gyeonggi → Zero Clinic Incheon (transit time including walking)",
                         "head": ["Origin", "Transit route", "Time (incl. walking)"],
                         "rows": [
                             ["Jeongwang, Siheung", "Jeongwang Stn (Suin-Bundang Line) → Woninjae Stn, 8 stops (about 19 min) → Incheon Line 1, 4 stops (about 6 min) → Incheon Bus Terminal Stn → about 6 min on foot", "about 43 min"],
@@ -1243,7 +1243,7 @@ COMMUTE = {
                             ["Gimpo Gurae", "Gurae Stn (Gimpo Goldline) → Gimpo Int'l Airport Stn, 8 stops (about 29 min) → Airport Railroad Gimpo Int'l Airport Stn → Gyeyang Stn, 1 stop (about 6 min) → Incheon Line 1 Gyeyang Stn → Incheon Bus Terminal Stn, 16 stops (about 32 min) → about 6 min on foot", "about 81 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (nearby Gyeonggi)</strong> — Gwangmyeong Station about 31 min · Haan-dong about 32 min · Soha-dong about 35 min · Gwangmyeong Sageori Stn about 37 min · Cheolsan Stn about 42 min · Bucheon Stn about 37 min · Jeongwang Stn about 37 min · Bucheon City Hall Stn about 40 min · Ansan Jungang Stn about 42 min · Baegot about 28 min · Eungye about 32 min · Gimpo Gurae Stn about 61 min (Google Maps arriving 11:00 on 2026-12-22; varies with traffic). From Bucheon and Gwangmyeong, drivers usually take the Capital Region First Ring Expressway (Jangsu IC) and the Second Gyeongin Expressway (Namdong IC), then Munemi-ro, Inju-daero and Yesul-ro."],
+                    ["note", "<strong>By car (nearby Gyeonggi)</strong> — Gwangmyeong Station about 31 min · Haan-dong about 32 min · Soha-dong about 35 min · Gwangmyeong Sageori Stn about 37 min · Cheolsan Stn about 42 min · Bucheon Stn about 37 min · Jeongwang Stn about 37 min · Bucheon City Hall Stn about 40 min · Ansan Jungang Stn about 42 min · Baegot about 28 min · Eungye about 32 min · Gimpo Gurae Stn about 61 min (Google Maps arriving 11:00; varies with traffic). From Bucheon and Gwangmyeong, drivers usually take the Capital Region First Ring Expressway (Jangsu IC) and the Second Gyeongin Expressway (Namdong IC), then Munemi-ro, Inju-daero and Yesul-ro."],
                     ["h3", "From Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station) — summary"],
                     ["p", "From Gwangmyeong you can come by Line 7 (Cheolsan, Gwangmyeong Sageori), Gyeongin Line 1 (Gwangmyeong Station, via Guro and Bupyeong), bus (504 from Haan-dong, 3001 and 36 from Soha-dong) or by car. From Cheolsan Station, take Line 7 twelve stops (about 26 min) to Bupyeong-gu Office Station, transfer to Incheon Line 1 and ride eight stops (about 16 min) to Incheon Bus Terminal Station, then walk about 6 min — about 52 minutes in total. Gwangmyeong Sageori Station takes about 47 minutes; from Gwangmyeong Station, take Gyeongin Line 1 via Guro and Bupyeong Stations and transfer to Incheon Line 1 for about 75 minutes. From Haan-dong, bus 504 reaches Cheolsan Station and then Line 7 and Incheon Line 1 take about 75 minutes; from Soha-dong, buses 3001 and 36 take about 100–105 minutes, so a car is recommended. By car: Gwangmyeong Station about 31 min, Haan-dong about 32 min, Soha-dong about 35 min, Gwangmyeong Sageori Station about 37 min and Cheolsan Station about 42 min via the Second Gyeongin Expressway toward Namdong IC (varies with traffic), with free underground parking in the building."],
                     ["h3", "From Bucheon — summary"],
@@ -1254,10 +1254,10 @@ COMMUTE = {
             },
             {
                 "id": "seoul", "num": "05", "title": "From across Seoul",
-                "sub": "Routes from major Seoul hubs — Gangnam and Seocho, Jamsil and Songpa, Yeouido and Yeongdeungpo, Seoul Station and City Hall, Hongdae, Sinchon and Mapo, Sindorim and Guro, and Gimpo International Airport. Travel times are Google Maps figures arriving 11:00 on 2026-12-22 and vary with traffic.",
+                "sub": "Routes from major Seoul hubs — Gangnam and Seocho, Jamsil and Songpa, Yeouido and Yeongdeungpo, Seoul Station and City Hall, Hongdae, Sinchon and Mapo, Sindorim and Guro, and Gimpo International Airport. Travel times are Google Maps figures arriving 11:00 and vary with traffic.",
                 "blocks": [
                     ["table", {
-                        "caption": "Major Seoul hubs → Zero Clinic Incheon (transit time including walking · looked up 2026-12-22)",
+                        "caption": "Major Seoul hubs → Zero Clinic Incheon (transit time including walking)",
                         "head": ["Origin", "Transit route", "Time (incl. walking)"],
                         "rows": [
                             ["Gangnam · Seocho", "Line 2 Gangnam Stn → Sindorim Stn, 12 stops (about 27 min) → Line 1 Sindorim Stn → Bupyeong Stn, 6 stops (about 22 min) → Incheon Line 1 Bupyeong Stn → Incheon Bus Terminal Stn, 6 stops (about 12 min) → about 6 min on foot", "about 77 min"],
@@ -1274,17 +1274,17 @@ COMMUTE = {
                             ["Nowon · Dobong", "Line 4 Nowon Stn → Seoul Station, 15 stops (about 32 min) → Airport Railroad Seoul Station → Gyeyang Stn, 6 stops (about 29 min) → Incheon Line 1 Gyeyang Stn → Incheon Bus Terminal Stn, 16 stops (about 32 min) · or Line 7 Nowon Stn → Bupyeong-gu Office Stn, 46 stops → Incheon Line 1", "about 116–119 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (Seoul)</strong> — Gangnam Stn about 55 min · Jamsil Stn about 67 min · Yeouido Stn about 60 min · Seoul Station about 70 min · City Hall Stn about 75 min · Hongdae Entrance Stn about 70 min · Sinchon Stn about 82 min · Sindorim Stn about 54 min · Guro Digital Complex Stn about 56 min · Gimpo Int'l Airport Stn about 60 min · Yongsan Stn about 63 min · Nowon Stn about 95 min (TMAP arriving 11:00 on 2026-12-22; varies with traffic). From Gangnam and Seocho, drivers usually take the Gyeongbu Expressway, Gangnam Ring Road, Seohaean Expressway and Second Gyeongin Expressway (Namdong IC); from central Seoul, roads toward Line 1 and the Airport Railroad and the Second Gyeongin Expressway (Namdong IC)."],
+                    ["note", "<strong>By car (Seoul)</strong> — Gangnam Stn about 55 min · Jamsil Stn about 67 min · Yeouido Stn about 60 min · Seoul Station about 70 min · City Hall Stn about 75 min · Hongdae Entrance Stn about 70 min · Sinchon Stn about 82 min · Sindorim Stn about 54 min · Guro Digital Complex Stn about 56 min · Gimpo Int'l Airport Stn about 60 min · Yongsan Stn about 63 min · Nowon Stn about 95 min (TMAP arriving 11:00; varies with traffic). From Gangnam and Seocho, drivers usually take the Gyeongbu Expressway, Gangnam Ring Road, Seohaean Expressway and Second Gyeongin Expressway (Namdong IC); from central Seoul, roads toward Line 1 and the Airport Railroad and the Second Gyeongin Expressway (Namdong IC)."],
                     ["h3", "From Seoul — summary"],
                     ["p", "From Seoul, the two basic routes are Line 2/Line 1/Incheon Line 1 transfers (Gangnam, Seocho, Sinchon, Sindorim, Guro, Wangsimni) and the Airport Railroad to Gyeyang Station then Incheon Line 1 (Hongdae, Gimpo Airport, Seoul Station, Nowon). From Gangnam Station, take Line 2 twelve stops to Sindorim Station (about 27 min), Line 1 six stops to Bupyeong Station (about 22 min) and Incheon Line 1 six stops to Incheon Bus Terminal Station (about 12 min), then walk about 6 min — about 77 minutes in total. From Jamsil Station, bus 1801 reaches Incheon Bus Terminal in about 67 minutes and the clinic is about 7 min on foot (about 76 min). Gimpo International Airport Station is the shortest Seoul hub at about 49 minutes via the Airport Railroad to Gyeyang Station (1 stop, about 6 min) and Incheon Line 1 (16 stops, about 32 min). Wide-area bus M6439 runs toward Incheon Bus Terminal from Yeoksam, Dogok, Yangjae and Seocho-gu Office (headways of 30–130 min), but the subway transfer route is more dependable. Wide-area buses M6405 and M6450 run from Gangnam, Samseong and Yangjae toward Songdo and Central Park."],
                 ],
             },
             {
                 "id": "north", "num": "06", "title": "From northern Gyeonggi (Paju, Goyang, Uijeongbu, Namyangju)",
-                "sub": "Routes from Paju (Unjeong, Geumchon), Goyang (Ilsan, Daegok), Uijeongbu and Namyangju (Byeollae). Travel times are Google Maps figures arriving 11:00 on 2026-12-22 and vary with traffic.",
+                "sub": "Routes from Paju (Unjeong, Geumchon), Goyang (Ilsan, Daegok), Uijeongbu and Namyangju (Byeollae). Travel times are Google Maps figures arriving 11:00 and vary with traffic.",
                 "blocks": [
                     ["table", {
-                        "caption": "Northern Gyeonggi → Zero Clinic Incheon (transit time including walking · looked up 2026-12-22)",
+                        "caption": "Northern Gyeonggi → Zero Clinic Incheon (transit time including walking)",
                         "head": ["Origin", "Transit route", "Time (incl. walking)"],
                         "rows": [
                             ["Goyang Daegok", "Seohae Line Daegok Stn → Gimpo Int'l Airport Stn, 2 stops (about 10 min) → Airport Railroad Gimpo Int'l Airport Stn → Gyeyang Stn, 1 stop (about 6 min) → Incheon Line 1 Gyeyang Stn → Incheon Bus Terminal Stn, 16 stops (about 32 min) → about 6 min on foot", "about 65 min"],
@@ -1295,17 +1295,17 @@ COMMUTE = {
                             ["Namyangju Byeollae", "ITX-Cheongchun Byeollae Stn → Yongsan Stn, 14 stops (about 34 min) → Line 1 Yongsan Stn → Bupyeong Stn, 11 stops (about 34 min) → Incheon Line 1 Bupyeong Stn → Incheon Bus Terminal Stn, 6 stops (about 12 min)", "about 104 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (northern Gyeonggi)</strong> — Goyang Daegok Stn about 68 min · Jeongbalsan Stn about 76 min · Paju Unjeongjungang Stn about 82 min · Geumchon Stn about 89 min · Uijeongbu Stn about 93 min · Namyangju Byeollae Stn about 86 min (TMAP arriving 11:00 on 2026-12-22; varies with traffic). From Paju and Goyang, drivers usually take Jayu-ro and the Capital Region First Ring Expressway (toward Jangsu and Nooji IC); from Uijeongbu and Namyangju, the Capital Region First Ring Expressway (Howon and Jangsu IC) and the Second Gyeongin Expressway (Namdong IC)."],
+                    ["note", "<strong>By car (northern Gyeonggi)</strong> — Goyang Daegok Stn about 68 min · Jeongbalsan Stn about 76 min · Paju Unjeongjungang Stn about 82 min · Geumchon Stn about 89 min · Uijeongbu Stn about 93 min · Namyangju Byeollae Stn about 86 min (TMAP arriving 11:00; varies with traffic). From Paju and Goyang, drivers usually take Jayu-ro and the Capital Region First Ring Expressway (toward Jangsu and Nooji IC); from Uijeongbu and Namyangju, the Capital Region First Ring Expressway (Howon and Jangsu IC) and the Second Gyeongin Expressway (Namdong IC)."],
                     ["h3", "From Paju, Goyang and Uijeongbu — summary"],
                     ["p", "From Paju and Goyang, the fastest route gathers at Daegok Station by GTX-A, the Gyeongui-Jungang Line or Line 3, then takes the Seohae Line two stops to Gimpo International Airport Station (about 10 min), the Airport Railroad one stop to Gyeyang Station (about 6 min) and Incheon Line 1 sixteen stops to Incheon Bus Terminal Station (about 32 min): about 87 min from Unjeongjungang Stn, 97 min from Geumchon Stn, 79 min from Ilsan Jeongbalsan Stn and 65 min from Daegok Stn. From Uijeongbu, take Line 1 thirty-seven stops to Bupyeong Station (about 94 min) and transfer to Incheon Line 1 for about 124 min; from Namyangju Byeollae, take ITX-Cheongchun to Yongsan Station then Line 1 and Incheon Line 1 for about 104 min."],
                 ],
             },
             {
                 "id": "south", "num": "07", "title": "From southern and eastern Gyeonggi (Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin, Hanam, Gwangju, Osan, Pyeongtaek)",
-                "sub": "Routes from Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyo), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji, Giheung), Hanam (Misa), Gwangju, Osan and Pyeongtaek. Travel times are Google Maps figures arriving 11:00 on 2026-12-22 and vary with traffic.",
+                "sub": "Routes from Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyo), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji, Giheung), Hanam (Misa), Gwangju, Osan and Pyeongtaek. Travel times are Google Maps figures arriving 11:00 and vary with traffic.",
                 "blocks": [
                     ["table", {
-                        "caption": "Southern and eastern Gyeonggi → Zero Clinic Incheon (transit time including walking · looked up 2026-12-22)",
+                        "caption": "Southern and eastern Gyeonggi → Zero Clinic Incheon (transit time including walking)",
                         "head": ["Origin", "Transit route", "Time (incl. walking)"],
                         "rows": [
                             ["Anyang", "Line 1 Anyang Stn → Guro Stn, 6 stops (about 18 min) → Line 1 Guro Stn → Bupyeong Stn, 5 stops (about 19 min) → Incheon Line 1 Bupyeong Stn → Incheon Bus Terminal Stn, 6 stops (about 12 min) → about 6 min on foot", "about 69 min"],
@@ -1327,7 +1327,7 @@ COMMUTE = {
                             ["Pyeongtaek", "Gyeongbu Line Pyeongtaek Stn → Yeongdeungpo Stn (about 41 min) → Line 1 Yeongdeungpo Stn → Bupyeong Stn, 7 stops (about 24 min) → Incheon Line 1 Bupyeong Stn → Incheon Bus Terminal Stn, 6 stops (about 12 min)", "about 98 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (southern and eastern Gyeonggi)</strong> — Anyang Stn about 43 min · Beomgye Stn about 39 min · Sanbon Stn about 36 min · Uiwang Stn about 44 min · Gwacheon Stn about 48 min · Suwon Stn about 61 min · Gwanggyojungang Stn about 51 min · Dongtan Stn about 73 min · Pangyo Stn about 48 min · Yatap Stn about 57 min · Moran Stn about 47 min · Suji-gu Office Stn about 59 min · Giheung Stn about 63 min · Misa Stn about 78 min · Gyeonggi Gwangju Stn about 61 min · Osan Stn about 74 min · Pyeongtaek Stn about 90 min (TMAP arriving 11:00 on 2026-12-22; varies with traffic). From Anyang, Gunpo, Uiwang, Gwacheon, Suwon and Hwaseong, drivers usually take the Second Gyeongin Expressway (Namdong IC), the Yeongdong Expressway and the Capital Region First Ring Expressway (Sanbon, Gunpo, Yangchon IC); from Seongnam, Yongin, Gwangju, Hanam and Pyeongtaek, the Capital Region First Ring Expressway (Pangyo, Sanseong, Sangil IC) and the Second Gyeongin Expressway (Namdong IC)."],
+                    ["note", "<strong>By car (southern and eastern Gyeonggi)</strong> — Anyang Stn about 43 min · Beomgye Stn about 39 min · Sanbon Stn about 36 min · Uiwang Stn about 44 min · Gwacheon Stn about 48 min · Suwon Stn about 61 min · Gwanggyojungang Stn about 51 min · Dongtan Stn about 73 min · Pangyo Stn about 48 min · Yatap Stn about 57 min · Moran Stn about 47 min · Suji-gu Office Stn about 59 min · Giheung Stn about 63 min · Misa Stn about 78 min · Gyeonggi Gwangju Stn about 61 min · Osan Stn about 74 min · Pyeongtaek Stn about 90 min (TMAP arriving 11:00; varies with traffic). From Anyang, Gunpo, Uiwang, Gwacheon, Suwon and Hwaseong, drivers usually take the Second Gyeongin Expressway (Namdong IC), the Yeongdong Expressway and the Capital Region First Ring Expressway (Sanbon, Gunpo, Yangchon IC); from Seongnam, Yongin, Gwangju, Hanam and Pyeongtaek, the Capital Region First Ring Expressway (Pangyo, Sanseong, Sangil IC) and the Second Gyeongin Expressway (Namdong IC)."],
                     ["h3", "From southern and eastern Gyeonggi — summary"],
                     ["p", "From Anyang, Gunpo, Uiwang and Gwacheon, the basic route is Line 1 or Line 4 to Bupyeong Station, or via Sadang and Sindorim, then Incheon Line 1. Anyang Station takes about 69 min on Line 1 via Guro and Bupyeong Stations; Beomgye Station about 41 min by bus 8839; Sanbon Station about 84 min via Line 4 Oido Station and the Suin-Bundang Line to Woninjae Station; Gwacheon Station about 83 min via Line 4 Sadang Station and Line 2 Sindorim Station; and Uiwang Station about 85 min on Line 1. From Suwon Station, the Gyeongbu Line to Yeongdeungpo Station takes 20 min and the transfer to Line 1 and Incheon Line 1 gives about 78 min (about 83 min via the Suin-Bundang Line to Woninjae Station); Gwanggyojungang Station takes about 121 min. From Dongtan Station in Hwaseong, GTX-A to Guseong Station then the Suin-Bundang Line to Woninjae Station takes about 132 min; Pangyo Station about 103 min via the Shinbundang Line, Line 2, Line 1 and Incheon Line 1; Yatap and Moran Stations about 98–101 min via the Suin-Bundang Line to Gachon University Station and bus 1801; Suji-gu Office Station about 114 min; and Giheung Station about 101 min via the Suin-Bundang Line to Woninjae Station. Misa Station in Hanam takes about 118–125 min, Gyeonggi Gwangju Station about 119 min, Osan Station about 110 min and Pyeongtaek Station about 98 min."],
                 ],
@@ -1676,7 +1676,7 @@ def build_guides_index(lang):
             "back": "← 시술 Q&amp;A 허브",
             "other": "English guides",
             "other_url": guide_hub_url("en"),
-            "footer": "정보 기준일 2026-12-21 · 인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
+            "footer": "인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
             "channels": "공식 홈페이지: <a href='https://www.zeroclinic0.com/' target='_blank' rel='noopener'>www.zeroclinic0.com</a> · 공식 진료 안내: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · 국문·영문 안내: <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>",
         },
         "en": {
@@ -1693,7 +1693,7 @@ def build_guides_index(lang):
             "back": "← Treatment Q&amp;A hub",
             "other": "한국어 가이드",
             "other_url": guide_hub_url("ko"),
-            "footer": "Information as of 2026-12-21 · 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon · Tel +82-32-435-3337",
+            "footer": "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon · Tel +82-32-435-3337",
             "channels": "Official website: <a href='https://www.zeroclinic0.com/' target='_blank' rel='noopener'>www.zeroclinic0.com</a> · Official care guide: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · Korean–English guides: <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://www.tumblr.com/zeroincheon' target='_blank' rel='noopener'>Tumblr</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>",
         },
     }[lang]

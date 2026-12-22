@@ -164,7 +164,6 @@ def build_page(lang, slug):
             "https://sites.google.com/view/zeroclinicincheon",
             "https://medium.com/@colbe.jh",
             "https://zeroincheon.substack.com/",
-            "https://www.tumblr.com/zeroincheon",
             "https://blog.naver.com/hyangi",
             "https://zeroincheon0.blogspot.com/",
             "https://zeroincheon.wordpress.com/",

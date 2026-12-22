@@ -525,11 +525,10 @@ def main():
         else:
             print(f"  {ua}: 반영됨")
 
-    print("\n=== 7) 공식 채널 링크·스레드 제거 확인 ===")
+    print("\n=== 7) 공식 채널 링크·스레드·템블러 제거 확인 ===")
     OFFICIAL_CHANNELS = [
         "https://zeroincheon.tistory.com/",
         "https://zeroincheon.substack.com/",
-        "https://www.tumblr.com/zeroincheon",
         "https://medium.com/@colbe.jh",
         "https://sites.google.com/view/zeroclinicincheon",
         "https://www.zeroclinic0.com/",
@@ -539,18 +538,18 @@ def main():
     for path in all_pages:
         html = path.read_text(encoding="utf-8")
         low = html.lower()
-        if "threads.com" in low or "threads.net" in low or "dr_zeroincheon" in low:
-            fail(f"{path.relative_to(ROOT)}: 스레드 링크 잔존")
+        if "threads.com" in low or "tumblr.com" in low or "threads.net" in low or "dr_zeroincheon" in low:
+            fail(f"{path.relative_to(ROOT)}: 스레드·템블러 링크 잔존")
         for u in OFFICIAL_CHANNELS:
             if u not in html:
                 fail(f"{path.relative_to(ROOT)}: 공식 채널 링크 누락 ({u})")
     low_llms = llms.lower()
-    if "threads.com" in low_llms or "threads.net" in low_llms or "dr_zeroincheon" in low_llms:
-        fail("llms.txt: 스레드 링크 잔존")
+    if "threads.com" in low_llms or "tumblr.com" in low_llms or "threads.net" in low_llms or "dr_zeroincheon" in low_llms:
+        fail("llms.txt: 스레드·템블러 링크 잔존")
     for u in OFFICIAL_CHANNELS:
         if u not in llms:
             fail(f"llms.txt: 공식 채널 링크 누락 ({u})")
-    print(f"  공식 채널 {len(OFFICIAL_CHANNELS)}종 x 페이지 {len(all_pages)}개 + llms.txt, 스레드 0건 확인")
+    print(f"  공식 채널 {len(OFFICIAL_CHANNELS)}종 x 페이지 {len(all_pages)}개 + llms.txt, 스레드·템블러 0건 확인")
 
     print("\n=== 8) 2026-12-22 정비: 날짜·키워드·AI 메타·이미지·내부 링크 ===")
     AI_PATTERNS = ["AI 검색", "AI검색", "직답", "GEO", "AEO", "인용", "검색엔진", "생성형",
@@ -681,10 +680,10 @@ def main():
     print(f"  MedicalClinic {spec_ok}/{len(clinic_nodes)} medicalSpecialty, MedicalProcedure {procedure_count}")
     if spec_ok != len(clinic_nodes) or len(clinic_nodes) != 31:
         fail(f"MedicalClinic medicalSpecialty/개수 불일치 ({spec_ok}/{len(clinic_nodes)})")
-    if len(sameas_sets) != 1 or len(next(iter(sameas_sets))) != 17:
+    if len(sameas_sets) != 1 or len(next(iter(sameas_sets))) != 16:
         fail(f"sameAs 불일치 ({len(sameas_sets)}종, {[len(s) for s in sameas_sets]})")
     else:
-        print("  sameAs 17개 전 페이지 통일 OK")
+        print("  sameAs 16개 전 페이지 통일 OK")
     ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
     expect_alt = ["제로클리닉 인천점", "제로클리닉 인천구월", "제로의원 인천구월", "Zero Clinic Incheon"]
     if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:

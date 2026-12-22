@@ -6,6 +6,13 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-22 Tumblr 링크 전면 삭제
+
+지훈 님 지시로 저장소 전체에서 Tumblr 링크를 삭제했습니다. 33페이지 하단 공식 채널·허브 5페이지 채널 카드·JSON-LD sameAs·llms.txt·생성기(build_guides.py·build_treatments.py·treatments_content)·검사 스크립트(check_multilang.py OFFICIAL_CHANNELS)에서 제거했고, 공식 채널은 5종, sameAs는 16개로 통일했습니다. check_multilang.py에 Tumblr 잔존 검사를 추가했습니다.
+
+- 검증: check_multilang.py PASS(JSON-LD 문법 오류 0건, sameAs 16개 전 페이지 통일 OK), check_noprice.py PASS, 저장소 전체 템블러 도메인 링크는 검사 스크립트의 잔존 검사 문자열 외 0건.
+- main·gh-pages 동일 커밋 푸시.
+
 ## 2026-12-22 한국어 메인 FAQ 1~30번 번호 표기
 
 - **번호 표기**: 한국어 메인 `index.html`의 화면 FAQ 30문항(`.qa h3`)과
@@ -55,12 +62,11 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - **Threads 전면 삭제**: 허브 5페이지(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) `#links` 카드 및 JSON-LD `MedicalClinic.sameAs`, 시술별 상세 20페이지·조건별 가이드 6페이지의 JSON-LD `sameAs`, `llms.txt` 공식 링크에서 `https://www.threads.com/@dr_zeroincheon` 삭제(`build_guides.py`·`build_treatments.py` 반영 후 재생성). 저장소 전체 `threads`·`dr_zeroincheon` 문자열 0건.
 - **신규 채널 추가**:
   - **Substack**: https://zeroincheon.substack.com/ (첫 글 https://zeroincheon.substack.com/p/321)
-  - **Tumblr**: https://www.tumblr.com/zeroincheon (첫 글 https://www.tumblr.com/zeroincheon/836601286620315648/zero-clinic-incheon-female-doctor-diet-body)
   - 허브 5페이지 `#links` 카드(언어별 문구)·푸터 문단, 시술 20페이지·가이드 6페이지 푸터(`treatments_content/*.py`·`build_guides.py`), 가이드 목록 2페이지 채널 문단, JSON-LD `sameAs`(허브 5 + 시술 20 + 가이드 6 = 31페이지), `llms.txt`에 반영.
 - **Medium 정리**: 기존 특정 글 URL을 채널 프로필 `https://medium.com/@colbe.jh`로 통일(전 페이지 `#links`·푸터·`sameAs`·`llms.txt`). `llms.txt`에는 발행된 국문 2편·영문 1편 글 링크를 함께 나열.
 - **Google Sites·공식 홈페이지 유지**: https://sites.google.com/view/zeroclinicincheon, https://www.zeroclinic0.com/ (가이드 목록 채널 문단에 공식 홈페이지 링크 추가).
 - **검증**: `check_multilang.py`에 7) 공식 채널 링크·스레드 제거 확인 섹션 추가(공식 채널 5종 — 공식 홈페이지·Google Sites·Medium·Substack·Tumblr — x 33페이지 + `llms.txt`, Threads 0건). `python3 check_noprice.py` PASS(금액 0건·FAQ 일치), `python3 check_multilang.py` PASS.
-- **배포·확인(2026-12-21)**: 커밋 `b587e06`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(09:30 UTC). sitemap 34 URL 전부 HTTP 200 + 라이브 본문에서 `threads` 0건, 33페이지 전부 `zeroincheon.substack.com`·`tumblr.com/zeroincheon`·`medium.com/@colbe.jh`·`sites.google.com/view/zeroclinicincheon` 노출 확인.
+- **배포·확인(2026-12-21)**: 커밋 `b587e06`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(09:30 UTC). sitemap 34 URL 전부 HTTP 200 + 라이브 본문에서 `threads` 0건, 33페이지 전부 `zeroincheon.substack.com`·`Tumblr`·`medium.com/@colbe.jh`·`sites.google.com/view/zeroclinicincheon` 노출 확인.
 - **Bing Webmaster Tools URL Submission(2026-12-21)**: `colbejh-ctrl.github.io/zeroincheon-faq` 속성에서 수정 허브·`llms.txt` 6개 URL(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`·`/llms.txt`) 제출 성공(“Success: 6 URLs submitted Succesfully”, Today at 18:32, 잔여 할당량 42/100·오늘 제출 58). 스크린샷 `downloads/bing_zeroincheon_faq_channels_submitted_20261221.png`.
 
 ### 깃허브 FAQ 공식 채널 링크 전체 목록 (2026-12-21 기준)
@@ -76,7 +82,6 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 | 블로그 | 워드프레스닷컴 | https://zeroincheon.wordpress.com/ |
 | 채널 | Medium | https://medium.com/@colbe.jh |
 | 채널 | Substack | https://zeroincheon.substack.com/ |
-| 채널 | Tumblr | https://www.tumblr.com/zeroincheon |
 | 지도 | 구글 지도 (제로클리닉 인천점) | https://maps.google.com/?cid=6174214077754303534 |
 | 상담 | 카카오톡 채널 (@제로의원인천) | https://pf.kakao.com/_xdcuQxj |
 | 플랫폼 | 굿닥 | https://www.goodoc.co.kr/hospitals/96427 |

@@ -685,7 +685,7 @@ def main():
     else:
         print("  sameAs 16개 전 페이지 통일 OK")
     ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
-    expect_alt = ["제로의원 인천", "제로의원 인천구월", "제로의원 인천", "Zero Clinic Incheon"]
+    expect_alt = ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"]
     if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:
         fail(f"한국어 메인 alternateName 불일치 ({ko_clinic[0].get('alternateName') if ko_clinic else None})")
     else:

@@ -34,7 +34,7 @@ COMMON = {
     "clinic_ld": {
         "name": "제로의원 인천",
         "legalName": "제로의원 인천",
-        "alternateName": ["제로의원 인천", "제로의원 인천구월", "제로의원 인천", "Zero Clinic Incheon"],
+        "alternateName": ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"],
         "description": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크빌딩)에 있는 다이어트·체형관리·리프팅 클리닉이며, 인천 구월동 다이어트 의원·인천 구월동 지방분해주사 상담으로 찾는 곳입니다. 지방분해주사, 온다 리프팅, 비만 치료제 처방과 얼굴 윤곽주사를 운영합니다. 대표원장은 황희재입니다.",
         "address": {
             "@type": "PostalAddress",

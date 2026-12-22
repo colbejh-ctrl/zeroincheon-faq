@@ -1,0 +1,39 @@
+name: rename-clinic
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/rename-clinic.yml'
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Replace clinic name variants
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          reps=[('제로의원 인천점','제로의원 인천'),('제로의원(인천점)','제로의원 인천'),('제로의원-인천점','제로의원 인천'),('제로클리닉 인천점','제로의원 인천'),('제로클리닉의원 인천본점','제로의원 인천'),('제로클리닉 인천본점','제로의원 인천'),('제로의원 인천본점','제로의원 인천'),('제로의원 인천구월','제로의원 인천'),('제로클리닉 인천','제로의원 인천'),('제로클리닉의원','제로의원'),('제로의원인천','제로의원 인천'),('인천점','인천'),('인천본점','인천')]
+          for p in pathlib.Path('.').rglob('*'):
+              if not p.is_file() or '.git' in p.parts or p.suffix.lower() in {'.png','.jpg','.jpeg','.gif','.webp','.ico','.pdf'}: continue
+              if str(p)=='.github/workflows/rename-clinic.yml': continue
+              try: s=p.read_text(encoding='utf-8')
+              except Exception: continue
+              o=s
+              for a,b in reps: s=s.replace(a,b)
+              if s!=o: p.write_text(s,encoding='utf-8'); print(p)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'no changes'; exit 0; fi
+          git commit -m '병원 명칭을 제로의원 인천으로 통일'
+          git push origin main
+          git push origin HEAD:gh-pages --force

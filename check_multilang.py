@@ -5,7 +5,7 @@
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
  2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂/شفط الدهون 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
  3) 허브 5페이지: hreflang 6종 + canonical + html lang(ar는 dir="rtl") + 언어 전환 링크 5개(상·하단)
- 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 26문항, 그 외 16~17문항)
+ 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 30문항, 그 외 16~17문항)
  5) 시술별 상세 20페이지(4개 시술 × 5개국어): canonical, 같은 시술 5개국어 hreflang, html lang,
     언어 전환 링크 8개 이상, JSON-LD(MedicalClinic + MedicalProcedure + FAQPage), FAQ 4~5문항 LD↔화면 일치
  6) sitemap.xml / llms.txt 에 허브·시술 20페이지 URL 반영 (hreflang 포함)
@@ -330,7 +330,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 26 if key == "ko" else 16, 26)
+        check_faq(html, key, problems, fail, 30 if key == "ko" else 16, 30)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:
@@ -712,7 +712,7 @@ def main():
         if "noindex" in rob_val.lower() or "index" not in rob_val:
             fail(f"robots 메타 이상: {u} ({rob_val})")
 
-    print("\n=== 12) 2026-12-22 후속: 메인 26문항·제목·가이드 티스토리·뱃지 중복 ===")
+    print("\n=== 12) 2026-12-22 후속: 메인 30문항·제목·가이드 티스토리·뱃지 중복 ===")
     ko_hub = PAGES[0][1].read_text(encoding="utf-8")
     tm = re.search(r"<title>(.*?)</title>", ko_hub, re.S)
     title_text = unescape(tm.group(1)) if tm else ""
@@ -728,21 +728,21 @@ def main():
         d = json.loads(b)
         if d.get("@type") == "FAQPage":
             ko_faq = d
-    q26 = ko_faq["mainEntity"][-1] if ko_faq else None
-    if not ko_faq or len(ko_faq["mainEntity"]) != 26 or not q26 or "인천 다이어트병원" not in q26["name"]:
-        fail("한국어 메인 FAQ 26번 문항 확인 실패")
+    q30 = ko_faq["mainEntity"][-1] if ko_faq else None
+    if not ko_faq or len(ko_faq["mainEntity"]) != 30 or not q30 or "지방분해주사나 리프팅은 보통 몇 회" not in q30["name"]:
+        fail("한국어 메인 FAQ 30번 문항 확인 실패")
     else:
-        print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 26번: {q26['name']}")
+        print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 30번: {q30['name']}")
     ko_all = [p for k, p, _, _ in PAGES if k == "ko"] + \
              [p for _s, lang, _, p, _ in TREATMENTS if lang == "ko"] + \
              [p for _s, lang, _, p, _ in GUIDES if lang == "ko"] + [GUIDE_HUBS[0][1]]
     residual = []
     for path in ko_all:
         t = path.read_text(encoding="utf-8")
-        for pat in ("24문항", "25문항", "25가지", "24가지"):
+        for pat in ("24문항", "25문항", "26문항", "25가지", "24가지", "26가지"):
             if pat in t:
                 residual.append((str(path.relative_to(ROOT)), pat))
-    print(f"  한국어 페이지 24문항·25문항·25가지 잔여: {len(residual)}건")
+    print(f"  한국어 페이지 24문항·25문항·26문항·25가지·26가지 잔여: {len(residual)}건")
     if residual:
         fail(f"문항 수 표기 잔여: {residual[:5]}")
     guide_missing = []

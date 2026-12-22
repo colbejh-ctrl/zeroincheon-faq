@@ -336,7 +336,7 @@ FEMALE_DOCTOR = {
              "모든 시술과 이벤트의 비용은 비급여 항목으로, 전화 문의(032-435-3337) 또는 예약 시 안내받을 수 있습니다. 부위 수, 용량, 횟수에 따라 달라지므로 상담에서 직접 확인해 주세요."),
         ],
         "related": [
-            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 26문항"),
+            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 30문항"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/hours-wednesday-night/", "진료시간 가이드", "수요일 정상 진료 · 평일 20:00까지 · 토요일 점심시간 없이"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/songdo-cheongna-nonhyeon/", "통원 가이드", "인천 전 권역·서울 전역·수도권 인접 도시에서 오는 길"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/treatments/fat-dissolving/", "지방분해주사 상세", "제로컷·제로씬·조각주사 · 부위별 접근"),
@@ -559,7 +559,7 @@ HOURS = {
              "건물 지하 주차장을 무료로 이용할 수 있습니다. 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서도 도보권입니다."),
         ],
         "related": [
-            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 26문항"),
+            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 30문항"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/female-doctor/", "여의사 진료 가이드", "여성 대표원장 황희재 직접 진료"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/songdo-cheongna-nonhyeon/", "통원 가이드", "인천 전 권역·서울 전역·수도권 인접 도시에서 오는 길"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/treatments/fat-dissolving/", "지방분해주사 상세", "제로컷·제로씬·조각주사 · 부위별 접근"),
@@ -1144,7 +1144,7 @@ COMMUTE = {
              "네. 평일 10:00~20:00(점심 13:00~14:00), 토요일 09:30~16:00(점심시간 없이) 진료하며 수요일도 정상 진료합니다. 일요일과 공휴일은 휴진입니다. 예약제로 운영하므로 전화 032-435-3337 또는 네이버 예약으로 시간을 정해 두시면 좋습니다."),
         ],
         "related": [
-            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 26문항"),
+            ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 30문항"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/female-doctor/", "여의사 진료 가이드", "여성 대표원장 황희재 직접 진료"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/guides/hours-wednesday-night/", "진료시간 가이드", "수요일 정상 진료 · 평일 20:00까지 · 토요일 점심시간 없이"),
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/treatments/fat-dissolving/", "지방분해주사 상세", "제로컷·제로씬·조각주사 · 부위별 접근"),

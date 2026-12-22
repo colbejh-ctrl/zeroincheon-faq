@@ -711,7 +711,7 @@ def main():
         if "noindex" in rob_val.lower() or "index" not in rob_val:
             fail(f"robots 메타 이상: {u} ({rob_val})")
 
-    print("\n=== 12) 2026-12-22 후속: 메인 30문항·제목·가이드 티스토리·뱃지 중복 ===")
+    print("\n=== 12) 2026-12-22 후속: 메인 35문항·제목·가이드 티스토리·뱃지 중복 ===")
     ko_hub = PAGES[0][1].read_text(encoding="utf-8")
     tm = re.search(r"<title>(.*?)</title>", ko_hub, re.S)
     title_text = unescape(tm.group(1)) if tm else ""
@@ -728,8 +728,8 @@ def main():
         if d.get("@type") == "FAQPage":
             ko_faq = d
     q30 = ko_faq["mainEntity"][-1] if ko_faq else None
-    if not ko_faq or len(ko_faq["mainEntity"]) != 30 or not q30 or "지방분해주사나 리프팅은 보통 몇 회" not in q30["name"]:
-        fail("한국어 메인 FAQ 30번 문항 확인 실패")
+    if not ko_faq or len(ko_faq["mainEntity"]) != 35 or not q30 or "지방분해주사나 리프팅은 보통 몇 회" not in q30["name"]:
+        fail("한국어 메인 FAQ 35번 문항 확인 실패")
     else:
         print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 30번: {q30['name']}")
     ko_all = [p for k, p, _, _ in PAGES if k == "ko"] + \
@@ -738,7 +738,7 @@ def main():
     residual = []
     for path in ko_all:
         t = path.read_text(encoding="utf-8")
-        for pat in ("24문항", "25문항", "26문항", "25가지", "24가지", "26가지"):
+        for pat in ("24문항", "25문항", "26문항", "30문항", "30가지", "25가지", "24가지", "26가지"):
             if pat in t:
                 residual.append((str(path.relative_to(ROOT)), pat))
     print(f"  한국어 페이지 24문항·25문항·26문항·25가지·26가지 잔여: {len(residual)}건")

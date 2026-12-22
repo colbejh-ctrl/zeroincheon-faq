@@ -215,6 +215,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 한국어 `/` · 영문 `/en/` · 일어 `/ja/` · 중국어 간체 `/zh/` · 아랍어 `/ar/`(RTL, 2026-12-19 추가) — 5개 페이지 모두 상단·하단에 `한국어 | English | 日本語 | 中文 | العربية` 전환 링크가 있고, `<head>`에 `hreflang` 6종(`ko`·`en`·`ja`·`zh-Hans`·`ar`·`x-default`)과 자기 canonical을 둡니다.
 - 언어를 추가·수정할 때는 4개 페이지의 전환 링크, `hreflang`, `sitemap.xml`, `llms.txt`를 함께 고치고 `python3 check_multilang.py`로 확인하세요.
 - 시술 브랜드명(제로컷·제로씬·울페이셜 등)은 각 언어에서 음역/의미역과 함께 한글 원명을 병기했습니다. 영문 표기는 음역이라 공식 영문 브랜드명이 정해지면 그에 맞춰 바꾸면 됩니다.
+- **2026-12-22 (3) FAQ Q1~Q5 전면 추가**: 한국어 메인 FAQ 앞부분에 병원 명칭 동일성·위치·수요일 진료·공식 채널·주요 시술 5문항을 추가하고 기존 1~30번을 6~35번으로 재번호. FAQPage JSON-LD, 생성기(build_guides.py·build_treatments.py 등)와 검증 스크립트(check_multilang.py)의 문항 수 표기를 35문항으로 갱신. main·gh-pages 동시 반영.
 - **2026-12-17 '한국' 키워드 보강**: 외국인이 보는 페이지라는 점을 살려 인천·구월동보다 **한국(Korea)** 맥락을 title·description·h1·핵심 요약·FAQ·JSON-LD에 넣었습니다. 언어별 표현은 `한국 다이어트 의원·한국 지방분해주사`(ko) / `Korea diet clinic, South Korea fat-dissolving injection, diet clinic in Korea, weight loss clinic South Korea`(en) / `韓国 ダイエットクリニック, 韓国 脂肪溶解注射, 韓国 オンダリフティング, 韓国 美容クリニック`(ja) / `韩国减肥医院, 韩国溶脂针, 韩国脂肪分解注射, 韩国医美减肥诊所, 仁川韩国减肥`(zh) 이고, `llms.txt`에 언어별 키워드 목록을 따로 두었습니다. 인천은 주소·오시는 길(인천국제공항에서 차로 약 1시간) 맥락으로 유지합니다.
 
 ## 시술별 상세 페이지 (2026-12-19 추가)

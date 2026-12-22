@@ -6,6 +6,17 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-22 FAQ 26번 문항·제목·뱃지 수정
+
+- **메인 FAQ 26번 추가**: 한국어 메인(`index.html`) FAQ 섹션 끝에 `인천 다이어트병원은 어떤 기준으로 고르면 좋나요?` 문항을 추가(여의사 대표원장 직접 진료, 수요일 정상 진료·평일 20:00·토요일 점심시간 없는 진료, 처방약·지방분해주사·리프팅의 상태별 구분, 허가 범위·부작용 안내, 비용 전화 문의 032-435-3337 투명성). JSON-LD `FAQPage` `mainEntity`에도 같은 문항을 넣어 **26문항** 화면↔스키마 100% 일치. FAQ 소개문도 `상담 전에 가장 많이 확인하는 26가지입니다. 뒤쪽 10문항은 내원 전후에 자주 확인하는 상황별 질문입니다.`로 수정.
+- **문항 수 표기 26문항 통일**: `index.html`(25가지→26가지), `treatments_content/ko.py`·시술 상세 4페이지(25문항→26문항), `build_guides.py`·개별 가이드 3페이지(24문항→26문항). 한국어 페이지 내 `24문항`·`25문항`·`25가지` 잔여 0건. 다국어 `/en/`·`/ja/`·`/zh/` 16문항, `/ar/` 17문항은 실제 문항 수와 일치 유지.
+- **가이드 하단 티스토리 링크**: `/guides/`·`/en/guides/` 가이드 목록 2페이지의 외부 채널 문단과 개별 가이드 6페이지 푸터(`build_guides.py` `footer_small`·`channels`)에 `https://zeroincheon.tistory.com/`(티스토리 블로그 / Tistory Blog) 링크 추가. 스레드(`dr_zeroincheon`) 링크 0건 유지.
+- **메인 `<title>` 압축**: 62자 → **37자** `제로의원 인천점 | 여의사 다이어트·지방분해주사·리프팅 클리닉 안내`(35~45자), `og:title`·`twitter:title`도 동일 문구로 일치. `인천`·`다이어트` 반복 축소.
+- **시술 상단 뱃지 중복 제거**: 한국어 시술 4페이지 eyebrow의 앞뒤 중복 `인천 구월동`을 1회만 남김 — fat-dissolving `인천 구월동 다이어트 의원 · 지방분해주사`, onda-lifting `인천 구월동 리프팅·다이어트 의원 · 온다리프팅 3mm·7mm`, obesity-medication `인천 구월동 다이어트 의원 · 비만치료제 처방`, contour-injection `인천 구월동 다이어트 의원 · 얼굴 윤곽주사`(`treatments_content/ko.py` 수정 후 `build_treatments.py` 재생성).
+- **검증**: `python3 check_noprice.py` PASS(금액 0건, JSON-LD 26문항 ↔ 화면 26문항 100% 일치), `python3 check_multilang.py` PASS — 허브 FAQ 범위를 한국어 26문항 고정·그 외 16~26으로 갱신, `OFFICIAL_CHANNELS`에 티스토리 추가(6종×33페이지+`llms.txt`, 스레드 0건), 12) 섹션(메인 title 37자·og/twitter 일치·FAQ 26번·문항 수 잔여 0건·가이드 8페이지 티스토리 링크·시술 4페이지 뱃지 1회) 추가. `og:image`/`twitter:image` 0건, 금지 표현·가격 표기 0건, hreflang 대칭 33/33, `medicalSpecialty` 31/31, `sameAs` 17개, sitemap 33 URL 유지.
+- **배포·확인(2026-12-22)**: 커밋 `be9438b`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(10:46 KST). 라이브 HTTP 200 확인 — `/` title 37자·FAQ 26문항·`26가지` 문구, `/guides/`·`/en/guides/`·개별 가이드 6페이지 하단 티스토리 링크, 시술 4페이지 `26문항`·뱃지 `인천 구월동` 1회씩 노출.
+- **Bing Webmaster Tools URL Submission(2026-12-22 10:47 KST)**: 변경된 **13개 URL**(`/`·`/guides/`·한국어 가이드 3·`/en/guides/`·영어 가이드 3·`/treatments/*` 4) 제출 성공("Success: 13 URLs submitted Succesfully", 오늘 제출 46·잔여 할당량 54/100). `sitemap.xml` 재제출 성공(Processing, Total URLs discovered 33). 스크린샷 `downloads/bing_zeroincheon_faq_26faq_title_badge_13_submitted_20261222.png`·`downloads/bing_zeroincheon_faq_sitemap_resubmitted_20261222.png`.
+
 ## 2026-12-22 FAQ 링크·문구·hreflang 전면 정비
 
 - **메인 허브 아랍어 링크**: 허브 5곳(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) 상단 언어바·푸터에 5개 언어(ko·en·ja·zh-Hans·ar)가 모두 있는지 전수 확인해 통일(한국어 허브 상단 언어바 `العربية`(`/ar/`) 링크 들여쓰기 정리).

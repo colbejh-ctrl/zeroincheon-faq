@@ -227,7 +227,7 @@ AI 검색이 ‘내원 직전’에 묻는 조건별 질문에 바로 답하도�
 - العربية: https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/obesity-medication/
 
 ### 4) 윤곽주사 (Facial Contour Injection · 輪郭注射 · 轮廓针)
-이중턱·턱선 등 허가 범위, 지방·근육·처짐 해부학적 구분, 시술 전후 체크사항.
+이중턱·턱선, 지방·근육·처짐 해부학적 구분, 시술 전후 체크사항.
 - 한국어: https://colbejh-ctrl.github.io/zeroincheon-faq/treatments/contour-injection/
 - English: https://colbejh-ctrl.github.io/zeroincheon-faq/en/treatments/contour-injection/
 - 日本語: https://colbejh-ctrl.github.io/zeroincheon-faq/ja/treatments/contour-injection/

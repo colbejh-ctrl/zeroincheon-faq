@@ -6,6 +6,21 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-22 FAQ 링크·문구·hreflang 전면 정비
+
+- **메인 허브 아랍어 링크**: 허브 5곳(`/`·`/en/`·`/ja/`·`/zh/`·`/ar/`) 상단 언어바·푸터에 5개 언어(ko·en·ja·zh-Hans·ar)가 모두 있는지 전수 확인해 통일(한국어 허브 상단 언어바 `العربية`(`/ar/`) 링크 들여쓰기 정리).
+- **노출 날짜 일괄 삭제**: 허브 5·시술 20·가이드 6·가이드 목록 2 = 33페이지의 본문·푸터에 있던 '정보 기준일 2026-…'·'…(2026-12-21 기준)'·'…(as of 2026-12-19)' 표기와 가이드 통원 소요시간의 조회일(2026-12-22) 표기를 모두 삭제하고 변동 가능 안내만 유지. JSON-LD `dateModified`는 유지하며 2026-12-22로 갱신, `sitemap.xml` `lastmod` 2026-12-22(33 URL), `llms.txt` 최종 확인일 2026-12-22.
+- **메인 → 시술 상세 직행 링크**: 허브 5곳 시술 비교표(`#compare`)의 행 제목(제로컷·제로씬·조각주사 → 지방분해주사, 온다 리프팅 → 온다리프팅, 위고비·마운자로·에페 → 비만치료제)과 본문 문단(제로컷·제로씬 / 온다 3mm·7mm)에 링크를 넣고, 얼굴 윤곽주사 문단을 추가해 4개 시술 상세 페이지 모두 비교표·본문에서 바로 이동하도록 보강.
+- **중복 FAQ 정리**: 허브 FAQ 중 시술 상세 FAQ와 겹치는 문항(제로컷/제로씬, 온다 3mm·7mm, 조각주사, 체중 관리 vs 부위 관리, 다이어트약 처방 기준, 시술을 피해야 하는 경우 — 한국어 허브는 '함께 받을 수 있나요?' 포함 7문항, 다른 언어 허브는 6문항)을 2줄 핵심 답변으로 줄이고 `상세 안내 보기`(`See details`·`詳しく見る`·`查看详情`·`عرض التفاصيل`) 링크를 해당 시술 상세 페이지로 연결. JSON-LD `FAQPage` answer 텍스트도 화면 요약과 100% 일치.
+- **한국어 키워드 교체**: 한국어 허브·시술 4페이지·가이드의 '한국 다이어트 의원'·'한국 지방분해주사'·'한국 리프팅·다이어트 의원' → '인천 구월동 다이어트 의원'·'인천 구월동 지방분해주사'·'인천 구월동 리프팅·다이어트 의원', 주소 '한국 인천광역시' → '인천광역시' (한국어 페이지 '한국 ' 키워드 0건, 영·일·중·아랍어 페이지의 Korea/韓国/韩国 국가 표기는 유지). `llms.txt` 한국어 키워드 목록도 같은 지역 키워드로 갱신(Medium 글 제목 링크 라벨 1건은 원문 제목이라 유지).
+- **AI 메타 문구**: HTML 33페이지 전수 검색 잔여 0건(직전 `9df94d5` 정리 유지, 추가 변경 없음).
+- **시술 상세 하단 중복 블록 축소**: 시술 20페이지 `위치·예약`(진료시간표·수요일 안내·오시는 길 카드)과 `비용 안내`(3행 비용 표)를 2~3줄 요약 + 허브(`/#hours`·`/#location`·`/#price`·루트) 링크로 교체(평일·토요일 진료시간, **수요일 정상 진료**, 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보, 전화 032-435-3337 비용 문의 유지). `treatments_content/{ko,en,ja,zh,ar}.py` 수정 후 `build_treatments.py` 재생성. 한국어 시술 페이지의 '자주 묻는 질문 16문항' 표기도 현행 25문항으로 정정.
+- **hreflang 전수 검사**: 허브 5×6 · 시술 20×6 · 가이드 6×3 · 가이드 목록 2×3 = 33페이지 174개 hreflang 링크 상호 대칭·x-default·canonical 확인, 누락·오타·비대칭 0건. `check_multilang.py`에 8) 노출 날짜·한국어 '한국 ' 키워드·AI 메타 문구·이미지·허브 언어바·`#compare` 상세 링크·시술 하단 요약, 9) hreflang 상호 대칭 33페이지 매트릭스, 10) JSON-LD 무결성(MedicalClinic 31/31 `medicalSpecialty`, `sameAs` 17개 통일, `alternateName` 4개), 11) 미색인 점검 대상 2 URL(sitemap·canonical·robots) 검사 섹션 추가.
+- **미색인 점검**: `treatments/fat-dissolving/`·`treatments/onda-lifting/` 모두 `sitemap.xml` 포함·canonical 일치·`robots: index, follow, max-image-preview:large`(noindex 아님)·라이브 HTTP 200 확인. Google Search Console 재색인은 일일 할당량 리셋(16:00) 후 별도 스케줄(`🔍-구글-서치콘솔-잔여-url-일괄-색인`)에서 처리.
+- **검증**: `python3 check_multilang.py` PASS, `python3 check_noprice.py` PASS, JSON-LD 문법 오류 0건, 노출 날짜 0건, 한국어 '한국 ' 키워드 0건, AI 메타 문구 0건, `og:image`/`twitter:image` 0건, 스레드 링크 0건, hreflang 대칭 33/33, meta title ≤70자·description 120~160자 유지.
+- **배포·확인(2026-12-22)**: 커밋 `c85dc20`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`(09:23 KST). sitemap 33 URL 전부 라이브 HTTP 200 + 전 페이지 노출 날짜 0건·canonical 일치 확인, 라이브 한국어 허브에서 `인천 구월동 다이어트 의원`·`العربية` 언어바·`상세 안내 보기` 7개·`#compare` 4개 상세 링크 확인.
+- **Bing Webmaster Tools URL Submission(2026-12-22 09:29 KST)**: 09:00 리셋 후 잔여 할당량 100 확인, 변경된 33개 URL 전체 제출 성공(URLs submitted today 33·잔여 67, 목록 Today at 09:29). 스크린샷 `downloads/bing_zeroincheon_faq_full_revision_33_submitted_20261222.png`.
+
 ## 2026-12-21 스레드 링크 전면 삭제 · Substack·Tumblr·Medium 연결
 
 지훈 님 지시(제목 “🔗 깃허브 FAQ 스레드 삭제 및 Substack·Tumblr 등 연결”, 원문 “스레드는 링크 삭제해줘”·“미디움 텀블러 구글사이츠 등등등 새로추가되면 항상”·“깃허브 faq에 연결된 모든 링크 주소를 나한테 다 줘”)로 GitHub Pages FAQ 전체에서 Threads를 제거하고 신규 채널 Substack·Tumblr를 추가했다.

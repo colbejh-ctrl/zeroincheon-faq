@@ -6,6 +6,17 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-22 한국어 메인 FAQ 1~30번 번호 표기
+
+- **번호 표기**: 한국어 메인 `index.html`의 화면 FAQ 30문항(`.qa h3`)과
+  JSON-LD `FAQPage` 30문항(`Question.name`) 앞에 `1. `~`30. `를 같은 순서로 붙여
+  두 목록이 글자 단위로 동일하게 유지되도록 했다. 질문·답변 본문은 바꾸지 않았다.
+- **생성기**: 한국어 메인 FAQ는 정적 `index.html`에 직접 있어
+  `build_guides.py`·`build_treatments.py`는 이 문항을 생성하지 않으므로 수정하지 않았다.
+- **검증**: 화면·JSON-LD 각 30문항, 번호 `1.`~`30.` 순서와 두 목록 동일성 확인.
+  `python3 check_multilang.py` PASS, `python3 check_noprice.py` PASS.
+- **배포**: 같은 커밋을 `main`·`gh-pages`에 푸시했다.
+
 ## 2026-12-22 FAQ 27~30번 문항 추가
 
 - **메인 FAQ 27~30번 추가**: 한국어 메인(`index.html`) FAQ 섹션 끝에 27번 초진 진행 순서·소요 시간, 28번 남성 시술 가능 여부, 29번 시술별 붓기·멍·운동 재개, 30번 지방분해주사·리프팅 횟수·주기 문항을 사용자 제공 원문 그대로 추가. JSON-LD `FAQPage` `mainEntity`에도 같은 문항을 넣어 **30문항** 화면·스키마 100% 일치. FAQ 소개문도 `상담 전에 가장 많이 확인하는 30가지입니다. 뒤쪽 14문항은 내원 전후에 자주 확인하는 상황별 질문입니다.`로 수정. `llms.txt`는 개별 Q&A를 미러링하지 않아 변경 없음.

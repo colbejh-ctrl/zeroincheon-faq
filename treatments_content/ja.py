@@ -81,7 +81,7 @@ COMMON = {
     "others_hub": ("施術Q&amp;Aハブ", "診療時間・施術比較表・よくある質問16件"),
     "clinic_sub": "診療時間・アクセス・予約方法のご案内です。仁川国際空港から車または空港リムジンバスで約1時間です。",
     "clinic_blocks": [
-        ('p', '<strong>診療時間</strong> — 平日 10:00～20:00（昼休み 13:00～14:00）· 土曜 09:30～16:00 · 日曜・祝日は休診 · <strong>水曜日も通常診療</strong>。<br><strong>アクセス</strong> — 仁川1号線 仁川ターミナル駅2番出口・芸術会館駅5・6番出口から徒歩、建物の駐車場を利用できます。<br><strong>予約・費用</strong> — お電話 +82-32-435-3337 またはNaver予約。'),
+        ('p', '<strong>診療時間</strong> — 平日 10:00～20:00（昼休み 13:00～14:00）· 土曜 09:30～16:00 · 日曜・祝日は休診 · <strong>水曜日も通常診療</strong>。<br><strong>アクセス</strong> — 仁川1号線 仁川ターミナル駅2番出口・芸術会館駅5・6番出口から徒歩、建物の無料地下駐車場を利用できます。<br><strong>予約・費用</strong> — お電話 +82-32-435-3337 またはNaver予約。'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#hours">診療時間の詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#location">アクセスの詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">費用のご案内</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/">ハブトップ</a>'),
     ],
     "footer_line1": "<strong>ゼロクリニック仁川店（제로의원 인천）</strong> · 院長 ファン・ヒジェ · 事業者登録番号 402-37-67799",

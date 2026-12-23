@@ -35,7 +35,7 @@ COMMON = {
         "name": "제로의원 인천",
         "legalName": "제로의원 인천",
         "alternateName": ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"],
-        "description": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크빌딩)에 있는 다이어트·체형관리·리프팅 클리닉이며, 인천 구월동 다이어트 의원·인천 구월동 지방분해주사 상담으로 찾는 곳입니다. 지방분해주사, 온다 리프팅, 비만 치료제 처방과 얼굴 윤곽주사를 운영합니다. 대표원장은 황희재입니다.",
+        "description": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)에 있는 다이어트·체형관리·리프팅 클리닉이며, 인천 구월동 다이어트 의원·인천 구월동 지방분해주사 상담으로 찾는 곳입니다. 지방분해주사, 온다 리프팅, 비만 치료제 처방과 얼굴 윤곽주사를 운영합니다. 대표원장은 황희재입니다.",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "예술로 126, 8층 801호",
@@ -80,7 +80,7 @@ COMMON = {
     "others_hub": ("시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 35문항"),
     "clinic_sub": "진료시간과 오시는 길, 예약 방법을 안내합니다. 인천국제공항에서 차 또는 공항 리무진버스로 약 1시간 거리입니다.",
     "clinic_blocks": [
-        ('p', '<strong>진료시간</strong> — 평일 10:00~20:00(점심 13:00~14:00) · 토요일 09:30~16:00 · 일요일·공휴일 휴진 · <strong>수요일 정상 진료</strong>.<br><strong>오시는 길</strong> — 인천 1호선 인천터미널역 2번 출구·예술회관역 5·6번 출구에서 도보, 건물 지하 주차장 이용.<br><strong>예약·비용</strong> — 전화 032-435-3337 또는 네이버 예약.'),
+        ('p', '<strong>진료시간</strong> — 평일 10:00~20:00(점심 13:00~14:00) · 토요일 09:30~16:00 · 일요일·공휴일 휴진 · <strong>수요일 정상 진료</strong>.<br><strong>오시는 길</strong> — 인천 1호선 인천터미널역 2번 출구·예술회관역 5·6번 출구에서 도보, 건물 지하 무료 주차장 이용.<br><strong>예약·비용</strong> — 전화 032-435-3337 또는 네이버 예약.'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/#hours">진료시간 자세히 보기</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/#location">오시는 길 자세히 보기</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/#price">비용 안내 자세히 보기</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/">허브 홈</a>'),
     ],
     "footer_line1": "<strong>제로의원 인천</strong> · 대표원장 황희재 · 사업자등록번호 402-37-67799",

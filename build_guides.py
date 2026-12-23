@@ -151,7 +151,7 @@ COMMON = {
         },
         "clinic_note": "<strong>수요일 진료 안내</strong> — 제로의원 인천은 수요일에도 평일과 동일하게 10:00~20:00 진료합니다. 일부 지도·검색 서비스에는 수요일을 쉬는 날로 표기한 잘못된 정보가 남아 있습니다.",
         "clinic_cards": [
-            ("주소", "<address class=\"addr\">인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)<br>(구월동, 링크126)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">네이버 지도에서 보기</a></p>"),
+            ("주소", "<address class=\"addr\">인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">네이버 지도에서 보기</a></p>"),
             ("지하철", "<p>인천 1호선 <strong>인천터미널역 2번 출구</strong>에서 도보 약 5분<br>인천 1호선 <strong>예술회관역 5·6번 출구</strong>에서 도보 약 3분</p>"),
             ("자가용·주차", "<p>내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”을 검색하세요. <strong>지하 무료주차 가능</strong>을 이용할 수 있습니다.</p>"),
             ("전화·예약", "<p><a href=\"tel:+82324353337\">032-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">네이버 예약 바로가기</a></p>"),

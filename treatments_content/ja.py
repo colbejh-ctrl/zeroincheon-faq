@@ -26,7 +26,7 @@ COMMON = {
         ("clinic", "アクセス・予約"),
     ],
     "hero_facts": [
-        ("住所", "仁川・南洞区芸術路126<br>8階801号（クォルドン）"),
+        ("住所", "仁川・南洞区芸術路126<br>8階801号（クォルドン、リンク126）"),
         ("平日診療", "10:00 ~ 20:00<br><span style=\"font-weight:500;color:#cfe3f2\">昼休み 13:00~14:00</span>"),
         ("土曜日", "09:30 ~ 16:00<br><span style=\"font-weight:500;color:#cfe3f2\">昼休みなしで診療</span>"),
         ("休診日", "日曜・祝日<br><span style=\"font-weight:500;color:#cfe3f2\">水曜日も通常診療</span>"),
@@ -85,7 +85,7 @@ COMMON = {
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#hours">診療時間の詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#location">アクセスの詳細</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/#price">費用のご案内</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/ja/">ハブトップ</a>'),
     ],
     "footer_line1": "<strong>ゼロクリニック仁川店（제로의원 인천）</strong> · 院長 ファン・ヒジェ · 事業者登録番号 402-37-67799",
-    "footer_line2": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン） · 電話 +82-32-435-3337",
+    "footer_line2": "韓国・仁川広域市南洞区芸術路126、8階801号（クォルドン、リンク126） · 電話 +82-32-435-3337",
     "footer_line3": "診療時間: 平日 10:00～20:00（昼休み 13:00～14:00） · 土曜 09:30～16:00 · 日曜・祝日は休診 · 水曜日も通常診療",
     "footer_disclaimer": "美容目的の施術は韓国の健康保険が適用されない自費項目です。施術の効果・副作用には個人差があり、施術の可否と方法は診察後に決まります。診療時間・費用・イベントは変更になる場合があります。",
     "footer_small": "このページは、ゼロクリニック仁川店が公開している診療情報を施術別にわかりやすくまとめた詳細案内です。診療時間・施術比較表・よくある質問16件は{hub_link}でご覧いただけます。公式の診療案内は<a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>、韓国語・英語のガイドは<a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a>・<a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a>でもご覧いただけます。 ゼロクリニック仁川店は<a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naverブログ</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Googleマップ</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalkチャンネル</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc（グッドドク）</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc（モドゥドク）</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket（ヨシンチケット）</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni（カンナムオンニ）</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk（バビトーク）</a>でもご覧いただけます。",

@@ -81,7 +81,7 @@ COMMON = {
     "others_hub": ("项目问答首页", "接诊时间·项目对比表·16条常见问题"),
     "clinic_sub": "接诊时间、交通方式与预约方法的说明。从仁川国际机场乘车或乘坐机场大巴约1小时。",
     "clinic_blocks": [
-        ('p', '<strong>接诊时间</strong> — 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · <strong>周三正常接诊</strong>。<br><strong>交通方式</strong> — 仁川1号线仁川客运站2号出口·艺术会馆站5·6号出口步行即到，可使用建筑免费地下停车场。<br><strong>预约·费用</strong> — 致电 +82-32-435-3337 或Naver预约。'),
+        ('p', '<strong>接诊时间</strong> — 工作日 10:00–20:00（午休 13:00–14:00）· 周六 09:30–16:00 · 周日及法定节假日休息 · <strong>周三正常接诊</strong>。<br><strong>交通方式</strong> — 仁川1号线仁川客运站2号出口·艺术会馆站5·6号出口步行即到，免费地下停车场可供使用。<br><strong>预约·费用</strong> — 致电 +82-32-435-3337 或Naver预约。'),
         ('p', '<a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#hours">查看接诊时间</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#location">查看交通方式</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/#price">查看费用说明</a> · <a href="https://colbejh-ctrl.github.io/zeroincheon-faq/zh/">首页</a>'),
     ],
     "footer_line1": "<strong>Zero Clinic仁川店（제로의원 인천）</strong> · 院长 黄熙宰 · 营业执照号 402-37-67799",

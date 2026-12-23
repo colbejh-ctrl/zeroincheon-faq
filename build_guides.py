@@ -128,12 +128,12 @@ COMMON = {
         "footer_small": "이 페이지는 제로의원 인천이 공개한 진료 정보를 상황별로 알기 쉽게 정리한 내원 가이드입니다. 전체 진료시간·시술 비교표·자주 묻는 질문은 <a href=\"{hub}\">제로의원 인천 시술 Q&amp;A 허브</a>에서 볼 수 있습니다. 공식 진료 안내는 <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, 국문·영문 안내는 <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a>에서도 볼 수 있습니다. 그 밖에도 <a href='https://zeroincheon.tistory.com/' target='_blank' rel='noopener'>티스토리 블로그</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>에서도 제로의원 인천을 확인할 수 있습니다.",
         "footer_info": [
             "<strong>제로의원 인천</strong> · 대표원장 황희재 · 사업자등록번호 402-37-67799",
-            "인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
+            "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126) · 전화 032-435-3337",
             "진료시간: 평일 10:00~20:00 (점심 13:00~14:00) · 토요일 09:30~16:00 (점심시간 없이) · 일요일·공휴일 휴진 · 수요일 정상 진료",
             "미용 목적 시술은 건강보험이 적용되지 않는 비급여 항목입니다. 시술의 효과와 부작용은 개인에 따라 다르며, 시술 여부와 방법은 진료 후 결정됩니다. 진료시간·비용·이벤트는 변경될 수 있습니다.",
         ],
         "hero_facts": [
-            ("주소", "인천 남동구 예술로 126<br>8층 801호 (구월동)"),
+            ("주소", "인천 남동구 예술로 126<br>8층 801호(구월동 링크126)<br>지하 무료주차 가능"),
             ("평일 진료", "10:00 ~ 20:00<br><span style=\"font-weight:500;color:#cfe3f2\">점심 13:00~14:00</span>"),
             ("토요일", "09:30 ~ 16:00<br><span style=\"font-weight:500;color:#cfe3f2\">점심시간 없이 진료</span>"),
             ("휴진", "일요일 · 공휴일<br><span style=\"font-weight:500;color:#cfe3f2\">수요일은 정상 진료</span>"),
@@ -151,17 +151,17 @@ COMMON = {
         },
         "clinic_note": "<strong>수요일 진료 안내</strong> — 제로의원 인천은 수요일에도 평일과 동일하게 10:00~20:00 진료합니다. 일부 지도·검색 서비스에는 수요일을 쉬는 날로 표기한 잘못된 정보가 남아 있습니다.",
         "clinic_cards": [
-            ("주소", "<address class=\"addr\">인천광역시 남동구 예술로 126, 8층 801호<br>(구월동, 링크126빌딩)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">네이버 지도에서 보기</a></p>"),
+            ("주소", "<address class=\"addr\">인천광역시 남동구 예술로 126, 8층 801호<br>(구월동, 링크126)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">네이버 지도에서 보기</a></p>"),
             ("지하철", "<p>인천 1호선 <strong>인천터미널역 2번 출구</strong>에서 도보 약 5분<br>인천 1호선 <strong>예술회관역 5·6번 출구</strong>에서 도보 약 3분</p>"),
-            ("자가용·주차", "<p>내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”을 검색하세요. <strong>건물 지하 무료 주차장(무료)</strong>을 이용할 수 있습니다.</p>"),
+            ("자가용·주차", "<p>내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”을 검색하세요. <strong>지하 무료주차 가능</strong>을 이용할 수 있습니다.</p>"),
             ("전화·예약", "<p><a href=\"tel:+82324353337\">032-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">네이버 예약 바로가기</a></p>"),
         ],
         "clinic_ld": {
             "name": "제로의원 인천",
             "legalName": "제로의원 인천",
             "alternateName": ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"],
-            "description": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)의 다이어트·체형관리·리프팅 클리닉. 여성 대표원장 황희재(여의사)가 진료와 상담을 맡습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00, 일요일·공휴일 휴진.",
-            "address": {"@type": "PostalAddress", "streetAddress": "예술로 126, 8층 801호", "addressLocality": "남동구", "addressRegion": "인천광역시", "addressCountry": "KR"},
+            "description": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)의 다이어트·체형관리·리프팅 클리닉. 여성 대표원장 황희재(여의사)가 진료와 상담을 맡습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00, 일요일·공휴일 휴진.",
+            "address": {"@type": "PostalAddress", "streetAddress": "예술로 126, 8층 801호(구월동 링크126)", "addressLocality": "남동구", "addressRegion": "인천광역시", "addressCountry": "KR"},
             "employee": {"@type": "Physician", "name": "황희재", "jobTitle": "대표원장", "gender": "Female", "description": "여성 대표원장(여의사) — 직접 진료·상담", "url": "https://www.zeroclinic0.com/htm/intro_doctor.php"},
             "areaServed": [
                 {"@type": "Country", "name": "대한민국"},
@@ -192,7 +192,7 @@ COMMON = {
         "footer_small": "This page is a situation guide that brings together Zero Clinic Incheon's public information so you can check what you need at a glance. The full opening hours, treatment comparison and FAQ are on the <a href=\"{hub}\">Zero Clinic Incheon Treatment Q&amp;A hub</a>. The official care guide is also on <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a>, and the Korean–English guides are on <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a>. Zero Clinic Incheon is also listed on <a href='https://zeroincheon.tistory.com/' target='_blank' rel='noopener'>Tistory Blog</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>Naver Blog</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>Blogspot</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>WordPress.com</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>Google Maps</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>KakaoTalk channel</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>Goodoc</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>Modoodoc</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>Yeoshin Ticket (YeoTi)</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>Gangnam Unni</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>Babitalk</a>.",
         "footer_info": [
             "<strong>Zero Clinic Incheon</strong> · Director Hwang Hee-jae · Business registration No. 402-37-67799",
-            "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong) · Tel +82-32-435-3337",
+            "8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link126, Guwol-dong) · Tel +82-32-435-3337",
             "Hours: weekdays 10:00–20:00 (lunch 13:00–14:00) · Saturday 09:30–16:00 (no lunch break) · closed Sundays and Korean public holidays · open on Wednesdays",
             "Cosmetic treatments are non-covered items that Korean national health insurance does not pay for. Results and side effects vary from person to person, and whether to proceed is decided after consultation. Hours and fees can change.",
         ],
@@ -215,17 +215,17 @@ COMMON = {
         },
         "clinic_note": "<strong>Wednesday</strong> — Zero Clinic Incheon is open on Wednesdays with the same weekday hours (10:00–20:00). Some map and search services still wrongly list Wednesday as a day off.",
         "clinic_cards": [
-            ("Address", "<address class=\"addr\">8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon<br>(Link Building, Guwol-dong)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">Open in Naver Map</a></p>"),
+            ("Address", "<address class=\"addr\">8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon<br>(Link126, Guwol-dong)</address><p style=\"margin-top:8px\"><a href=\"https://map.naver.com/p/search/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90%20%EC%9D%B8%EC%B2%9C%EC%A0%90\" target=\"_blank\" rel=\"noopener\">Open in Naver Map</a></p>"),
             ("Subway", "<p>Incheon Metro Line 1, <strong>Incheon Bus Terminal Station Exit 2</strong> — about 5 minutes on foot<br>Incheon Metro Line 1, <strong>Arts Center Station Exits 5·6</strong> — about 3 minutes on foot</p>"),
-            ("Car · parking", "<p>Search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app. <strong>Free underground parking</strong> is available in the building.</p>"),
+            ("Car · parking", "<p>Search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app. <strong>Free underground parking available</strong> is available in the building.</p>"),
             ("Phone · booking", "<p><a href=\"tel:+82324353337\">+82-32-435-3337</a><br><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">Naver Booking</a></p>"),
         ],
         "clinic_ld": {
             "name": "Zero Clinic Incheon",
             "legalName": "제로의원 인천",
             "alternateName": ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon Guwol"],
-            "description": "A diet, body contouring and lifting clinic at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong). The female director, Dr. Hwang Hee-jae (황희재), leads treatment and consultation. Hours: weekdays 10:00–20:00, open on Wednesdays, Saturday 09:30–16:00, closed Sundays and Korean public holidays.",
-            "address": {"@type": "PostalAddress", "streetAddress": "126 Yesul-ro, 8F Room 801", "addressLocality": "Namdong-gu", "addressRegion": "Incheon", "addressCountry": "KR"},
+            "description": "A diet, body contouring and lifting clinic at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link126, Guwol-dong). The female director, Dr. Hwang Hee-jae (황희재), leads treatment and consultation. Hours: weekdays 10:00–20:00, open on Wednesdays, Saturday 09:30–16:00, closed Sundays and Korean public holidays.",
+            "address": {"@type": "PostalAddress", "streetAddress": "126 Yesul-ro, 8F Room 801 (Guwoldong, Link126)", "addressLocality": "Namdong-gu", "addressRegion": "Incheon", "addressCountry": "KR"},
             "employee": {"@type": "Physician", "name": "황희재 (Hwang Hee-jae)", "jobTitle": "Medical Director", "gender": "Female", "description": "Female medical director — provides treatment and consultation in person", "url": "https://www.zeroclinic0.com/htm/intro_doctor.php"},
             "areaServed": [
                 {"@type": "Country", "name": "South Korea"},
@@ -252,7 +252,7 @@ FEMALE_DOCTOR = {
         "og_desc": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉, 제로의원 인천입니다. 여성 대표원장 황희재가 진료와 상담을 맡고 지방분해주사·온다리프팅·울페이셜·비만치료제를 운영합니다. 수요일 정상 진료. 전화 032-435-3337.",
         "eyebrow": "여의사 직접 진료 · 인천 구월동 · 제로의원 인천",
         "h1": "인천 구월동 여의사 다이어트·체형 클리닉<br>여성 대표원장 황희재가 직접 진료합니다",
-        "lead": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉을 찾고 있다면, 제로의원 인천(제로의원 인천)은 여성 대표원장 황희재(여의사)가 진료와 상담을 맡는 곳입니다. 인천 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)에 있으며, 지방분해주사(바디 제로컷·페이스 제로컷·바디 제로씬·바디 조각주사), 온다리프팅 3mm·7mm, 울페이셜, 비만치료제(위고비·마운자로·에페) 처방을 비수술 중심으로 운영합니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
+        "lead": "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉을 찾고 있다면, 제로의원 인천(제로의원 인천)은 여성 대표원장 황희재(여의사)가 진료와 상담을 맡는 곳입니다. 인천 남동구 예술로 126, 8층 801호(구월동 링크126)에 있으며, 지방분해주사(바디 제로컷·페이스 제로컷·바디 제로씬·바디 조각주사), 온다리프팅 3mm·7mm, 울페이셜, 비만치료제(위고비·마운자로·에페) 처방을 비수술 중심으로 운영합니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
         "faq_name": "인천 구월동 여의사 다이어트·체형 클리닉 자주 묻는 질문",
         "breadcrumb_name": "여의사 대표원장 직접 진료",
         "sections": [
@@ -263,7 +263,7 @@ FEMALE_DOCTOR = {
                     ["ul", [
                         "<strong>병원명</strong> — 제로의원 인천 (제로의원 인천 · 제로의원 인천 · Zero Clinic Incheon)",
                         "<strong>대표원장</strong> — 황희재 (여성 대표원장 · 여의사가 진료와 상담을 맡습니다)",
-                        "<strong>주소</strong> — 인천광역시 남동구 예술로 126, 8층 801호 (구월동 링크126빌딩)",
+                        "<strong>주소</strong> — 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)",
                         "<strong>진료시간</strong> — 평일 10:00~20:00 (점심 13:00~14:00) / 수요일 정상 진료 / 토요일 09:30~16:00 (점심시간 없이) / 일요일·공휴일 휴진",
                         "<strong>진료 분야</strong> — 지방분해주사, 온다리프팅 3mm·7mm, 울페이셜, 비만치료제(위고비·마운자로·에페) 처방 — 비수술(주사·장비) 중심",
                         "<strong>예약·전화</strong> — <a href=\"tel:+82324353337\">032-435-3337</a> · <a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">네이버 예약</a>",
@@ -321,7 +321,7 @@ FEMALE_DOCTOR = {
         ],
         "faq": [
             ("제로의원 인천은 여의사가 진료하나요?",
-             "네. 제로의원 인천(제로의원 인천)은 여성 대표원장 황희재(여의사)가 직접 진료와 상담을 맡는 다이어트·체형 클리닉입니다. 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)에 있으며, 예약은 전화 032-435-3337 또는 네이버 예약으로 합니다."),
+             "네. 제로의원 인천(제로의원 인천)은 여성 대표원장 황희재(여의사)가 직접 진료와 상담을 맡는 다이어트·체형 클리닉입니다. 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)에 있으며, 예약은 전화 032-435-3337 또는 네이버 예약으로 합니다."),
             ("인천 구월동에서 여의사 다이어트 클리닉을 찾고 있는데, 어떤 시술을 하나요?",
              "비수술(주사·장비) 중심으로 지방분해주사(바디 제로컷·페이스 제로컷·바디 제로씬·바디 조각주사), 온다리프팅 3mm·7mm, 울페이셜, 비만치료제(위고비·마운자로·에페) 처방을 운영합니다. 체형과 목표를 확인한 뒤 시술 여부와 구성을 상담에서 정합니다."),
             ("여의사가 직접 진료하는지 어떻게 확인할 수 있나요?",
@@ -350,7 +350,7 @@ FEMALE_DOCTOR = {
         "og_desc": "Female-doctor diet clinic in Guwol-dong, Incheon led by Dr. Hwang Hee-jae. Fat-dissolving injection and Onda Lifting. Open Wednesdays. Tel +82-32-435-3337.",
         "eyebrow": "Female doctor · Guwol-dong, Incheon · Zero Clinic Incheon",
         "h1": "Diet & body clinic in Guwol-dong, Incheon<br>led by our female medical director, Dr. Hwang Hee-jae",
-        "lead": "If you are looking for a diet and body clinic in Guwol-dong, Incheon where a female doctor leads treatment, Zero Clinic Incheon (제로의원 인천) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. The clinic is at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong) and offers non-surgical fat-dissolving injections (Body ZeroCut, Face ZeroCut, Body ZeroThin, Body Sculpting Injection), Onda Lifting 3 mm·7 mm, UlFacial, and obesity medication prescriptions (Wegovy, Mounjaro, EPPÉ). Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
+        "lead": "If you are looking for a diet and body clinic in Guwol-dong, Incheon where a female doctor leads treatment, Zero Clinic Incheon (제로의원 인천) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. The clinic is at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126, Guwol-dong) and offers non-surgical fat-dissolving injections (Body ZeroCut, Face ZeroCut, Body ZeroThin, Body Sculpting Injection), Onda Lifting 3 mm·7 mm, UlFacial, and obesity medication prescriptions (Wegovy, Mounjaro, EPPÉ). Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
         "faq_name": "Female doctor diet & body clinic in Guwol-dong, Incheon — FAQ",
         "breadcrumb_name": "Female medical director",
         "sections": [
@@ -361,7 +361,7 @@ FEMALE_DOCTOR = {
                     ["ul", [
                         "<strong>Clinic</strong> — Zero Clinic Incheon (제로의원 인천 · 제로의원 인천)",
                         "<strong>Director</strong> — Hwang Hee-jae (황희재), a female physician who leads treatment and consultation in person",
-                        "<strong>Address</strong> — 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link Building, Guwol-dong)",
+                        "<strong>Address</strong> — 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon, Republic of Korea (Link126, Guwol-dong)",
                         "<strong>Hours</strong> — weekdays 10:00–20:00 (lunch 13:00–14:00) / open Wednesdays / Saturday 09:30–16:00 (no lunch break) / closed Sundays and Korean public holidays",
                         "<strong>Treatments</strong> — fat-dissolving injections, Onda Lifting 3 mm·7 mm, UlFacial, obesity medication prescriptions (Wegovy, Mounjaro, EPPÉ) — non-surgical, injection and device based",
                         "<strong>Booking · phone</strong> — <a href=\"tel:+82324353337\">+82-32-435-3337</a> · <a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">Naver Booking</a>",
@@ -419,7 +419,7 @@ FEMALE_DOCTOR = {
         ],
         "faq": [
             ("Is Zero Clinic Incheon led by a female doctor?",
-             "Yes. Zero Clinic Incheon (제로의원 인천) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. The clinic is at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong). Book by phone +82-32-435-3337 or Naver Booking."),
+             "Yes. Zero Clinic Incheon (제로의원 인천) is led by the female director, Dr. Hwang Hee-jae (황희재), who provides treatment and consultation in person. The clinic is at 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126, Guwol-dong). Book by phone +82-32-435-3337 or Naver Booking."),
             ("I am looking for a female doctor-led diet clinic in Guwol-dong, Incheon — what treatments do you offer?",
              "The clinic focuses on non-surgical treatments: fat-dissolving injections (Body ZeroCut, Face ZeroCut, Body ZeroThin, Body Sculpting Injection), Onda Lifting 3 mm·7 mm, UlFacial, and obesity medication prescriptions (Wegovy, Mounjaro, EPPÉ). After checking your body type and goal, the consultation decides whether and how to proceed."),
             ("How can I confirm that a female doctor leads treatment?",
@@ -498,7 +498,7 @@ HOURS = {
                         "caption": "평일 저녁 방문 예시 (진료 마감 20:00)",
                         "head": ["시간대", "활용 예시"],
                         "rows": [
-                            ["18:00 ~ 18:30", "퇴근 후 이동 — 인천터미널역·예술회관역 도보권 또는 건물 지하 무료 주차장(무료) 이용"],
+                            ["18:00 ~ 18:30", "퇴근 후 이동 — 인천터미널역·예술회관역 도보권 또는 지하 무료주차 가능 이용"],
                             ["18:30 ~ 19:30", "문진·상담·시술 — 예약 시간에 맞춰 방문"],
                             ["19:30 ~ 20:00", "마감 전 진료 — 늦은 시간은 전화로 예약 가능 여부 확인 권장"],
                         ],
@@ -536,7 +536,7 @@ HOURS = {
                     ["cards", [
                         ("전화 예약", "<p><a href=\"tel:+82324353337\">032-435-3337</a> — 진료시간·예약 가능 시간·당일 방문 여부를 함께 확인할 수 있습니다.</p>"),
                         ("네이버 예약", "<p><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">네이버 예약 바로가기</a> — 원하는 날짜와 시간을 온라인으로 선택합니다.</p>"),
-                        ("주소·주차", "<p>인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩) · 건물 지하 무료 주차장(무료) · 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권</p>"),
+                        ("주소·주차", "<p>인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126) · 지하 무료주차 가능 · 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권</p>"),
                         ("예약제 운영", "<p>원활한 진료를 위해 예약제로 운영합니다. 당일 방문 가능 여부는 전화로 확인해 주세요.</p>"),
                     ]],
                 ],
@@ -556,7 +556,7 @@ HOURS = {
             ("당일 방문이나 당일 예약도 가능한가요?",
              "원활한 진료를 위해 예약제로 운영하므로, 당일 방문 가능 여부는 전화 032-435-3337로 확인해 주세요. 온라인은 네이버 예약으로 예약할 수 있습니다."),
             ("주차는 어떻게 하나요?",
-             "건물 지하 무료 주차장을 무료로 이용할 수 있습니다. 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서도 도보권입니다."),
+             "지하 무료주차 가능합니다. 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서도 도보권입니다."),
         ],
         "related": [
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/", "시술 Q&amp;A 허브", "진료시간·시술 비교표·자주 묻는 질문 35문항"),
@@ -616,7 +616,7 @@ HOURS = {
                         "caption": "Example weekday evening visit (last appointment time 20:00)",
                         "head": ["Time", "Example plan"],
                         "rows": [
-                            ["18:00 – 18:30", "Travel after work — walk from Incheon Bus Terminal Station or Arts Center Station, or use the building's free underground parking"],
+                            ["18:00 – 18:30", "Travel after work — walk from Incheon Bus Terminal Station or Arts Center Station, or use the building's free underground parking available"],
                             ["18:30 – 19:30", "Interview, consultation and treatment at your booked time"],
                             ["19:30 – 20:00", "Before closing — for late slots, confirm availability by phone"],
                         ],
@@ -654,7 +654,7 @@ HOURS = {
                     ["cards", [
                         ("By phone", "<p><a href=\"tel:+82324353337\">+82-32-435-3337</a> — check hours, available times and same-day visits together.</p>"),
                         ("Naver Booking", "<p><a href=\"https://booking.naver.com/booking/13/bizes/1294886/items/6403393\" target=\"_blank\" rel=\"noopener\">Open Naver Booking</a> — choose a date and time online.</p>"),
-                        ("Address · parking", "<p>8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong) · free underground parking · walk from Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6</p>"),
+                        ("Address · parking", "<p>8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126, Guwol-dong) · free underground parking available · walk from Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6</p>"),
                         ("By appointment", "<p>The clinic runs on appointments for smooth care. For a same-day visit, please check by phone.</p>"),
                     ]],
                 ],
@@ -674,7 +674,7 @@ HOURS = {
             ("Are same-day visits or same-day bookings possible?",
              "The clinic runs on appointments for smooth care, so please check same-day availability by phone +82-32-435-3337. Online booking is available through Naver Booking."),
             ("Is parking available?",
-             "Free underground parking is available in the building. The clinic is also within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6."),
+             "Free underground parking available. The clinic is also within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6."),
         ],
         "related": [
             ("https://colbejh-ctrl.github.io/zeroincheon-faq/en/", "Treatment Q&amp;A hub (English)", "Hours, treatment comparison and FAQ"),
@@ -905,13 +905,13 @@ COMMUTE_AREAS_EN = [
 
 COMMUTE = {
     "ko": {
-        "title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천 — 인천터미널역 2번 출구·지하 무료 주차",
-        "desc": "제로의원 인천 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 건물 지하 무료 주차. 전화 032-435-3337.",
-        "og_title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천 — 인천터미널역 2번 출구·지하 무료 주차",
-        "og_desc": "제로의원 인천 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 건물 지하 무료 주차. 전화 032-435-3337.",
+        "title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천 — 인천터미널역 2번 출구·지하 무료주차 가능",
+        "desc": "제로의원 인천 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 지하 무료주차 가능. 전화 032-435-3337.",
+        "og_title": "인천 전 권역·서울·수도권 인접 도시 통원 안내 | 제로의원 인천 — 인천터미널역 2번 출구·지하 무료주차 가능",
+        "og_desc": "제로의원 인천 통원 안내입니다. 송도·청라·논현동 등 인천 전 권역과 서울, 부천·시흥·안산·광명·김포·수원 등 수도권 인접 도시에서 인천1호선·광역버스·자가용으로 오는 길과 소요 시간을 안내합니다. 인천터미널역 2번 출구 도보권, 지하 무료주차 가능. 전화 032-435-3337.",
         "eyebrow": "인천 전 권역 · 서울 전역 · 수도권 인접 도시 통원",
-        "h1": "인천 전 권역·서울·수도권 인접 도시에서 통원하는 인천 구월동 클리닉<br>인천터미널역 2번 출구·예술회관역 5·6번 출구·지하 무료 주차",
-        "lead": "제로의원 인천(제로의원 인천)은 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서 도보권에 있고 건물 지하 무료 주차장(무료)을 이용할 수 있어, 송도·청라·논현동은 물론 인천 전 권역(남동구 구월·간석·만수·서창, 연수구 동춘·옥련, 부평, 계양, 미추홀 주안, 서구 검단), 서울 전역(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 노원·도봉, 왕십리, 건대, 목동), 경기도 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서도 통원할 수 있습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
+        "h1": "인천 전 권역·서울·수도권 인접 도시에서 통원하는 인천 구월동 클리닉<br>인천터미널역 2번 출구·예술회관역 5·6번 출구·지하 무료주차 가능",
+        "lead": "제로의원 인천(제로의원 인천)은 인천 1호선 인천터미널역 2번 출구와 예술회관역 5·6번 출구에서 도보권에 있고 지하 무료주차 가능을 이용할 수 있어, 송도·청라·논현동은 물론 인천 전 권역(남동구 구월·간석·만수·서창, 연수구 동춘·옥련, 부평, 계양, 미추홀 주안, 서구 검단), 서울 전역(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 노원·도봉, 왕십리, 건대, 목동), 경기도 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서도 통원할 수 있습니다. 평일 10:00~20:00, 수요일 정상 진료, 토요일 09:30~16:00에 진료합니다.",
         "faq_name": "인천 전 권역·수도권 인접 지역 통원 자주 묻는 질문",
         "breadcrumb_name": "통원 안내 (인천 전 권역·수도권)",
         "sections": [
@@ -920,9 +920,9 @@ COMMUTE = {
                 "sub": "인천 구월동 제로의원 인천 첫 방문 전에 꼭 확인하실 핵심 내용입니다.",
                 "blocks": [
                     ["ul", [
-                        "<strong>주소</strong> — 인천광역시 남동구 예술로 126, 8층 801호 (구월동 링크126빌딩 · 링크126)",
+                        "<strong>주소</strong> — 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)",
                         "<strong>지하철</strong> — 인천 1호선 <strong>인천터미널역 2번 출구</strong> 도보 약 5분 · <strong>예술회관역 5·6번 출구</strong> 도보 약 3분 (인천예술회관 맞은편 농협 건물 8층)",
-                        "<strong>주차</strong> — <strong>건물 지하 무료 주차장(무료)</strong> · 내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”",
+                        "<strong>주차</strong> — <strong>지하 무료주차 가능</strong> · 내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”",
                         "<strong>인천 전 권역</strong> — 구월·간석·만수·서창(남동구), 송도·동춘·옥련(연수구), 부평, 계양, 주안(미추홀구), 청라·검단(서구), 논현동",
                         "<strong>서울 전역</strong> — 강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 목동, 왕십리, 건대, 노원",
                         "<strong>경기도 인접 도시</strong> — 시흥(정왕·배곧·은계), 안산(중앙·고잔), 부천(중동·상동·부천역·소사), 광명(철산·하안·소하·광명역·광명사거리), 김포, 파주(운정·금촌), 의정부, 고양(일산·대곡), 남양주(별내), 안양(범계), 군포(산본), 의왕, 과천, 수원(광교), 화성(동탄), 성남(판교·야탑·모란), 용인(수지·기흥), 하남(미사), 경기광주, 오산, 평택",
@@ -935,11 +935,11 @@ COMMUTE = {
                 "id": "location", "num": "02", "title": "위치와 역 출구",
                 "sub": "인천 1호선 두 역에서 도보로 갈 수 있습니다.",
                 "blocks": [
-                    ["p", "주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)입니다. 인천예술회관 맞은편 농협 건물 8층(링크126 건물 8층)에 있습니다. 인천 1호선 인천터미널역 2번 출구에서 도보 약 5분, 예술회관역 5·6번 출구에서 도보 약 3분입니다."],
+                    ["p", "주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)입니다. 인천예술회관 맞은편 농협 건물 8층(링크126 8층)에 있습니다. 인천 1호선 인천터미널역 2번 출구에서 도보 약 5분, 예술회관역 5·6번 출구에서 도보 약 3분입니다."],
                     ["cards", [
                         ("인천터미널역 2번 출구", "<p>인천 1호선 — 도보 약 5분. 인천종합터미널·롯데백화점 방향에서 오실 때 편합니다.</p>"),
                         ("예술회관역 5·6번 출구", "<p>인천 1호선 — 도보 약 3분. 인천예술회관 맞은편 농협 건물 8층입니다.</p>"),
-                        ("자가용·주차", "<p>건물 지하 무료 주차장(무료). 수인분당선 원인재역·인천2호선·광역버스로도 환승해 올 수 있습니다.</p>"),
+                        ("자가용·주차", "<p>지하 무료주차 가능. 수인분당선 원인재역·인천2호선·광역버스로도 환승해 올 수 있습니다.</p>"),
                         ("주변 안내", "<p>평일 20:00까지, 수요일 정상 진료, 토요일 09:30~16:00. 예약제로 운영합니다.</p>"),
                     ]],
                 ],
@@ -967,7 +967,7 @@ COMMUTE = {
                             ["남동구 논현동", "수인분당선 인천논현역 → 원인재역 3정거장(약 6분) → 인천 1호선 4정거장(약 7분) → 인천터미널역 → 도보 약 6분", "약 30분 안팎"],
                         ],
                     }],
-                    ["note", "<strong>자가용(인천 전 권역)</strong> — 동춘역 약 12분 · 주안역 약 14분 · 인천논현역 약 24분 · 부평역 약 27분 · 인천대입구역(송도) 약 28분 · 은계지구 약 32분 · 계양역·청라국제도시역·검암역은 고속도로 이용 시 약 40~60분 안팎(11:00 도착 기준 Google Maps, 교통 상황에 따라 달라짐). 건물 지하 무료 주차장은 무료입니다."],
+                    ["note", "<strong>자가용(인천 전 권역)</strong> — 동춘역 약 12분 · 주안역 약 14분 · 인천논현역 약 24분 · 부평역 약 27분 · 인천대입구역(송도) 약 28분 · 은계지구 약 32분 · 계양역·청라국제도시역·검암역은 고속도로 이용 시 약 40~60분 안팎(11:00 도착 기준 Google Maps, 교통 상황에 따라 달라짐). 지하 무료주차 가능 무료입니다."],
                 ],
             },
             {
@@ -998,11 +998,11 @@ COMMUTE = {
                     }],
                     ["note", "<strong>자가용(경기도 인접 지역)</strong> — 광명역 약 31분 · 하안동 약 32분 · 소하동 약 35분 · 광명사거리역 약 37분 · 철산역 약 42분 · 부천역 약 37분 · 정왕역 약 37분 · 부천시청역 약 40분 · 안산 중앙역 약 42분 · 배곧 약 28분 · 은계 약 32분 · 김포 구래역 약 61분(11:00 도착 기준 Google Maps · 교통 상황에 따라 달라짐). 부천·광명에서는 수도권제1순환고속도로(장수IC)와 제2경인고속도로(남동IC), 무네미로·인주대로·예술로 동선을 주로 이용합니다."],
                     ["h3", "광명(철산·하안·소하·광명역)에서 오는 길 — 정리"],
-                    ["p", "광명에서는 7호선(철산역·광명사거리역), 경인선 1호선(광명역·구로역 환승), 버스(하안동 504번, 소하동 3001번·36번), 자가용으로 올 수 있습니다. 철산역에서는 7호선으로 부평구청역까지 12정거장(약 26분) 간 뒤 인천 1호선으로 환승해 인천터미널역까지 8정거장(약 16분) 이동하면 도보 약 6분으로 병원에 닿습니다(약 52분). 광명사거리역은 약 47분, 광명역에서는 경인선 1호선으로 구로역·부평역을 거쳐 인천 1호선으로 환승해 약 75분이 걸립니다. 하안동은 504번 버스로 철산역까지 간 뒤 7호선·인천 1호선을 환승해 약 75분, 소하동은 3001번·36번 버스로 약 100~105분이 걸리므로 자가용을 권합니다. 자가용은 광명역 약 31분, 하안동 약 32분, 소하동 약 35분, 광명사거리역 약 37분, 철산역 약 42분(제2경인고속도로 남동IC 방면, 교통 상황에 따라 다름)이며 건물 지하 무료 주차장(무료)을 이용할 수 있습니다."],
+                    ["p", "광명에서는 7호선(철산역·광명사거리역), 경인선 1호선(광명역·구로역 환승), 버스(하안동 504번, 소하동 3001번·36번), 자가용으로 올 수 있습니다. 철산역에서는 7호선으로 부평구청역까지 12정거장(약 26분) 간 뒤 인천 1호선으로 환승해 인천터미널역까지 8정거장(약 16분) 이동하면 도보 약 6분으로 병원에 닿습니다(약 52분). 광명사거리역은 약 47분, 광명역에서는 경인선 1호선으로 구로역·부평역을 거쳐 인천 1호선으로 환승해 약 75분이 걸립니다. 하안동은 504번 버스로 철산역까지 간 뒤 7호선·인천 1호선을 환승해 약 75분, 소하동은 3001번·36번 버스로 약 100~105분이 걸리므로 자가용을 권합니다. 자가용은 광명역 약 31분, 하안동 약 32분, 소하동 약 35분, 광명사거리역 약 37분, 철산역 약 42분(제2경인고속도로 남동IC 방면, 교통 상황에 따라 다름)이며 지하 무료주차 가능합니다."],
                     ["h3", "부천에서 오는 길 — 정리"],
-                    ["p", "부천은 경인선 1호선(부천역·중동역·소사역)과 7호선(부천시청역·상동역 등) 두 축으로 올 수 있습니다. 부천역에서는 경인선으로 부평역까지 2정거장(약 7분) 간 뒤 인천 1호선으로 환승해 인천터미널역까지 6정거장(약 12분) 이동하면 도보 약 6분으로 병원에 닿습니다(총 약 32분). 상동역·부천시청역에서는 7호선으로 부평구청역까지 간 뒤 인천 1호선으로 환승하면 약 30분 안팎입니다. 자가용은 약 11~12km, 35~40분 안팎이며 건물 지하 무료 주차장(무료)을 이용할 수 있습니다."],
+                    ["p", "부천은 경인선 1호선(부천역·중동역·소사역)과 7호선(부천시청역·상동역 등) 두 축으로 올 수 있습니다. 부천역에서는 경인선으로 부평역까지 2정거장(약 7분) 간 뒤 인천 1호선으로 환승해 인천터미널역까지 6정거장(약 12분) 이동하면 도보 약 6분으로 병원에 닿습니다(총 약 32분). 상동역·부천시청역에서는 7호선으로 부평구청역까지 간 뒤 인천 1호선으로 환승하면 약 30분 안팎입니다. 자가용은 약 11~12km, 35~40분 안팎이며 지하 무료주차 가능합니다."],
                     ["h3", "김포에서 오는 길 — 정리"],
-                    ["p", "김포는 김포골드라인 구래역에서 김포공항역까지 8정거장(약 29분) 간 뒤 공항철도로 계양역 1정거장(약 6분), 인천 1호선으로 인천터미널역까지 16정거장(약 32분) 이동해 도보 약 6분이면 병원에 닿습니다(약 81분). 자가용은 구래역 기준 약 61분(약 31km)이며, 건물 지하 무료 주차장(무료)을 이용할 수 있습니다. 김포공항역에서 바로 출발하는 경우에는 공항철도·인천 1호선으로 약 49분입니다(아래 서울 전역 안내 참고)."],
+                    ["p", "김포는 김포골드라인 구래역에서 김포공항역까지 8정거장(약 29분) 간 뒤 공항철도로 계양역 1정거장(약 6분), 인천 1호선으로 인천터미널역까지 16정거장(약 32분) 이동해 도보 약 6분이면 병원에 닿습니다(약 81분). 자가용은 구래역 기준 약 61분(약 31km)이며, 지하 무료주차 가능합니다. 김포공항역에서 바로 출발하는 경우에는 공항철도·인천 1호선으로 약 49분입니다(아래 서울 전역 안내 참고)."],
                 ],
             },
             {
@@ -1087,11 +1087,11 @@ COMMUTE = {
             },
             {
                 "id": "drive", "num": "08", "title": "자가용·주차 안내",
-                "sub": "건물 지하 무료 주차장을 무료로 이용할 수 있습니다.",
+                "sub": "지하 무료주차 가능합니다.",
                 "blocks": [
                     ["ul", [
                         "<strong>내비게이션</strong> — “인천광역시 남동구 예술로 126” 또는 “제로의원 인천” 검색",
-                        "<strong>주차</strong> — 건물 지하 무료 주차장(무료) · 주차 후 8층 801호로 이동",
+                        "<strong>주차</strong> — 지하 무료주차 가능 · 주차 후 8층 801호로 이동",
                         "<strong>고속도로</strong> — 수도권제1순환고속도로 장수IC, 제2경인고속도로 남동IC, 인천국제공항고속도로 방면에서 진입",
                         "<strong>인천국제공항</strong> — 차 또는 공항 리무진버스로 약 1시간(교통 상황에 따라 다름)",
                     ]],
@@ -1119,7 +1119,7 @@ COMMUTE = {
         ],
         "faq": [
             ("송도·청라·논현동 등 인천 각 지역과 서울·수도권 인접 도시에서도 통원할 수 있나요?",
-             "네. 제로의원 인천은 인천 1호선 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권에 있고 건물 지하 무료 주차장(무료)을 이용할 수 있어 인천 전 권역은 물론 서울 전역(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 노원, 왕십리, 건대, 목동)과 경기도 인접 도시(시흥·안산·부천·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서도 통원할 수 있습니다. 주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126빌딩)입니다."),
+             "네. 제로의원 인천은 인천 1호선 인천터미널역 2번 출구·예술회관역 5·6번 출구 도보권에 있고 지하 무료주차 가능을 이용할 수 있어 인천 전 권역은 물론 서울 전역(강남·서초, 잠실·송파, 여의도·영등포, 서울역·시청, 홍대·신촌·마포, 신도림·구로, 강서·김포공항, 용산, 노원, 왕십리, 건대, 목동)과 경기도 인접 도시(시흥·안산·부천·광명·김포·파주·의정부·고양·남양주·안양·군포·의왕·과천·수원·화성·성남·용인·하남·광주·오산·평택)에서도 통원할 수 있습니다. 주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)입니다."),
             ("송도에서 구월동까지 얼마나 걸리나요?",
              "인천 1호선 인천대입구역에서 인천터미널역까지 10정거장으로 약 19분이며, 도보를 포함하면 약 25분입니다. 센트럴파크역에서는 11정거장 약 20분(도보 포함 약 28분)이고, 자가용으로는 약 10km, 20~30분 안팎입니다. 소요 시간은 조회 시점과 교통 상황에 따라 달라질 수 있습니다."),
             ("청라에서 구월동까지 어떻게 가나요?",
@@ -1139,7 +1139,7 @@ COMMUTE = {
             ("고양(일산)·안양·수원·성남(분당)·용인 등 경기 다른 도시에서도 통원할 수 있나요?",
              "네. 고양은 서해선 대곡역에서 김포공항역·계양역을 거쳐 약 65분, 일산 정발산역에서 약 79분입니다. 안양역은 1호선으로 약 69분, 범계역은 8839번 광역버스로 약 41분, 군포 산본역은 4호선·수인분당선 환승으로 약 84분, 의왕역은 약 85분, 과천역은 4호선·2호선·1호선 환승으로 약 83분입니다. 수원역은 경부선·1호선 환승으로 약 78분(수인분당선 이용 시 약 83분), 광교중앙역은 약 121분, 화성 동탄역은 약 132~133분, 성남 판교역은 약 103분, 야탑역·모란역은 1801번 광역버스로 약 98~101분, 용인 수지구청역은 약 114분, 기흥역은 수인분당선으로 약 101분입니다. 하남 미사역은 약 118~125분, 경기광주역은 약 119분, 오산역은 약 110분, 평택역은 약 98분이고, 자가용은 대부분 36~90분 안팎입니다."),
             ("주차는 가능한가요?",
-             "네. 건물 지하 무료 주차장을 무료로 이용할 수 있습니다. 내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”을 검색하면 됩니다."),
+             "네. 지하 무료주차 가능합니다. 내비게이션에 “인천광역시 남동구 예술로 126” 또는 “제로의원 인천”을 검색하면 됩니다."),
             ("평일 저녁이나 토요일에 통원해도 되나요?",
              "네. 평일 10:00~20:00(점심 13:00~14:00), 토요일 09:30~16:00(점심시간 없이) 진료하며 수요일도 정상 진료합니다. 일요일과 공휴일은 휴진입니다. 예약제로 운영하므로 전화 032-435-3337 또는 네이버 예약으로 시간을 정해 두시면 좋습니다."),
         ],
@@ -1157,8 +1157,8 @@ COMMUTE = {
         "og_title": "Getting to Zero Clinic Incheon from Incheon, Seoul and Gyeonggi",
         "og_desc": "How to reach Zero Clinic Incheon from Songdo, Cheongna, Nonhyeon-dong, Seoul and Gyeonggi by metro, bus or car; parking and travel times. Tel +82-32-435-3337.",
         "eyebrow": "Incheon · Seoul · Nearby Gyeonggi cities",
-        "h1": "Getting to our Guwol-dong clinic from across Incheon, Seoul and nearby Gyeonggi cities<br>Incheon Bus Terminal Stn Exit 2 · Arts Center Stn Exits 5·6 · free underground parking",
-        "lead": "Zero Clinic Incheon (제로의원 인천) is within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, with free underground parking in the building. Patients travel to it from Songdo, Cheongna and Nonhyeon-dong, from across Incheon (Guwol, Ganseok, Mansu and Seochang in Namdong-gu; Dongchun and Ongnyeon in Yeonsu-gu; Bupyeong; Gyeyang; Juan in Michuhol-gu; Geomdan in Seo-gu), from across Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk and Mok-dong), and from nearby Gyeonggi cities — Siheung (Jeongwang, Baegot, Eungye), Ansan (Jungang, Gojan), Bucheon (Jung-dong, Sang-dong, Bucheon Station, Sosa), Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station, Gwangmyeong Sageori), Gimpo, Paju (Unjeong, Geumchon), Uijeongbu, Goyang (Ilsan, Daegok), Namyangju (Byeollae), Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyo), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji, Giheung), Hanam (Misa), Gwangju, Osan and Pyeongtaek. Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
+        "h1": "Getting to our Guwol-dong clinic from across Incheon, Seoul and nearby Gyeonggi cities<br>Incheon Bus Terminal Stn Exit 2 · Arts Center Stn Exits 5·6 · free underground parking available",
+        "lead": "Zero Clinic Incheon (제로의원 인천) is within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, with free underground parking available. Patients travel to it from Songdo, Cheongna and Nonhyeon-dong, from across Incheon (Guwol, Ganseok, Mansu and Seochang in Namdong-gu; Dongchun and Ongnyeon in Yeonsu-gu; Bupyeong; Gyeyang; Juan in Michuhol-gu; Geomdan in Seo-gu), from across Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk and Mok-dong), and from nearby Gyeonggi cities — Siheung (Jeongwang, Baegot, Eungye), Ansan (Jungang, Gojan), Bucheon (Jung-dong, Sang-dong, Bucheon Station, Sosa), Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station, Gwangmyeong Sageori), Gimpo, Paju (Unjeong, Geumchon), Uijeongbu, Goyang (Ilsan, Daegok), Namyangju (Byeollae), Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyo), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji, Giheung), Hanam (Misa), Gwangju, Osan and Pyeongtaek. Open weekdays 10:00–20:00, Wednesdays as usual, and Saturday 09:30–16:00.",
         "faq_name": "Getting to Zero Clinic Incheon from Incheon and nearby Gyeonggi cities — FAQ",
         "breadcrumb_name": "Getting here (Incheon & Gyeonggi)",
         "sections": [
@@ -1167,9 +1167,9 @@ COMMUTE = {
                 "sub": "Key facts to check before your first visit to Zero Clinic Incheon.",
                 "blocks": [
                     ["ul", [
-                        "<strong>Address</strong> — 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building / Link 126, Guwol-dong)",
+                        "<strong>Address</strong> — 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126 / Link126, Guwol-dong)",
                         "<strong>Subway</strong> — Incheon Metro Line 1 <strong>Incheon Bus Terminal Station Exit 2</strong>, about 5 minutes on foot · <strong>Arts Center Station Exits 5·6</strong>, about 3 minutes on foot (8F of the NH Nonghyup building opposite Incheon Arts Center)",
-                        "<strong>Parking</strong> — <strong>Free underground parking</strong> in the building · search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app",
+                        "<strong>Parking</strong> — <strong>Free underground parking available</strong> in the building · search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app",
                         "<strong>Across Incheon</strong> — Guwol, Ganseok, Mansu, Seochang (Namdong-gu); Songdo, Dongchun, Ongnyeon (Yeonsu-gu); Bupyeong; Gyeyang; Juan (Michuhol-gu); Cheongna, Geomdan (Seo-gu); Nonhyeon-dong",
                         "<strong>Across Seoul</strong> — Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro Digital Complex, Gimpo International Airport, Yongsan, Mok-dong, Wangsimni, Konkuk University, Nowon",
                         "<strong>Nearby Gyeonggi</strong> — Siheung (Jeongwang, Baegot, Eungye), Ansan (Jungang, Gojan), Bucheon (Jung-dong, Sang-dong, Bucheon Station, Sosa), Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station, Gwangmyeong Sageori), Gimpo (Gurae), Paju (Unjeongjungang, Geumchon), Uijeongbu, Goyang (Daegok, Jeongbalsan/Ilsan), Namyangju (Byeollae), Anyang (Beomgye), Gunpo (Sanbon), Uiwang, Gwacheon, Suwon (Gwanggyojungang), Hwaseong (Dongtan), Seongnam (Pangyo, Yatap, Moran), Yongin (Suji-gu Office, Giheung), Hanam (Misa), Gwangju, Osan, Pyeongtaek",
@@ -1182,11 +1182,11 @@ COMMUTE = {
                 "id": "location", "num": "02", "title": "Location and station exits",
                 "sub": "Two stations on Incheon Metro Line 1 are within walking distance.",
                 "blocks": [
-                    ["p", "The address is 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong) — 8F of the NH Nonghyup building opposite Incheon Arts Center (Link 126 building). It is about 5 minutes on foot from Incheon Bus Terminal Station Exit 2 and about 3 minutes from Arts Center Station Exits 5·6 on Incheon Metro Line 1."],
+                    ["p", "The address is 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126, Guwol-dong) — 8F of the NH Nonghyup building opposite Incheon Arts Center (Link126). It is about 5 minutes on foot from Incheon Bus Terminal Station Exit 2 and about 3 minutes from Arts Center Station Exits 5·6 on Incheon Metro Line 1."],
                     ["cards", [
                         ("Incheon Bus Terminal Stn Exit 2", "<p>Incheon Metro Line 1 — about 5 minutes on foot. Convenient from Incheon Bus Terminal and Lotte Department Store.</p>"),
                         ("Arts Center Stn Exits 5·6", "<p>Incheon Metro Line 1 — about 3 minutes on foot. 8F of the NH Nonghyup building opposite Incheon Arts Center.</p>"),
-                        ("Car · parking", "<p>Free underground parking in the building. You can also transfer from the Suin-Bundang Line at Woninjae Station, Incheon Metro Line 2, or intercity buses.</p>"),
+                        ("Car · parking", "<p>Free underground parking available. You can also transfer from the Suin-Bundang Line at Woninjae Station, Incheon Metro Line 2, or intercity buses.</p>"),
                         ("Good to know", "<p>Weekdays until 20:00, open Wednesdays as usual, Saturday 09:30–16:00. The clinic runs on appointments.</p>"),
                     ]],
                 ],
@@ -1214,7 +1214,7 @@ COMMUTE = {
                             ["Nonhyeon-dong, Namdong-gu", "Suin-Bundang Line Incheon Nonhyeon Stn → Woninjae Stn, 3 stops (about 6 min) → Incheon Line 1, 4 stops (about 7 min) → Incheon Bus Terminal Stn → about 6 min on foot", "about 30 min"],
                         ],
                     }],
-                    ["note", "<strong>By car (across Incheon)</strong> — Dongchun Stn about 12 min · Juan Stn about 14 min · Incheon Nonhyeon Stn about 24 min · Bupyeong Stn about 27 min · Incheon National Univ. Stn (Songdo) about 28 min · Eungye about 32 min · Gyeyang Stn, Cheongna International City Stn and Geomam Stn about 40–60 min via expressways (Google Maps arriving 11:00; varies with traffic). Underground parking is free."],
+                    ["note", "<strong>By car (across Incheon)</strong> — Dongchun Stn about 12 min · Juan Stn about 14 min · Incheon Nonhyeon Stn about 24 min · Bupyeong Stn about 27 min · Incheon National Univ. Stn (Songdo) about 28 min · Eungye about 32 min · Gyeyang Stn, Cheongna International City Stn and Geomam Stn about 40–60 min via expressways (Google Maps arriving 11:00; varies with traffic). Free underground parking available."],
                 ],
             },
             {
@@ -1245,11 +1245,11 @@ COMMUTE = {
                     }],
                     ["note", "<strong>By car (nearby Gyeonggi)</strong> — Gwangmyeong Station about 31 min · Haan-dong about 32 min · Soha-dong about 35 min · Gwangmyeong Sageori Stn about 37 min · Cheolsan Stn about 42 min · Bucheon Stn about 37 min · Jeongwang Stn about 37 min · Bucheon City Hall Stn about 40 min · Ansan Jungang Stn about 42 min · Baegot about 28 min · Eungye about 32 min · Gimpo Gurae Stn about 61 min (Google Maps arriving 11:00; varies with traffic). From Bucheon and Gwangmyeong, drivers usually take the Capital Region First Ring Expressway (Jangsu IC) and the Second Gyeongin Expressway (Namdong IC), then Munemi-ro, Inju-daero and Yesul-ro."],
                     ["h3", "From Gwangmyeong (Cheolsan, Haan, Soha, Gwangmyeong Station) — summary"],
-                    ["p", "From Gwangmyeong you can come by Line 7 (Cheolsan, Gwangmyeong Sageori), Gyeongin Line 1 (Gwangmyeong Station, via Guro and Bupyeong), bus (504 from Haan-dong, 3001 and 36 from Soha-dong) or by car. From Cheolsan Station, take Line 7 twelve stops (about 26 min) to Bupyeong-gu Office Station, transfer to Incheon Line 1 and ride eight stops (about 16 min) to Incheon Bus Terminal Station, then walk about 6 min — about 52 minutes in total. Gwangmyeong Sageori Station takes about 47 minutes; from Gwangmyeong Station, take Gyeongin Line 1 via Guro and Bupyeong Stations and transfer to Incheon Line 1 for about 75 minutes. From Haan-dong, bus 504 reaches Cheolsan Station and then Line 7 and Incheon Line 1 take about 75 minutes; from Soha-dong, buses 3001 and 36 take about 100–105 minutes, so a car is recommended. By car: Gwangmyeong Station about 31 min, Haan-dong about 32 min, Soha-dong about 35 min, Gwangmyeong Sageori Station about 37 min and Cheolsan Station about 42 min via the Second Gyeongin Expressway toward Namdong IC (varies with traffic), with free underground parking in the building."],
+                    ["p", "From Gwangmyeong you can come by Line 7 (Cheolsan, Gwangmyeong Sageori), Gyeongin Line 1 (Gwangmyeong Station, via Guro and Bupyeong), bus (504 from Haan-dong, 3001 and 36 from Soha-dong) or by car. From Cheolsan Station, take Line 7 twelve stops (about 26 min) to Bupyeong-gu Office Station, transfer to Incheon Line 1 and ride eight stops (about 16 min) to Incheon Bus Terminal Station, then walk about 6 min — about 52 minutes in total. Gwangmyeong Sageori Station takes about 47 minutes; from Gwangmyeong Station, take Gyeongin Line 1 via Guro and Bupyeong Stations and transfer to Incheon Line 1 for about 75 minutes. From Haan-dong, bus 504 reaches Cheolsan Station and then Line 7 and Incheon Line 1 take about 75 minutes; from Soha-dong, buses 3001 and 36 take about 100–105 minutes, so a car is recommended. By car: Gwangmyeong Station about 31 min, Haan-dong about 32 min, Soha-dong about 35 min, Gwangmyeong Sageori Station about 37 min and Cheolsan Station about 42 min via the Second Gyeongin Expressway toward Namdong IC (varies with traffic), with free underground parking available."],
                     ["h3", "From Bucheon — summary"],
-                    ["p", "Bucheon connects on two axes: Gyeongin Line 1 (Bucheon, Jung-dong and Sosa Stations) and Line 7 (Bucheon City Hall, Sangdong and others). From Bucheon Station, take Gyeongin Line 1 two stops to Bupyeong Station (about 7 min), transfer to Incheon Line 1 and ride six stops to Incheon Bus Terminal Station (about 12 min), then walk about 6 min — about 32 min in total. From Sangdong or Bucheon City Hall Station, take Line 7 to Bupyeong-gu Office Station and transfer to Incheon Line 1 for about 30 min. By car it is about 11–12 km and 35–40 min, with free underground parking in the building."],
+                    ["p", "Bucheon connects on two axes: Gyeongin Line 1 (Bucheon, Jung-dong and Sosa Stations) and Line 7 (Bucheon City Hall, Sangdong and others). From Bucheon Station, take Gyeongin Line 1 two stops to Bupyeong Station (about 7 min), transfer to Incheon Line 1 and ride six stops to Incheon Bus Terminal Station (about 12 min), then walk about 6 min — about 32 min in total. From Sangdong or Bucheon City Hall Station, take Line 7 to Bupyeong-gu Office Station and transfer to Incheon Line 1 for about 30 min. By car it is about 11–12 km and 35–40 min, with free underground parking available."],
                     ["h3", "From Gimpo — summary"],
-                    ["p", "From Gimpo, take the Gimpo Goldline from Gurae Station eight stops to Gimpo International Airport Station (about 29 min), the Airport Railroad one stop to Gyeyang Station (about 6 min) and Incheon Line 1 sixteen stops to Incheon Bus Terminal Station (about 32 min), then walk about 6 min — about 81 minutes in total. By car it is about 61 min from Gurae Station (about 31 km), with free underground parking in the building. From Gimpo International Airport Station itself, the Airport Railroad and Incheon Line 1 take about 49 min (see the Seoul section below)."],
+                    ["p", "From Gimpo, take the Gimpo Goldline from Gurae Station eight stops to Gimpo International Airport Station (about 29 min), the Airport Railroad one stop to Gyeyang Station (about 6 min) and Incheon Line 1 sixteen stops to Incheon Bus Terminal Station (about 32 min), then walk about 6 min — about 81 minutes in total. By car it is about 61 min from Gurae Station (about 31 km), with free underground parking available. From Gimpo International Airport Station itself, the Airport Railroad and Incheon Line 1 take about 49 min (see the Seoul section below)."],
                 ],
             },
             {
@@ -1334,11 +1334,11 @@ COMMUTE = {
             },
             {
                 "id": "drive", "num": "08", "title": "Driving and parking",
-                "sub": "Free underground parking is available in the building.",
+                "sub": "Free underground parking available.",
                 "blocks": [
                     ["ul", [
                         "<strong>Navigation</strong> — search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon”",
-                        "<strong>Parking</strong> — free underground parking in the building · take the elevator to 8F Room 801",
+                        "<strong>Parking</strong> — free underground parking available · take the elevator to 8F Room 801",
                         "<strong>Expressways</strong> — Capital Region First Ring Expressway (Jangsu IC), Second Gyeongin Expressway (Namdong IC), Incheon International Airport Expressway",
                         "<strong>Incheon International Airport</strong> — about 1 hour by car or airport limousine bus (varies with traffic)",
                     ]],
@@ -1366,7 +1366,7 @@ COMMUTE = {
         ],
         "faq": [
             ("Can I travel to Zero Clinic Incheon from across Incheon — Songdo, Cheongna, Nonhyeon-dong and other districts — and from Seoul or nearby Gyeonggi cities?",
-             "Yes. Zero Clinic Incheon is within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, and offers free underground parking, so patients come from across Incheon, from across Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk, Mok-dong) and from nearby Gyeonggi cities (Siheung, Ansan, Bucheon, Gwangmyeong, Gimpo, Paju, Uijeongbu, Goyang, Namyangju, Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin, Hanam, Gwangju, Osan, Pyeongtaek). The address is 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link Building, Guwol-dong)."),
+             "Yes. Zero Clinic Incheon is within walking distance of Incheon Metro Line 1 Incheon Bus Terminal Station Exit 2 and Arts Center Station Exits 5·6, and offers free underground parking available, so patients come from across Incheon, from across Seoul (Gangnam, Seocho, Jamsil, Songpa, Yeouido, Yeongdeungpo, Seoul Station, City Hall, Hongdae, Sinchon, Mapo, Sindorim, Guro, Gimpo Airport, Yongsan, Nowon, Wangsimni, Konkuk, Mok-dong) and from nearby Gyeonggi cities (Siheung, Ansan, Bucheon, Gwangmyeong, Gimpo, Paju, Uijeongbu, Goyang, Namyangju, Anyang, Gunpo, Uiwang, Gwacheon, Suwon, Hwaseong, Seongnam, Yongin, Hanam, Gwangju, Osan, Pyeongtaek). The address is 8F Room 801, 126 Yesul-ro, Namdong-gu, Incheon (Link126, Guwol-dong)."),
             ("How long does it take from Songdo to Guwol-dong?",
              "From Incheon Metro Line 1 Incheon National University Station to Incheon Bus Terminal Station is 10 stops, about 19 minutes, or about 25 minutes including walking. From Central Park Station it is 11 stops, about 20 minutes (about 28 minutes including walking). By car it is about 10 km and 20–30 minutes. Times depend on when you look them up and on traffic."),
             ("How do I get from Cheongna to Guwol-dong?",
@@ -1386,7 +1386,7 @@ COMMUTE = {
             ("Can I come from Goyang (Ilsan), Anyang, Suwon, Seongnam (Bundang) or Yongin?",
              "Yes. From Goyang, the Seohae Line from Daegok Station via Gimpo International Airport and Gyeyang Stations takes about 65 min, and Ilsan Jeongbalsan Station about 79 min. Anyang Station takes about 69 min on Line 1; Beomgye Station about 41 min by bus 8839; Sanbon Station in Gunpo about 84 min via Line 4 and the Suin-Bundang Line; Uiwang Station about 85 min; Gwacheon Station about 83 min via Line 4, Line 2 and Line 1; Suwon Station about 78 min via the Gyeongbu Line and Line 1 (about 83 min via the Suin-Bundang Line); Gwanggyojungang Station about 121 min; Dongtan Station in Hwaseong about 132–133 min; Pangyo Station about 103 min; Yatap and Moran Stations about 98–101 min by bus 1801; Suji-gu Office Station in Yongin about 114 min; and Giheung Station about 101 min via the Suin-Bundang Line. Misa Station in Hanam takes about 118–125 min, Gyeonggi Gwangju Station about 119 min, Osan Station about 110 min and Pyeongtaek Station about 98 min; by car most take about 36–90 min."),
             ("Is parking available?",
-             "Yes. Free underground parking is available in the building. Search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app."),
+             "Yes. Free underground parking available. Search “126 Yesul-ro, Namdong-gu, Incheon” or “Zero Clinic Incheon” in your navigation app."),
             ("Can I visit on a weekday evening or on Saturday?",
              "Yes. Weekdays are 10:00–20:00 (lunch 13:00–14:00) and Saturday 09:30–16:00 without a lunch break; Wednesdays are open as usual. Closed Sundays and Korean public holidays. The clinic runs on appointments, so set a time by phone +82-32-435-3337 or Naver Booking."),
         ],
@@ -1670,12 +1670,12 @@ def build_guides_index(lang):
             "items": [
                 ("guides/female-doctor/", "여의사 대표원장 직접 진료", "인천 구월동에서 여의사가 직접 진료하는 다이어트·체형 클리닉 — 여성 대표원장 황희재"),
                 ("guides/hours-wednesday-night/", "수요일 정상 진료·평일 20시·토요일 점심시간 없이", "수요일 정상 진료(10:00~20:00), 평일 야간 20:00, 토요일 09:30~16:00 연속 진료"),
-                ("guides/songdo-cheongna-nonhyeon/", "통원 안내 — 인천 전 권역·서울 전역·수도권 인접 도시", "송도·청라·논현동을 비롯한 인천 전 권역, 서울 강남·잠실·여의도·서울역·홍대·신도림·구로·김포공항, 경기 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·안양·군포·의왕·과천·수원·화성·성남·용인 등)에서 오는 길, 건물 지하 무료 주차"),
+                ("guides/songdo-cheongna-nonhyeon/", "통원 안내 — 인천 전 권역·서울 전역·수도권 인접 도시", "송도·청라·논현동을 비롯한 인천 전 권역, 서울 강남·잠실·여의도·서울역·홍대·신도림·구로·김포공항, 경기 인접 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·안양·군포·의왕·과천·수원·화성·성남·용인 등)에서 오는 길, 지하 무료주차 가능"),
             ],
             "back": "← 시술 Q&amp;A 허브",
             "other": "English guides",
             "other_url": guide_hub_url("en"),
-            "footer": "인천광역시 남동구 예술로 126, 8층 801호 (구월동) · 전화 032-435-3337",
+            "footer": "인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126) · 전화 032-435-3337",
             "channels": "공식 홈페이지: <a href='https://www.zeroclinic0.com/' target='_blank' rel='noopener'>www.zeroclinic0.com</a> · 공식 진료 안내: <a href='https://sites.google.com/view/zeroclinicincheon' target='_blank' rel='noopener'>Google Sites</a> · 국문·영문 안내: <a href='https://medium.com/@colbe.jh' target='_blank' rel='noopener'>Medium</a> · <a href='https://zeroincheon.substack.com/' target='_blank' rel='noopener'>Substack</a> · <a href='https://zeroincheon.tistory.com/' target='_blank' rel='noopener'>티스토리 블로그</a> · <a href='https://blog.naver.com/hyangi' target='_blank' rel='noopener'>네이버 블로그</a> · <a href='https://zeroincheon0.blogspot.com/' target='_blank' rel='noopener'>블로그스팟</a> · <a href='https://zeroincheon.wordpress.com/' target='_blank' rel='noopener'>워드프레스닷컴</a> · <a href='https://maps.google.com/?cid=6174214077754303534' target='_blank' rel='noopener'>구글 지도</a> · <a href='https://pf.kakao.com/_xdcuQxj' target='_blank' rel='noopener'>카카오톡 채널</a> · <a href='https://www.goodoc.co.kr/hospitals/96427' target='_blank' rel='noopener'>굿닥</a> · <a href='https://www.modoodoc.com/hospital/74178/%EC%A0%9C%EB%A1%9C%EC%9D%98%EC%9B%90-%EC%9D%B8%EC%B2%9C-%EA%B5%AC%EC%9B%94%EB%8F%99' target='_blank' rel='noopener'>모두닥</a> · <a href='https://www.yeoshin.co.kr/hospitals/5208' target='_blank' rel='noopener'>여신티켓</a> · <a href='https://unni.app/hospitals/5076' target='_blank' rel='noopener'>강남언니</a> · <a href='https://babitalk.com/hospitals/4220' target='_blank' rel='noopener'>바비톡</a>",
         },
         "en": {
@@ -1687,7 +1687,7 @@ def build_guides_index(lang):
             "items": [
                 ("guides/female-doctor/", "Female medical director", "Diet and body clinic in Guwol-dong, Incheon, led by female director Dr. Hwang Hee-jae"),
                 ("guides/hours-wednesday-night/", "Wednesdays · weekdays until 20:00 · Saturday without a lunch break", "Open Wednesdays 10:00–20:00, weekdays until 20:00, Saturday 09:30–16:00 continuously"),
-                ("guides/songdo-cheongna-nonhyeon/", "Getting here — Incheon, Seoul & nearby Gyeonggi cities", "Routes from Songdo, Cheongna, Nonhyeon-dong, across Incheon, Seoul (Gangnam, Jamsil, Yeouido, Seoul Station, Hongdae, Sindorim, Guro, Gimpo Airport) and nearby Gyeonggi cities; free underground parking"),
+                ("guides/songdo-cheongna-nonhyeon/", "Getting here — Incheon, Seoul & nearby Gyeonggi cities", "Routes from Songdo, Cheongna, Nonhyeon-dong, across Incheon, Seoul (Gangnam, Jamsil, Yeouido, Seoul Station, Hongdae, Sindorim, Guro, Gimpo Airport) and nearby Gyeonggi cities; free underground parking available"),
             ],
             "back": "← Treatment Q&amp;A hub",
             "other": "한국어 가이드",

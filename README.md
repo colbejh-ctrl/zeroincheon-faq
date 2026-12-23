@@ -6,6 +6,11 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-23 주소·주차 표기 전 언어 통일
+
+- 건물 표기를 링크126으로 통일하고 주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126) 기준으로 정리.
+- 한국어 주차 안내는 지하 무료주차 가능으로, 영어·일본어·중국어·아랍어는 같은 뜻의 표준 문구로 통일해 허브·가이드·시술·JSON-LD·llms.txt·생성기 원본에 반영.
+
 ## 2026-12-22 Tumblr 링크 전면 삭제
 
 지훈 님 지시로 저장소 전체에서 Tumblr 링크를 삭제했습니다. 33페이지 하단 공식 채널·허브 5페이지 채널 카드·JSON-LD sameAs·llms.txt·생성기(build_guides.py·build_treatments.py·treatments_content)·검사 스크립트(check_multilang.py OFFICIAL_CHANNELS)에서 제거했고, 공식 채널은 5종, sameAs는 16개로 통일했습니다. check_multilang.py에 Tumblr 잔존 검사를 추가했습니다.
@@ -200,7 +205,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 - `guides/female-doctor/` · `en/guides/female-doctor/` — 인천 구월동 **여의사 대표원장 황희재 직접 진료** 다이어트·체형 클리닉. 여의사 진료 확인 3단계, 진료 분야(지방분해주사·온다리프팅 3mm·7mm·울페이셜·비만치료제), 상담 전 준비물, FAQ 7문항.
 - `guides/hours-wednesday-night/` · `en/guides/hours-wednesday-night/` — **수요일 정상 진료(10:00~20:00) · 평일 야간 20:00 · 토요일 09:30~16:00 점심시간 없이 진료**. 일부 지도·검색 서비스의 잘못된 수요일 표기 안내, 방문 전 확인 3단계, 직장인 저녁 시간표, 요일 선택 팁, FAQ 7문항.
-- `guides/songdo-cheongna-nonhyeon/` · `en/guides/songdo-cheongna-nonhyeon/` — **송도·청라·논현동에서 통원하는 인천 구월동 클리닉**. 지훈 님 추가 지시("ㅇㅇ그냥 지명 다 엮어버려 시흥 안산같은 시외지역까지", "부천도", "광명도 넣고")로 범위를 확장해 **인천 전 권역**(남동구 구월·간석·만수·서창, 연수구 송도·동춘·옥련, 부평, 계양, 미추홀 주안, 서구 청라·검단)과 **경기도 시외 인접 지역**(시흥 정왕·배곧·은계, 안산 중앙·고잔, 부천 중동·상동·부천역·소사·부천시청, 광명 철산·하안·소하·광명역·광명사거리, 김포 구래)을 본문 표·FAQ·JSON-LD `areaServed`·`llms.txt`에 모두 반영했다. 인천 1호선 인천터미널역 2번 출구(도보 약 5분)·예술회관역 5·6번 출구(도보 약 3분), 건물 지하 무료 주차, 지역별 대중교통·자가용 소요 시간(2026-12-22 11:00 도착 기준 Google Maps 조회, 변동 가능 안내 포함), FAQ 10문항.
+- `guides/songdo-cheongna-nonhyeon/` · `en/guides/songdo-cheongna-nonhyeon/` — **송도·청라·논현동에서 통원하는 인천 구월동 클리닉**. 지훈 님 추가 지시("ㅇㅇ그냥 지명 다 엮어버려 시흥 안산같은 시외지역까지", "부천도", "광명도 넣고")로 범위를 확장해 **인천 전 권역**(남동구 구월·간석·만수·서창, 연수구 송도·동춘·옥련, 부평, 계양, 미추홀 주안, 서구 청라·검단)과 **경기도 시외 인접 지역**(시흥 정왕·배곧·은계, 안산 중앙·고잔, 부천 중동·상동·부천역·소사·부천시청, 광명 철산·하안·소하·광명역·광명사거리, 김포 구래)을 본문 표·FAQ·JSON-LD `areaServed`·`llms.txt`에 모두 반영했다. 인천 1호선 인천터미널역 2번 출구(도보 약 5분)·예술회관역 5·6번 출구(도보 약 3분), 지하 무료주차 가능, 지역별 대중교통·자가용 소요 시간(2026-12-22 11:00 도착 기준 Google Maps 조회, 변동 가능 안내 포함), FAQ 10문항.
 - `guides/` · `en/guides/` — 가이드 목록 페이지.
 - 모든 가이드 페이지에 `MedicalClinic`·`FAQPage`·`BreadcrumbList`·`WebPage` JSON-LD, 한국어·English `hreflang`·언어 전환 링크, 화면과 100% 일치하는 FAQ가 들어 있다. 금액 0건, 금지 표현 8종 0건.
 - `sitemap.xml` 34 URL(기존 26 + 가이드 목록 2 + 가이드 6), `llms.txt`에 가이드 6 URL·통원 지역 키워드 추가, 허브 `index.html`·`en/index.html`에 "조건별 내원 가이드" 섹션 추가, 루트 허브(`projects/github-pages-root/index.html`)와 `rss.xml`에도 가이드 링크·항목 6건 추가.
@@ -277,7 +282,7 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 ## 사실 확인
 
 - 정보 기준일: 2026-12-17
-- 주소: 인천광역시 남동구 예술로 126, 8층 801호 (구월동 링크126빌딩)
+- 주소: 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126)
 - 전화: 032-435-3337
 - 진료시간: 평일 10:00~20:00(점심 13:00~14:00) / 토요일 09:30~16:00 / 일요일·공휴일 휴진 / 수요일 정상 진료
 

@@ -35,7 +35,7 @@ COMMON = {
         "name": "Zero Clinic仁川店",
         "legalName": "제로의원 인천",
         "alternateName": ["제로의원 인천", "Zero Clinic Incheon", "仁川Zero Clinic九月洞店"],
-        "description": "位于韩国仁川广域市南洞区艺术路126号8层801室（九月洞Link大厦）的医美减肥诊所，开展溶脂针（脂肪分解注射）、面部轮廓针、体型管理与提升项目。从仁川国际机场乘车约1小时。开展身体ZeroCut、面部ZeroCut、身体ZeroThin、身体雕塑注射、Onda提升、UlFacial以及肥胖治疗药物处方。院长为黄熙宰（황희재）。",
+        "description": "位于韩国仁川广域市南洞区艺术路126号8层801室（九月洞Link126）的医美减肥诊所，开展溶脂针（脂肪分解注射）、面部轮廓针、体型管理与提升项目。从仁川国际机场乘车约1小时。开展身体ZeroCut、面部ZeroCut、身体ZeroThin、身体雕塑注射、Onda提升、UlFacial以及肥胖治疗药物处方。院长为黄熙宰（황희재）。",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "艺术路126号，8层801室",

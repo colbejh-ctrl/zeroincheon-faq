@@ -25,6 +25,7 @@ jobs:
               hub = FAQ + (lang + '/' if lang else '')
               s,n = re.subn(r'"@id": "https://colbejh-ctrl\.github\.io/zeroincheon-faq/[^"]*#clinic"', f'"@id": "{CLINIC_ID}"', s); counts['id'] += n
               s,n = re.subn(r'("url": ")https://colbejh-ctrl\.github\.io/zeroincheon-faq/(?:en/|ja/|zh/|ar/)?(",\n\s*"inLanguage": "[^"]+",\n\s*"telephone")', r'\g<1>' + OFFICIAL + r'\g<2>', s); counts['url'] += n
+              s,n = re.subn(r'("url": ")https://colbejh-ctrl\.github\.io/zeroincheon-faq/(?:en/|ja/|zh/|ar/)?(",\n\s*"telephone")', r'\g<1>' + OFFICIAL + r'\g<2>', s); counts['url'] += n
               s,n = re.subn(r'("sameAs": \[\n\s*")https://www\.zeroclinic0\.com/(")', r'\g<1>' + hub + r'\g<2>', s); counts['sameAs'] += n
               if s != orig: p.write_text(s, encoding='utf-8'); print('html', p)
           print(counts)

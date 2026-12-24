@@ -49,8 +49,8 @@ jobs:
           s = s.replace('## 변경 이력\n', '## 변경 이력\n- 2026-12-24: JSON-LD 병원 대표 `url`·`@id`를 FAQ 주소에서 공식 홈페이지(https://www.zeroclinic0.com/)로 변경. FAQ는 보조 채널로 `sameAs`에 유지하고 canonical 등은 FAQ 자기 주소 유지. 생성기(build_treatments.py·build_guides.py)도 함께 수정.\n', 1)
           p.write_text(s, encoding='utf-8')
           p = Path('llms.txt'); s = p.read_text(encoding='utf-8')
-          old = '- 웹사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/'
-          new = '- FAQ 웹사이트(보조 채널): https://colbejh-ctrl.github.io/zeroincheon-faq/\n- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/'
+          old = '- 정식 표기: 제로의원 인천'
+          new = old + chr(10) + '- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/' + chr(10) + '- FAQ 웹사이트(보조 채널): https://colbejh-ctrl.github.io/zeroincheon-faq/\n- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/'
           assert old in s; p.write_text(s.replace(old, new, 1), encoding='utf-8')
           clinics = 0
           for p in sorted(Path('.').rglob('*.html')):

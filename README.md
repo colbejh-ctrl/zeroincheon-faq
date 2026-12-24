@@ -8,6 +8,12 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - JSON-LD 병원 엔터티(MedicalClinic)의 `url`·`@id`는 공식 홈페이지를 가리키며, FAQ 주소는 `sameAs`에 보조 채널로 남깁니다. 각 페이지의 canonical·og:url·hreflang은 FAQ 자기 주소를 유지합니다.
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-24 로고 적용 (파비콘·JSON-LD logo·og:image)
+
+- 정사각 고화질 로고 `assets/zero-clinic-logo-hires-square.png`: 전체 33페이지 파비콘(`rel=icon`·`apple-touch-icon`)과 JSON-LD `MedicalClinic.logo`(31개 노드) URL로 사용.
+- 와이드 캔버스 로고 `assets/zero-clinic-logo-bg-wide.png`: 전체 33페이지 `og:image`·`twitter:image`(`summary_large_image`)로 사용. 와이드 원본 `assets/image-3caffbf2.png`도 함께 보관(헤더 배경용 원본, 현재 페이지 상단 헤더 표시는 하지 않음).
+- 대표 `url`은 https://www.zeroclinic0.com/ 유지, canonical·og:url은 FAQ 자기 주소 유지. 생성기(`build_treatments.py`·`build_guides.py`) 템플릿과 `check_multilang.py` 검증 규칙에도 반영해 재생성해도 유지됩니다.
+
 ## 2026-12-23 주소·주차 표기 전 언어 통일
 
 - 건물 표기를 링크126으로 통일하고 주소는 인천광역시 남동구 예술로 126, 8층 801호(구월동 링크126) 기준으로 정리.

@@ -3,7 +3,9 @@
 인천 구월동 **제로의원 인천**의 병원 팩트·시술 비교표·자주 묻는 질문을 한 페이지로 정리한 정적 사이트입니다.
 AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대로 인용할 수 있는 구조(JSON-LD `MedicalClinic` + `FAQPage`, `llms.txt`, `sitemap.xml`)로 만들었습니다.
 
-- 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/
+- 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/ (보조 채널)
+- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/
+- JSON-LD 병원 엔터티(MedicalClinic)의 `url`·`@id`는 공식 홈페이지를 가리키며, FAQ 주소는 `sameAs`에 보조 채널로 남깁니다. 각 페이지의 canonical·og:url·hreflang은 FAQ 자기 주소를 유지합니다.
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
 ## 2026-12-23 주소·주차 표기 전 언어 통일

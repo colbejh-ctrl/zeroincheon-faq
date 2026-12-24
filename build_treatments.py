@@ -16,6 +16,8 @@ HERE = Path(__file__).resolve().parent
 WORKSPACE = HERE.parent.parent
 REPO = HERE
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
+OFFICIAL = 'https://www.zeroclinic0.com/'  # 병원 대표 URL (FAQ는 보조 채널)
+CLINIC_ID = OFFICIAL + '#clinic'
 
 sys.path.insert(0, str(HERE / "treatments_content"))
 import ko as content_ko  # noqa: E402
@@ -141,13 +143,13 @@ def build_page(lang, slug):
     clinic_ld = {
         "@context": "https://schema.org",
         "@type": "MedicalClinic",
-        "@id": hub + "#clinic",
+        "@id": CLINIC_ID,
         "name": common["clinic_ld"]["name"],
         "legalName": common["clinic_ld"]["legalName"],
         "alternateName": common["clinic_ld"]["alternateName"],
         "medicalSpecialty": ["DietNutrition", "Dermatology"],
         "description": common["clinic_ld"]["description"],
-        "url": hub,
+        "url": OFFICIAL,
         "inLanguage": html_lang,
         "telephone": "+82-32-435-3337",
         "taxID": "402-37-67799",
@@ -158,7 +160,7 @@ def build_page(lang, slug):
         "availableService": common["clinic_ld"]["availableService"],
         "employee": common["clinic_ld"]["employee"],
         "sameAs": [
-            "https://www.zeroclinic0.com/",
+            hub,
             "https://booking.naver.com/booking/13/bizes/1294886/items/6403393",
             "https://zeroincheon.tistory.com/",
             "https://sites.google.com/view/zeroclinicincheon",
@@ -191,7 +193,7 @@ def build_page(lang, slug):
         "followup": proc["followup"],
         "url": url,
         "inLanguage": html_lang,
-        "provider": {"@id": hub + "#clinic"}
+        "provider": {"@id": CLINIC_ID}
     }
     faq_ld = {
         "@context": "https://schema.org",

@@ -18,6 +18,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
+OFFICIAL = 'https://www.zeroclinic0.com/'  # 병원 대표 URL (FAQ는 보조 채널)
+CLINIC_ID = OFFICIAL + '#clinic'
 LASTMOD = "2026-12-22"
 SLUGS = ["female-doctor", "hours-wednesday-night", "songdo-cheongna-nonhyeon"]
 LANGS = ["ko", "en"]
@@ -1425,13 +1427,13 @@ def build_page(lang, slug, page):
     clinic_ld = {
         "@context": "https://schema.org",
         "@type": "MedicalClinic",
-        "@id": hub + "#clinic",
+        "@id": CLINIC_ID,
         "name": common["clinic_ld"]["name"],
         "legalName": common["clinic_ld"]["legalName"],
         "alternateName": common["clinic_ld"]["alternateName"],
         "medicalSpecialty": ["DietNutrition", "Dermatology"],
         "description": common["clinic_ld"]["description"],
-        "url": hub,
+        "url": OFFICIAL,
         "inLanguage": html_lang,
         "telephone": "+82-32-435-3337",
         "taxID": "402-37-67799",
@@ -1446,7 +1448,7 @@ def build_page(lang, slug, page):
         ],
         "employee": common["clinic_ld"]["employee"],
         "sameAs": [
-            "https://www.zeroclinic0.com/",
+            hub,
             "https://booking.naver.com/booking/13/bizes/1294886/items/6403393",
             "https://zeroincheon.tistory.com/",
             "https://sites.google.com/view/zeroclinicincheon",
@@ -1471,7 +1473,7 @@ def build_page(lang, slug, page):
         "url": url,
         "inLanguage": html_lang,
         "name": page["faq_name"],
-        "about": {"@id": hub + "#clinic"},
+        "about": {"@id": CLINIC_ID},
         "dateModified": LASTMOD,
         "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
@@ -1499,7 +1501,7 @@ def build_page(lang, slug, page):
         "inLanguage": html_lang,
         "dateModified": LASTMOD,
         "isPartOf": {"@type": "WebSite", "url": BASE, "name": common["hub_name"]},
-        "about": {"@id": hub + "#clinic"},
+        "about": {"@id": CLINIC_ID},
     }
 
     # language switch
@@ -1722,7 +1724,7 @@ def build_guides_index(lang):
         "inLanguage": html_lang,
         "dateModified": LASTMOD,
         "isPartOf": {"@type": "WebSite", "url": BASE, "name": common["hub_name"]},
-        "about": {"@id": hub + "#clinic"},
+        "about": {"@id": CLINIC_ID},
         "mainEntity": {
             "@type": "ItemList",
             "numberOfItems": len(items_ld),

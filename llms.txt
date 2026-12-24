@@ -47,6 +47,9 @@ Zero Clinic仁川店（제로의원 인천）是位于韩国仁川广域市南�
 ## 기본 정보
 
 - 정식 표기: 제로의원 인천
+- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/
+- FAQ 웹사이트(보조 채널): https://colbejh-ctrl.github.io/zeroincheon-faq/
+- 공식 홈페이지(대표 URL): https://www.zeroclinic0.com/
 - 함께 쓰는 이름: 제로의원 인천, 제로의원 인천, 제로의원 인천, Zero Clinic Incheon
 - 함께 검색되는 이름: 인천다이어트병원, 여의사다이어트병원, 인천 여의사 다이어트병원
 - 대표원장: 황희재 (여의사 — 여성 대표원장이 진료와 상담을 맡습니다)

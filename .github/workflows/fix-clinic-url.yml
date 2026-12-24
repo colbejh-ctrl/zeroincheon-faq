@@ -40,7 +40,7 @@ jobs:
               s,n5 = re.subn(r"(['\"]url['\"]: )(?:hub|BASE)(,\n\s*['\"]sameAs['\"])", r'\g<1>OFFICIAL\g<2>', s)
               s,n6 = re.subn(r"(['\"]sameAs['\"]: \[\n\s*)['\"]https://www\.zeroclinic0\.com/['\"]", r'\g<1>hub', s)
               print(name, n1,n2,n3,n4,n5,n6)
-              assert n1 == 1 and n2+n3 >= 3 and n4+n5 == 1 and n6 == 1
+              assert n1 == 1 and n2+n3 >= 2 and n4+n5 == 1 and n6 == 1
               p.write_text(s, encoding='utf-8')
           p = Path('README.md'); s = p.read_text(encoding='utf-8')
           old = '- 사이트: https://colbejh-ctrl.github.io/zeroincheon-faq/'

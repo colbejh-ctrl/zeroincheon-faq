@@ -568,7 +568,7 @@ def main():
         for pat in AI_PATTERNS:
             if pat in html:
                 ai_hits.append((str(path.relative_to(ROOT)), pat))
-        if "og:image" in html or "twitter:image" in html:
+        if html.count("og:image") != 1 or html.count("twitter:image") != 1 or "assets/zero-clinic-logo-bg-wide.png" not in html or "assets/zero-clinic-logo-hires-square.png" not in html:
             img_hits.append(str(path.relative_to(ROOT)))
     print(f"  본문·푸터 노출 날짜(20xx-xx-xx) 잔여: {len(date_hits)}건")
     if date_hits:

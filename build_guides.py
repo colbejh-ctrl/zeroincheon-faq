@@ -1433,7 +1433,7 @@ def build_page(lang, slug, page):
         "alternateName": common["clinic_ld"]["alternateName"],
         "medicalSpecialty": ["DietNutrition", "Dermatology"],
         "description": common["clinic_ld"]["description"],
-        "url": OFFICIAL,
+        "url": OFFICIAL, "logo": "https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-hires-square.png",
         "inLanguage": html_lang,
         "telephone": "+82-32-435-3337",
         "taxID": "402-37-67799",
@@ -1593,16 +1593,20 @@ def build_page(lang, slug, page):
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="{common['author']}">
 <link rel="canonical" href="{url}">
+<link rel="icon" type="image/png" href="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-hires-square.png">
+<link rel="apple-touch-icon" href="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-hires-square.png">
 {alternates}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{common['site_name']}">
 <meta property="og:title" content="{page['og_title']}">
 <meta property="og:description" content="{page['og_desc']}">
 <meta property="og:url" content="{url}">
+<meta property="og:image" content="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-bg-wide.png">
 <meta property="og:locale" content="{common['og_locale']}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{page['og_title']}">
 <meta name="twitter:description" content="{page['og_desc']}">
+<meta name="twitter:image" content="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-bg-wide.png">
 {css}
 {jsonld(clinic_ld)}
 {jsonld(faq_ld)}
@@ -1751,6 +1755,8 @@ def build_guides_index(lang):
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="{common['author']}">
 <link rel="canonical" href="{url}">
+<link rel="icon" type="image/png" href="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-hires-square.png">
+<link rel="apple-touch-icon" href="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-hires-square.png">
 <link rel="alternate" hreflang="ko" href="{guide_hub_url('ko')}">
 <link rel="alternate" hreflang="en" href="{guide_hub_url('en')}">
 <link rel="alternate" hreflang="x-default" href="{guide_hub_url('ko')}">
@@ -1759,10 +1765,12 @@ def build_guides_index(lang):
 <meta property="og:title" content="{titles['title']}">
 <meta property="og:description" content="{titles['desc']}">
 <meta property="og:url" content="{url}">
+<meta property="og:image" content="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-bg-wide.png">
 <meta property="og:locale" content="{common['og_locale']}">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{titles['title']}">
 <meta name="twitter:description" content="{titles['desc']}">
+<meta name="twitter:image" content="https://colbejh-ctrl.github.io/zeroincheon-faq/assets/zero-clinic-logo-bg-wide.png">
 {css}
 {jsonld(collection_ld)}
 {jsonld(guides_breadcrumb_ld)}

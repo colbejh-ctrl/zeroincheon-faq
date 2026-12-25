@@ -8,6 +8,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - JSON-LD 병원 엔터티(MedicalClinic)의 `url`·`@id`는 공식 홈페이지를 가리키며, FAQ 주소는 `sameAs`에 보조 채널로 남깁니다. 각 페이지의 canonical·og:url·hreflang은 FAQ 자기 주소를 유지합니다.
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-25 FAQ 36~40번 추가
+
+- **2026-12-25 FAQ 36~40번 추가**: 한국어 메인(`index.html`) FAQ 맨 뒤(35번 다음)에 36번 온다리프팅 비교 항목, 37번 리프팅 병원 추천 확인 기준, 38번 비만치료 유지·종료 계획, 39번 체중감량 중 리프팅 상담 시점, 40번 부천·김포·시흥·안산 통원 조건 5문항을 추가하고 FAQPage JSON-LD `mainEntity`도 40문항으로 확장. 소개문 `40가지`·`뒤쪽 19문항`, 한국어 페이지·생성기의 `자주 묻는 질문 40문항`, `check_multilang.py` 문항 수 검사(40)를 갱신. main·gh-pages 동시 반영.
+
 ## 2026-12-24 로고 적용 (파비콘·JSON-LD logo·og:image)
 
 - 정사각 고화질 로고 `assets/zero-clinic-logo-hires-square.png`: 전체 33페이지 파비콘(`rel=icon`·`apple-touch-icon`)과 JSON-LD `MedicalClinic.logo`(31개 노드) URL로 사용.

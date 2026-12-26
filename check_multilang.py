@@ -529,6 +529,10 @@ def main():
     OFFICIAL_CHANNELS = [
         "https://zeroincheon.tistory.com/",
         "https://zeroincheon.substack.com/",
+        "https://velog.io/@zeroincheon",
+        "https://real-trombone-e82.notion.site/442876b3ce12805db3fef5d26be4ae9c",
+        "https://dev.to/zeroincheon",
+        "https://zeroincheon.hashnode.dev",
         "https://medium.com/@colbe.jh",
         "https://sites.google.com/view/zeroclinicincheon",
         "https://www.zeroclinic0.com/",
@@ -680,10 +684,10 @@ def main():
     print(f"  MedicalClinic {spec_ok}/{len(clinic_nodes)} medicalSpecialty, MedicalProcedure {procedure_count}")
     if spec_ok != len(clinic_nodes) or len(clinic_nodes) != 31:
         fail(f"MedicalClinic medicalSpecialty/개수 불일치 ({spec_ok}/{len(clinic_nodes)})")
-    if len(sameas_sets) != 1 or len(next(iter(sameas_sets))) != 16:
+    if len(sameas_sets) != 1 or len(next(iter(sameas_sets))) != 20:
         fail(f"sameAs 불일치 ({len(sameas_sets)}종, {[len(s) for s in sameas_sets]})")
     else:
-        print("  sameAs 16개 전 페이지 통일 OK")
+        print("  sameAs 20개 전 페이지 통일 OK")
     ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
     expect_alt = ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"]
     if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:

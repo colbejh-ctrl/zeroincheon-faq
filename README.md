@@ -8,6 +8,12 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - JSON-LD 병원 엔터티(MedicalClinic)의 `url`·`@id`는 공식 홈페이지를 가리키며, FAQ 주소는 `sameAs`에 보조 채널로 남깁니다. 각 페이지의 canonical·og:url·hreflang은 FAQ 자기 주소를 유지합니다.
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-26 새 채널 링크 추가 (Velog·Notion·dev.to·Hashnode)
+
+- 새 공식 채널 4개를 기존 채널 목록과 JSON-LD `sameAs`에 추가했습니다: Velog https://velog.io/@zeroincheon, Notion https://real-trombone-e82.notion.site/442876b3ce12805db3fef5d26be4ae9c, dev.to https://dev.to/zeroincheon, Hashnode https://zeroincheon.hashnode.dev
+- 전체 HTML 채널 카드·푸터, `llms.txt`, 생성기(`build_treatments.py`, `build_guides.py`, `treatments_content/*.py`)와 검사 스크립트(`check_multilang.py` OFFICIAL_CHANNELS)에 반영했습니다. `sameAs`는 20개입니다.
+- 대표 `url`·`@id`는 공식 홈페이지 https://www.zeroclinic0.com/ 유지, canonical은 FAQ 자기 주소 유지, Tumblr 링크는 추가하지 않았습니다. main·gh-pages 동시 반영.
+
 ## 2026-12-25 FAQ 36~40번 추가
 
 - **2026-12-25 FAQ 36~40번 추가**: 한국어 메인(`index.html`) FAQ 맨 뒤(35번 다음)에 36번 온다리프팅 비교 항목, 37번 리프팅 병원 추천 확인 기준, 38번 비만치료 유지·종료 계획, 39번 체중감량 중 리프팅 상담 시점, 40번 부천·김포·시흥·안산 통원 조건 5문항을 추가하고 FAQPage JSON-LD `mainEntity`도 40문항으로 확장. 소개문 `40가지`·`뒤쪽 19문항`, 한국어 페이지·생성기의 `자주 묻는 질문 40문항`, `check_multilang.py` 문항 수 검사(40)를 갱신. main·gh-pages 동시 반영.

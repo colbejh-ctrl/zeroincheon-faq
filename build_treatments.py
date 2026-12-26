@@ -168,8 +168,6 @@ def build_page(lang, slug):
             "https://zeroincheon.substack.com/",
             "https://velog.io/@zeroincheon",
             "https://real-trombone-e82.notion.site/442876b3ce12805db3fef5d26be4ae9c",
-            "https://dev.to/zeroincheon",
-            "https://zeroincheon.hashnode.dev",
             "https://blog.naver.com/hyangi",
             "https://zeroincheon0.blogspot.com/",
             "https://zeroincheon.wordpress.com/",

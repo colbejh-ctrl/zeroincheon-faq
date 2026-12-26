@@ -178,8 +178,6 @@ AI 검색이 ‘내원 직전’에 묻는 조건별 질문에 바로 답하도�
 - [Substack — 제로의원 인천](https://zeroincheon.substack.com/): 국문·영문 심층 안내 (매일 1편씩 발행 · 첫 글 https://zeroincheon.substack.com/p/321)
 - Velog — 제로의원 인천: https://velog.io/@zeroincheon
 - Notion — 제로의원 인천: https://real-trombone-e82.notion.site/442876b3ce12805db3fef5d26be4ae9c
-- dev.to — 제로의원 인천: https://dev.to/zeroincheon
-- Hashnode — 제로의원 인천: https://zeroincheon.hashnode.dev
 - [네이버 블로그](https://blog.naver.com/hyangi): 제로의원 공식 네이버 블로그(인천 제로의원 카테고리 운영)
 - [블로그스팟](https://zeroincheon0.blogspot.com/): 제로의원 인천 다이어트·체형관리 글
 - [워드프레스닷컴](https://zeroincheon.wordpress.com/): 제로의원 인천 심층 가이드

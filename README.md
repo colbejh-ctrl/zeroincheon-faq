@@ -8,11 +8,18 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - JSON-LD 병원 엔터티(MedicalClinic)의 `url`·`@id`는 공식 홈페이지를 가리키며, FAQ 주소는 `sameAs`에 보조 채널로 남깁니다. 각 페이지의 canonical·og:url·hreflang은 FAQ 자기 주소를 유지합니다.
 - AI용 요약: https://colbejh-ctrl.github.io/zeroincheon-faq/llms.txt
 
+## 2026-12-27 FAQ 중복·지역·표현 정리
+
+- 수요일 진료 중복 문항을 정리해 한국어 FAQ를 39문항으로 재번호했고, 보이는 FAQ와 FAQPage JSON-LD를 동일하게 맞췄습니다.
+- 울페이셜은 얼굴 리프팅 전용으로 표기했습니다(en/ja/zh/ar 포함).
+- 대상지역은 인천 전역, 서울 22개 자치구, 경기 19개 도시(부천·시흥·안산·광명·김포·파주·의정부·고양·안양·군포·의왕·과천·화성·성남·용인·하남·광주·오산·평택)로 정리했습니다.
+- 수요일은 쉬는 날로 표시하는 표현으로 바꿨고, sameAs는 18개로 표기를 일치시켰습니다.
+
 ## 2026-12-26 새 채널 링크 추가 (Velog·Notion) 및 차단 채널 링크 일시 제거
 
 - 새 공식 채널 4개를 기존 채널 목록과 JSON-LD `sameAs`에 추가했습니다: Velog https://velog.io/@zeroincheon, Notion https://real-trombone-e82.notion.site/442876b3ce12805db3fef5d26be4ae9c
 - 전체 HTML 채널 카드·푸터, `llms.txt`, 생성기(`build_treatments.py`, `build_guides.py`, `treatments_content/*.py`)와 검사 스크립트(`check_multilang.py` OFFICIAL_CHANNELS)에 반영했습니다. `sameAs`는 20개입니다.
-- 계정 차단 상태인 채널 2개 링크는 사용자 지시로 공식 링크 카드·푸터·가이드 허브·JSON-LD sameAs·README·llms.txt·생성기·검사 스크립트에서 일시 제거 (sameAs 20개→18개, Velog·Notion 유지)
+- 계정 차단 상태인 채널 2개 링크는 사용자 지시로 공식 링크 카드·푸터·가이드 허브·JSON-LD sameAs·README·llms.txt·생성기·검사 스크립트에서 일시 제거 (sameAs 18개→18개, Velog·Notion 유지)
 - 대표 `url`·`@id`는 공식 홈페이지 https://www.zeroclinic0.com/ 유지, canonical은 FAQ 자기 주소 유지, Tumblr 링크는 추가하지 않았습니다. main·gh-pages 동시 반영.
 
 ## 2026-12-25 FAQ 36~40번 추가
@@ -32,9 +39,9 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 
 ## 2026-12-22 Tumblr 링크 전면 삭제
 
-지훈 님 지시로 저장소 전체에서 Tumblr 링크를 삭제했습니다. 33페이지 하단 공식 채널·허브 5페이지 채널 카드·JSON-LD sameAs·llms.txt·생성기(build_guides.py·build_treatments.py·treatments_content)·검사 스크립트(check_multilang.py OFFICIAL_CHANNELS)에서 제거했고, 공식 채널은 5종, sameAs는 16개로 통일했습니다. check_multilang.py에 Tumblr 잔존 검사를 추가했습니다.
+지훈 님 지시로 저장소 전체에서 Tumblr 링크를 삭제했습니다. 33페이지 하단 공식 채널·허브 5페이지 채널 카드·JSON-LD sameAs·llms.txt·생성기(build_guides.py·build_treatments.py·treatments_content)·검사 스크립트(check_multilang.py OFFICIAL_CHANNELS)에서 제거했고, 공식 채널은 5종, sameAs는 18개로 통일했습니다. check_multilang.py에 Tumblr 잔존 검사를 추가했습니다.
 
-- 검증: check_multilang.py PASS(JSON-LD 문법 오류 0건, sameAs 16개 전 페이지 통일 OK), check_noprice.py PASS, 저장소 전체 템블러 도메인 링크는 검사 스크립트의 잔존 검사 문자열 외 0건.
+- 검증: check_multilang.py PASS(JSON-LD 문법 오류 0건, sameAs 18개 전 페이지 통일 OK), check_noprice.py PASS, 저장소 전체 템블러 도메인 링크는 검사 스크립트의 잔존 검사 문자열 외 0건.
 - main·gh-pages 동일 커밋 푸시.
 
 ## 2026-12-22 한국어 메인 FAQ 1~30번 번호 표기

@@ -5,7 +5,7 @@
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
  2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂/شفط الدهون 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
  3) 허브 5페이지: hreflang 6종 + canonical + html lang(ar는 dir="rtl") + 언어 전환 링크 5개(상·하단)
- 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 40문항, 그 외 16~17문항)
+ 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 39문항, 그 외 16~17문항)
  5) 시술별 상세 20페이지(4개 시술 × 5개국어): canonical, 같은 시술 5개국어 hreflang, html lang,
     언어 전환 링크 8개 이상, JSON-LD(MedicalClinic + MedicalProcedure + FAQPage), FAQ 4~5문항 LD↔화면 일치
  6) sitemap.xml / llms.txt 에 허브·시술 20페이지 URL 반영 (hreflang 포함)
@@ -68,18 +68,16 @@ COMMUTE_REQUIRED_KO = [
     "구월", "간석", "만수", "서창", "송도", "동춘", "옥련", "부평", "계양", "주안", "청라", "검단", "논현",
     "시흥", "정왕", "배곧", "은계", "안산", "중앙", "고잔", "부천", "중동", "상동", "소사",
     "광명", "철산", "하안", "소하", "광명역", "김포", "인천터미널역", "예술회관역", "지하 무료주차 가능",
-    "서울", "강남", "서초", "잠실", "여의도", "서울역", "시청", "홍대", "신촌", "신도림", "구로", "김포공항", "강서", "용산", "노원",
-    "파주", "운정중앙", "금촌", "의정부", "고양", "일산", "대곡", "남양주", "별내",
-    "안양", "범계", "군포", "산본", "의왕", "과천", "수원", "광교중앙", "화성", "동탄",
+    "서울", "여의도", "서울역", "시청", "홍대", "신촌", "신도림", "구로", "김포공항", "강서", "용산", "노원",
+    "파주", "운정중앙", "금촌", "의정부", "고양", "일산", "대곡",     "안양", "범계", "군포", "산본", "의왕", "과천", "화성", "동탄",
     "성남", "판교", "야탑", "모란", "용인", "수지구청", "기흥", "하남", "미사", "경기광주", "오산", "평택",
 ]
 COMMUTE_REQUIRED_EN = [
     "Guwol", "Ganseok", "Mansu", "Seochang", "Songdo", "Dongchun", "Ongnyeon", "Bupyeong", "Gyeyang", "Juan", "Cheongna", "Geomdan", "Nonhyeon",
     "Siheung", "Jeongwang", "Baegot", "Eungye", "Ansan", "Jungang", "Gojan", "Bucheon", "Jung-dong", "Sang-dong", "Sosa",
     "Gwangmyeong", "Cheolsan", "Haan", "Soha", "Gwangmyeong Station", "Gimpo", "Incheon Bus Terminal", "Arts Center", "underground parking",
-    "Seoul", "Gangnam", "Seocho", "Jamsil", "Yeouido", "Seoul Station", "City Hall", "Hongdae", "Sinchon", "Sindorim", "Guro", "Gimpo Int'l Airport", "Gangseo", "Yongsan", "Nowon",
-    "Paju", "Unjeongjungang", "Geumchon", "Uijeongbu", "Goyang", "Ilsan", "Daegok", "Namyangju", "Byeollae",
-    "Anyang", "Beomgye", "Gunpo", "Sanbon", "Uiwang", "Gwacheon", "Suwon", "Gwanggyojungang", "Hwaseong", "Dongtan",
+    "Seoul", "Yeouido", "Seoul Station", "City Hall", "Hongdae", "Sinchon", "Sindorim", "Guro", "Gimpo Int'l Airport", "Gangseo", "Yongsan", "Nowon",
+    "Paju", "Unjeongjungang", "Geumchon", "Uijeongbu", "Goyang", "Ilsan", "Daegok",     "Anyang", "Beomgye", "Gunpo", "Sanbon", "Uiwang", "Gwacheon", "Hwaseong", "Dongtan",
     "Seongnam", "Pangyo", "Yatap", "Moran", "Yongin", "Suji-gu Office", "Giheung", "Hanam", "Misa", "Gyeonggi Gwangju", "Osan", "Pyeongtaek",
 ]
 
@@ -110,6 +108,9 @@ FORBIDDEN = [
     ("최저가", re.compile(r"최저가|最安値|最低价|lowest price", re.I)),
     ("반영구", re.compile(r"반영구|semi-permanent|半永久|半永久")),
     ("100% 보장", re.compile(r"100\s*%\s*(?:보장|guarantee|保証|保证)", re.I)),
+    ("서울 전역/제외 지역", re.compile(r"서울 전역|강남(?!언니)|서초|잠실|송파|수원|남양주|별내|Gangnam(?! Unni)|Suwon|江南|水原")),
+    ("얼굴·바디 리프팅", re.compile(r"얼굴·바디|facial and body|顔・ボディ|面部与身体|الوجه والجسم", re.I)),
+    ("휴진으로 표시", re.compile(r"휴진으로 표시")),
     ("옛 예약 주소", re.compile(r"zeroclinicreserve|reserve1\.")),
 ]
 
@@ -330,7 +331,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 40 if key == "ko" else 16, 40)
+        check_faq(html, key, problems, fail, 39 if key == "ko" else 16, 39)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:
@@ -713,7 +714,7 @@ def main():
         if "noindex" in rob_val.lower() or "index" not in rob_val:
             fail(f"robots 메타 이상: {u} ({rob_val})")
 
-    print("\n=== 12) 2026-12-25 후속: 메인 40문항·제목·가이드 티스토리·뱃지 중복 ===")
+    print("\n=== 12) 2026-12-25 후속: 메인 39문항·제목·가이드 티스토리·뱃지 중복 ===")
     ko_hub = PAGES[0][1].read_text(encoding="utf-8")
     tm = re.search(r"<title>(.*?)</title>", ko_hub, re.S)
     title_text = unescape(tm.group(1)) if tm else ""
@@ -729,11 +730,11 @@ def main():
         d = json.loads(b)
         if d.get("@type") == "FAQPage":
             ko_faq = d
-    q40 = ko_faq["mainEntity"][-1] if ko_faq else None
-    if not ko_faq or len(ko_faq["mainEntity"]) != 40 or not q40 or "부천·김포·시흥·안산에서 인천 다이어트의원" not in q40["name"]:
-        fail("한국어 메인 FAQ 40번 문항 확인 실패")
+    q39 = ko_faq["mainEntity"][-1] if ko_faq else None
+    if not ko_faq or len(ko_faq["mainEntity"]) != 39 or not q39 or "부천·김포·시흥·안산에서 인천 다이어트의원" not in q39["name"]:
+        fail("한국어 메인 FAQ 39번 문항 확인 실패")
     else:
-        print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 40번: {q40['name']}")
+        print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 39번: {q39['name']}")
     ko_all = [p for k, p, _, _ in PAGES if k == "ko"] + \
              [p for _s, lang, _, p, _ in TREATMENTS if lang == "ko"] + \
              [p for _s, lang, _, p, _ in GUIDES if lang == "ko"] + [GUIDE_HUBS[0][1]]

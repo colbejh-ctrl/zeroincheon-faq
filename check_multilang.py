@@ -5,7 +5,7 @@
  1) 금액 표기 0건 (허브·시술 페이지·llms.txt)
  2) 금지 표현·오정보 0건 (지방흡입/liposuction/吸脂/شفط الدهون 등, 김남백, 원장 직접 상담, 최저가, 반영구, 100% 보장, 옛 예약 주소 등)
  3) 허브 5페이지: hreflang 6종 + canonical + html lang(ar는 dir="rtl") + 언어 전환 링크 5개(상·하단)
- 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 39문항, 그 외 16~17문항)
+ 4) 허브 5페이지: FAQ JSON-LD ↔ 화면 문장 100% 일치 (한국어 41문항, 그 외 16~17문항)
  5) 시술별 상세 20페이지(4개 시술 × 5개국어): canonical, 같은 시술 5개국어 hreflang, html lang,
     언어 전환 링크 8개 이상, JSON-LD(MedicalClinic + MedicalProcedure + FAQPage), FAQ 4~5문항 LD↔화면 일치
  6) sitemap.xml / llms.txt 에 허브·시술 20페이지 URL 반영 (hreflang 포함)
@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://colbejh-ctrl.github.io/zeroincheon-faq/"
-LASTMOD = "2026-12-22"
+LASTMOD = "2026-12-29"
 
 PAGES = [
     ("ko", ROOT / "index.html", "ko", BASE),
@@ -331,7 +331,7 @@ def main():
     print("\n=== 4) 허브: FAQ JSON-LD ↔ 화면 문장 일치 ===")
     for key, path, lang, url in PAGES:
         html = path.read_text(encoding="utf-8")
-        check_faq(html, key, problems, fail, 39 if key == "ko" else 16, 39)
+        check_faq(html, key, problems, fail, 41 if key == "ko" else 16, 41)
 
     print("\n=== 4b) 시술 상세 20페이지: canonical / hreflang / JSON-LD / FAQ ===")
     for slug, lang, html_lang, path, url in TREATMENTS:
@@ -554,7 +554,7 @@ def main():
             fail(f"llms.txt: 공식 채널 링크 누락 ({u})")
     print(f"  공식 채널 {len(OFFICIAL_CHANNELS)}종 x 페이지 {len(all_pages)}개 + llms.txt, 스레드·템블러 0건 확인")
 
-    print("\n=== 8) 2026-12-22 정비: 날짜·키워드·AI 메타·이미지·내부 링크 ===")
+    print("\n=== 8) 2026-12-29 정비: 날짜·키워드·AI 메타·이미지·내부 링크 ===")
     AI_PATTERNS = ["AI 검색", "AI검색", "직답", "GEO", "AEO", "인용", "검색엔진", "생성형",
                    "AI search", "AI検索", "AI搜索", "ChatGPT", "Perplexity"]
     ko_paths = {p for k, p, _, _ in PAGES if k == "ko"} | \
@@ -714,7 +714,7 @@ def main():
         if "noindex" in rob_val.lower() or "index" not in rob_val:
             fail(f"robots 메타 이상: {u} ({rob_val})")
 
-    print("\n=== 12) 2026-12-25 후속: 메인 39문항·제목·가이드 티스토리·뱃지 중복 ===")
+    print("\n=== 12) 2026-12-25 후속: 메인 41문항·제목·가이드 티스토리·뱃지 중복 ===")
     ko_hub = PAGES[0][1].read_text(encoding="utf-8")
     tm = re.search(r"<title>(.*?)</title>", ko_hub, re.S)
     title_text = unescape(tm.group(1)) if tm else ""
@@ -730,9 +730,9 @@ def main():
         d = json.loads(b)
         if d.get("@type") == "FAQPage":
             ko_faq = d
-    q39 = ko_faq["mainEntity"][-1] if ko_faq else None
-    if not ko_faq or len(ko_faq["mainEntity"]) != 39 or not q39 or "부천·김포·시흥·안산에서 인천 다이어트의원" not in q39["name"]:
-        fail("한국어 메인 FAQ 39번 문항 확인 실패")
+    q39 = ko_faq["mainEntity"][38] if ko_faq and len(ko_faq["mainEntity"])>38 else None
+    if not ko_faq or len(ko_faq["mainEntity"]) != 41 or not q39 or "부천·김포·시흥·안산에서 인천 다이어트의원" not in q39["name"]:
+        fail("한국어 메인 FAQ 41번 문항 확인 실패")
     else:
         print(f"  한국어 메인 FAQ {len(ko_faq['mainEntity'])}문항, 39번: {q39['name']}")
     ko_all = [p for k, p, _, _ in PAGES if k == "ko"] + \

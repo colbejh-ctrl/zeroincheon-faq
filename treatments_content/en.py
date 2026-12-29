@@ -123,7 +123,7 @@ PAGES["fat-dissolving"] = {
     "about_blocks": [
         ("h3", "How do fat-dissolving injections work?"),
         ("p", "A fat-dissolving injection is a non-surgical treatment in which an injectable agent that targets fat cells is placed directly into the subcutaneous fat layer, not on the skin surface. The injected agent breaks down fat cells in the local area, and the broken-down fat and inflammatory response are gradually cleared by the body's metabolism. Changes therefore appear over several weeks rather than immediately, and the number of sessions and the volume needed depend on the thickness and amount of fat in the area."),
-        ("p", "Zero Clinic Incheon works on the principle of no steroids, no PPC and no hyalurase. The clinic focuses on non-surgical treatment with injections and devices rather than surgery involving an incision."),
+        ("p", "Zero Clinic Incheon works on the ZERO steroids·hyalurase·PPC principle. The clinic focuses on non-surgical treatment with injections and devices rather than surgery involving an incision."),
         ("h3", "Approaching subcutaneous fat by area — which programme?"),
         ("table", {
             "caption": "Fat-dissolving injection programmes at Zero Clinic Incheon (volume, sessions and composition vary with each person's condition)",

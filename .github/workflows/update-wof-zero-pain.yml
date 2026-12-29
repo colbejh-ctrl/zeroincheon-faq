@@ -42,12 +42,12 @@ jobs:
           print('phrase/count changed:',changed)
           ip=Path('index.html'); s=ip.read_text(encoding='utf-8')
           assert Q40 not in s and Q41 not in s, 'already added'
-          marker='    <h2>05'
-          assert marker in s
+          pos=s.rfind('</article>'); assert pos>0; end=pos+len('</article>')
+          pass
           arts=''
           for num,q,a in [(40,Q40,A40),(41,Q41,A41)]:
               arts+=f'    <article class="faq">\n      <h3>{num}. {q}</h3>\n      <p>{a}</p>\n    </article>\n'
-          s=s.replace(marker, arts+marker, 1)
+          s=s[:end]+chr(10)+arts+s[end:]
           def fix_block(m):
               body=m.group(1)
               try: data=json.loads(body)

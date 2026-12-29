@@ -332,3 +332,10 @@ AI 검색(ChatGPT·구글 AI 개요·Perplexity 등)과 검색엔진이 그대�
 - 검증: `python3 check_multilang.py` PASS, `python3 check_noprice.py` PASS, JSON-LD 문법 오류 0건, 금지 표현 0건.
 - **배포·확인**: 커밋 `5941058`을 `main`·`gh-pages`에 푸시, GitHub Pages 빌드 `built`. 라이브 HTTP 200 확인 — `/`·`/en/`·`/ar/`·`/en/guides/songdo-cheongna-nonhyeon/`·`/guides/`·`/en/guides/`·`/sitemap.xml`·`/llms.txt`, `og:image`/`twitter:image`·스레드 링크 0건.
 - **Bing Webmaster Tools(2026-12-22 08:47 KST)**: URL Submission으로 변경된 33개 URL 전체 제출 성공(“Success: 33 URLs submitted Succesfully”, 오늘 제출 91·잔여 할당량 9, 09:00 리셋 전). `sitemap.xml` 재제출 성공(Processing, 발견 URL 34→다음 크롤 시 33 반영 예정). 스크린샷 `downloads/bing_zeroincheon_faq_seo_aeo_33_submitted_20261222.png`.
+
+## 2026-12-29 병원명 표기 정정
+
+- 핵심요약 병원명 괄호를 `제로클리닉의원 인천 · 제로클리닉 인천 · Zero Clinic Incheon`으로 정정했다.
+- 상단 소개문·Q22·가이드 리드·`llms.txt`에서 같은 병원명이 괄호 안에 반복되던 표기를 제거했다.
+- 생성기(`build_guides.py`, `treatments_content/*.py`)와 JSON-LD `alternateName`, `check_multilang.py` 기대값을 같은 이름 목록으로 맞췄고, 같은 이름 반복이 다시 생기면 검사가 실패하도록 했다.
+- 생성 페이지를 다시 빌드하고 검사 후 `main`·`gh-pages`에 반영해 라이브에서 확인한다.

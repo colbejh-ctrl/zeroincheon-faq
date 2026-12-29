@@ -688,7 +688,7 @@ def main():
     else:
         print("  sameAs 18개 전 페이지 통일 OK")
     ko_clinic = [d for p, d in clinic_nodes if p == PAGES[0][1]]
-    expect_alt = ["제로의원 인천", "제로의원 인천", "제로의원 인천", "Zero Clinic Incheon"]
+    expect_alt = ["제로의원 인천", "제로클리닉의원 인천", "제로클리닉 인천", "Zero Clinic Incheon"]
     if not ko_clinic or ko_clinic[0].get("alternateName") != expect_alt:
         fail(f"한국어 메인 alternateName 불일치 ({ko_clinic[0].get('alternateName') if ko_clinic else None})")
     else:
@@ -765,6 +765,15 @@ def main():
             fail(f"한국어 시술 뱃지 '인천 구월동' 개수 이상: {slug} ({n}회)")
     print("  한국어 시술 4페이지 상단 뱃지 '인천 구월동' 1회씩 OK")
 
+    # 병원명 같은 이름 반복 금지 (핵심요약·소개문·Q22·가이드·생성기·llms)
+    dup_name = "제로의원 인천"
+    dup_pats = (dup_name + "(" + dup_name, dup_name + " · " + dup_name, dup_name + " (" + dup_name)
+    dup_hits = [str(q.relative_to(ROOT)) for q in ROOT.rglob("*") if q.is_file() and q.suffix in {".html", ".txt", ".md", ".py"} and ".git" not in q.parts and q.name != "check_multilang.py" and any(pat in q.read_text(encoding="utf-8", errors="ignore") for pat in dup_pats)]
+    print(f"  병원명 같은 이름 반복: {len(dup_hits)}건")
+    if dup_hits:
+        fail(f"병원명 같은 이름 반복 잔여: {dup_hits[:5]}")
+    if "제로의원 인천 (제로클리닉의원 인천 · 제로클리닉 인천 · Zero Clinic Incheon)" not in (ROOT / "index.html").read_text(encoding="utf-8"):
+        fail("핵심요약 병원명 괄호 표기 누락")
     print("\n=== 결과 ===")
     if problems:
         print(f"FAIL — 문제 {len(problems)}건")

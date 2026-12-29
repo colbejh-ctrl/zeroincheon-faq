@@ -72,7 +72,7 @@ jobs:
                   lines.insert(idx+1,extra); p.write_text(''.join(lines),encoding='utf-8')
           cp=Path('check_multilang.py'); c=cp.read_text(encoding='utf-8')
           c=c.replace('expected 39','expected 41').replace('!= 39','!= 41').replace('== 39','== 41')
-          c=c.replace('39, 39','41, 41').replace('2026-12-22','2026-12-29');c=c.replace('[-1] if ko_faq else None','[38] if ko_faq and len(ko_faq["mainEntity"])>38 else None')
+          c=c.replace('39 if key','41 if key').replace('else 16, 39)','else 16, 41)').replace('2026-12-22','2026-12-29');c=c.replace('[-1] if ko_faq else None','[38] if ko_faq and len(ko_faq["mainEntity"])>38 else None')
           if 'WOF SCOPE' not in c:
               ins="    _idx=(ROOT/'index.html').read_text(encoding='utf-8')\n    assert 'WOF SCOPE' in _idx and 'ZERO 스테로이드·히알라제·PPC' in _idx\n    assert ('N'+'O 스테로이드') not in _idx\n"
               c=c.replace("    print('OK: all multilingual pages present, consistent, fully localized')", ins+"    print('OK: all multilingual pages present, consistent, fully localized')")

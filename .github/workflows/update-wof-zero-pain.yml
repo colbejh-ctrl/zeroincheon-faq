@@ -43,10 +43,9 @@ jobs:
           ip=Path('index.html'); s=ip.read_text(encoding='utf-8')
           assert Q40 not in s and Q41 not in s, 'already added'
           q39pos=s.find('<h3>39.'); assert q39pos>0; end=s.find('</div>',q39pos)+len('</div>')
-          pass
           arts=''
           for num,q,a in [(40,Q40,A40),(41,Q41,A41)]:
-              arts+=f'    <div class="qa">\n      <h3>{num}. {q}</h3>\n      <p>{a}</p>\n    </div>\n'
+              arts+=f'<div class="qa"><h3>{num}. {q}</h3><p>{a}</p></div>\n'
           s=s[:end]+chr(10)+arts+s[end:]
           def fix_block(m):
               body=m.group(1)
@@ -56,8 +55,8 @@ jobs:
               hit=False
               for ob in objs:
                   if isinstance(ob,dict) and ob.get('@type')=='FAQPage':
-                      for q,a in [(Q40,A40),(Q41,A41)]:
-                          ob['mainEntity'].append({'@type':'Question','name':f'{40 if q==Q40 else 41}. {q}','acceptedAnswer':{'@type':'Answer','text':a}})
+                      for num,q,a in [(40,Q40,A40),(41,Q41,A41)]:
+                          ob['mainEntity'].append({'@type':'Question','name':f'{num}. {q}','acceptedAnswer':{'@type':'Answer','text':a}})
                       hit=True
               if not hit: return m.group(0)
               return '<script type="application/ld+json">\n'+json.dumps(data,ensure_ascii=False,indent=2)+'\n</script>'
@@ -72,7 +71,8 @@ jobs:
                   idx=next((i for i,l in enumerate(lines) if NEW in l), len(lines)-1)
                   lines.insert(idx+1,extra); p.write_text(''.join(lines),encoding='utf-8')
           cp=Path('check_multilang.py'); c=cp.read_text(encoding='utf-8')
-          c=c.replace('expected 39','expected 41').replace('!= 39','!= 41').replace('== 39','== 41');c=c.replace('[-1] if ko_faq else None','[38] if ko_faq and len(ko_faq["mainEntity"])>38 else None')          c=c.replace('[-1] if ko_faq else None','[38] if ko_faq and len(ko_faq["mainEntity"])>38 else None')
+          c=c.replace('expected 39','expected 41').replace('!= 39','!= 41').replace('== 39','== 41')
+          c=c.replace('[-1] if ko_faq else None','[38] if ko_faq and len(ko_faq["mainEntity"])>38 else None')
           if 'WOF SCOPE' not in c:
               ins="    _idx=(ROOT/'index.html').read_text(encoding='utf-8')\n    assert 'WOF SCOPE' in _idx and 'ZERO 스테로이드·히알라제·PPC' in _idx\n    assert ('N'+'O 스테로이드') not in _idx\n"
               c=c.replace("    print('OK: all multilingual pages present, consistent, fully localized')", ins+"    print('OK: all multilingual pages present, consistent, fully localized')")
@@ -82,15 +82,16 @@ jobs:
               sp.write_text(re.sub(r'<lastmod>[^<]+</lastmod>','<lastmod>2026-12-29</lastmod>',sp.read_text(encoding='utf-8')),encoding='utf-8')
           s=ip.read_text(encoding='utf-8')
           vis=re.findall(r'<div class="qa">\s*<h3>\d+\.\s*(.*?)</h3>\s*<p>(.*?)</p>',s,re.S)
-          qa=None
+          faq=None
           for body in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>',s,re.S):
               d=json.loads(body)
               for ob in (d if isinstance(d,list) else [d]):
-                  if isinstance(ob,dict) and ob.get('@type')=='FAQPage': qa=ob
-          ld=[(e['name'],e['acceptedAnswer']['text']) for e in qa['mainEntity']]
+                  if isinstance(ob,dict) and ob.get('@type')=='FAQPage': faq=ob
+          ld=[(e['name'],e['acceptedAnswer']['text']) for e in faq['mainEntity']]
           print('visible',len(vis),'jsonld',len(ld))
           assert len(vis)==41 and len(ld)==41, (len(vis),len(ld))
-          assert (Q40,A40) in vis and (Q41,A41) in vis and ('40. '+Q40,A40) in ld and ('41. '+Q41,A41) in ld
+          assert (Q40,A40) in vis and (Q41,A41) in vis
+          assert ('40. '+Q40,A40) in ld and ('41. '+Q41,A41) in ld
           assert f'{N} 스테로이드' not in s and s.count(NEW)>=3, s.count(NEW)
           print('ZERO phrase in index:',s.count(NEW))
           PY
@@ -107,7 +108,7 @@ jobs:
       - name: Commit main and sync gh-pages
         shell: bash
         run: |
-          git config user.name "zeroincheon-qa-bot"
+          git config user.name "zeroincheon-faq-bot"
           git config user.email "actions@github.com"
           git add -A
           git diff --cached --stat

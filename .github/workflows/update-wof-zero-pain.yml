@@ -1,0 +1,120 @@
+name: update-wof-zero-pain
+on:
+  push:
+    paths: ['.github/workflows/update-wof-zero-pain.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 0}
+      - name: Apply FAQ updates
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          N='N'+'O'
+          NEW='ZERO 스테로이드·히알라제·PPC'
+          REPL=[
+           (f'{N} 스테로이드 · {N} PPC · {N} 히알라제', NEW),
+           (f'{N} 스테로이드·{N} PPC·{N} 히알라제', NEW),
+           (f'{N} 스테로이드, {N} PPC, {N} 히알라제', NEW),
+           (f'{N} steroid, {N} PPC, {N} hyaluronidase', 'ZERO steroid·hyaluronidase·PPC'),
+           ('principle of no steroids, no PPC and no hyalurase', 'ZERO steroids·hyalurase·PPC principle'),
+           ('39문항','41문항'),('39가지','41가지'),('뒤쪽 12문항(28~39)','뒤쪽 14문항(28~41)'),
+           ('FAQ 39','FAQ 41'),('자주 묻는 질문(39)','자주 묻는 질문(41)'),
+          ]
+          Q40='제로의원 인천 대표원장은 어떤 전문 인증을 받았나요?'
+          A40='제로의원 인천 대표원장 황희재는 WOF SCOPE 국제비만 전문가 인증을 보유하고 있습니다. 국내에서 이 인증을 받은 전문가는 11명으로, 황희재 대표원장이 그중 1인입니다.'
+          Q41='지방분해주사 시술 통증은 적은 편인가요?'
+          A41='제로의원 인천의 지방분해주사는 통증을 줄이는 방향으로 시술해, 통증이 적은 편이라고 느끼시는 분이 많습니다. 다만 느끼는 정도는 부위·주사량과 개인의 통증 민감도에 따라 차이가 있을 수 있으며, 통증이 전혀 없다고 보장할 수는 없습니다. 시술 전 상담에서 예상되는 불편감과 주의사항을 안내받으시고, 통증에 민감하시면 미리 알려 주세요.'
+          changed=[]
+          for p in Path('.').rglob('*'):
+              if not p.is_file() or '.git' in p.parts or '.github' in p.parts: continue
+              if p.suffix.lower() not in {'.html','.md','.txt','.py','.xml','.json','.yml','.yaml'}: continue
+              s=p.read_text(encoding='utf-8',errors='strict'); o=s
+              for a,b in REPL: s=s.replace(a,b)
+              if s!=o: p.write_text(s,encoding='utf-8'); changed.append(str(p))
+          print('phrase/count changed:',changed)
+          ip=Path('index.html'); s=ip.read_text(encoding='utf-8')
+          assert Q40 not in s and Q41 not in s, 'already added'
+          marker='    <h2>05'
+          assert marker in s
+          arts=''
+          for num,q,a in [(40,Q40,A40),(41,Q41,A41)]:
+              arts+=f'    <article class="faq">\n      <h3>{num}. {q}</h3>\n      <p>{a}</p>\n    </article>\n'
+          s=s.replace(marker, arts+marker, 1)
+          def fix_block(m):
+              body=m.group(1)
+              try: data=json.loads(body)
+              except Exception: return m.group(0)
+              objs=data if isinstance(data,list) else [data]
+              hit=False
+              for ob in objs:
+                  if isinstance(ob,dict) and ob.get('@type')=='FAQPage':
+                      for q,a in [(Q40,A40),(Q41,A41)]:
+                          ob['mainEntity'].append({'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}})
+                      hit=True
+              if not hit: return m.group(0)
+              return '<script type="application/ld+json">\n'+json.dumps(data,ensure_ascii=False,indent=2)+'\n</script>'
+          s2,n=re.subn(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', fix_block, s, flags=re.S)
+          assert Q40 in s2 and Q41 in s2
+          ip.write_text(s2,encoding='utf-8')
+          for fn in ['README.md','llms.txt']:
+              extra='\n- 대표원장 황희재: WOF SCOPE 국제비만 전문가 인증 보유(국내 인증 전문가 11명 중 1인)\n- 지방분해주사 통증: 적은 편으로 느끼는 분이 많으나 부위·주사량·개인 민감도에 따라 차이 있으며 무통을 보장하지 않음\n'
+              p=Path(fn); t=p.read_text(encoding='utf-8')
+              if 'WOF SCOPE' not in t:
+                  lines=t.splitlines(True)
+                  idx=next((i for i,l in enumerate(lines) if NEW in l), len(lines)-1)
+                  lines.insert(idx+1,extra); p.write_text(''.join(lines),encoding='utf-8')
+          cp=Path('check_multilang.py'); c=cp.read_text(encoding='utf-8')
+          c=c.replace('expected 39','expected 41').replace('!= 39','!= 41').replace('== 39','== 41')
+          if 'WOF SCOPE' not in c:
+              ins="    _idx=(ROOT/'index.html').read_text(encoding='utf-8')\n    assert 'WOF SCOPE' in _idx and 'ZERO 스테로이드·히알라제·PPC' in _idx\n    assert ('N'+'O 스테로이드') not in _idx\n"
+              c=c.replace("    print('OK: all multilingual pages present, consistent, fully localized')", ins+"    print('OK: all multilingual pages present, consistent, fully localized')")
+          cp.write_text(c,encoding='utf-8')
+          sp=Path('sitemap.xml')
+          if sp.exists():
+              sp.write_text(re.sub(r'<lastmod>[^<]+</lastmod>','<lastmod>2026-12-29</lastmod>',sp.read_text(encoding='utf-8')),encoding='utf-8')
+          s=ip.read_text(encoding='utf-8')
+          vis=re.findall(r'<article class="faq">\s*<h3>\d+\.\s*(.*?)</h3>\s*<p>(.*?)</p>',s,re.S)
+          faq=None
+          for body in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>',s,re.S):
+              d=json.loads(body)
+              for ob in (d if isinstance(d,list) else [d]):
+                  if isinstance(ob,dict) and ob.get('@type')=='FAQPage': faq=ob
+          ld=[(e['name'],e['acceptedAnswer']['text']) for e in faq['mainEntity']]
+          print('visible',len(vis),'jsonld',len(ld))
+          assert len(vis)==41 and len(ld)==41, (len(vis),len(ld))
+          assert (Q40,A40) in vis and (Q41,A41) in vis and (Q40,A40) in ld and (Q41,A41) in ld
+          assert f'{N} 스테로이드' not in s and s.count(NEW)>=3, s.count(NEW)
+          print('ZERO phrase in index:',s.count(NEW))
+          PY
+      - name: Regenerate and check
+        shell: bash
+        run: |
+          python3 build_guides.py
+          python3 build_treatments.py
+          python3 check_multilang.py
+          python3 check_noprice.py
+          grep -RIn "NO 스테로이드" --exclude-dir=.git --exclude-dir=.github . && exit 1 || true
+          grep -RIn "39문항\|39가지" --exclude-dir=.git --exclude-dir=.github . && exit 1 || true
+          grep -n "WOF SCOPE\|ZERO 스테로이드" index.html README.md llms.txt check_multilang.py build_guides.py build_treatments.py || true
+      - name: Commit main and sync gh-pages
+        shell: bash
+        run: |
+          git config user.name "zeroincheon-faq-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          git diff --cached --stat
+          git commit -m "Add WOF SCOPE and pain FAQ; ZERO ingredient phrase (41 Q&A)" || { echo "nothing to commit"; exit 0; }
+          git push origin HEAD:main
+          rm -rf /tmp/pages && git worktree add -f /tmp/pages origin/gh-pages
+          rsync -a --delete --exclude=.git --exclude=.github --exclude='*.py' --exclude=README.md ./ /tmp/pages/
+          cd /tmp/pages && git add -A && git diff --cached --stat
+          git commit -m "Sync gh-pages: WOF SCOPE and pain FAQ; ZERO phrase" || { echo "pages nothing"; exit 0; }
+          git push origin HEAD:gh-pages
